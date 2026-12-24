@@ -1,5 +1,5 @@
 # Efterklang
-Statistik från Ekots två öppna RSS-flöden. Öppna index.html lokalt eller använd GitHub Pages från main, rotkatalogen. Inga ljud eller utskrifter i repot.
+Statistik från Ekots två öppna RSS-flöden. Öppna index.html lokalt eller använd GitHub Pages med Settings → Pages → Source → GitHub Actions. Kör sedan Actions → Publicera statistik → Run workflow. Nästa publicering sker efter varje Ekot-körning. Inga ljud eller utskrifter i repot.
 
 ## Körning
 Python 3.12 och ffmpeg behövs. Installera med `python -m pip install faster-whisper==1.2.1 numpy`. Kör `python collect.py` för 30 avslutade dygn eller `python analyze.py` för både insamling och talanalys. Whisper base hämtas första gången. Analysen sparar bara matchande ordgrupper per avsnitts-ID. Sökorden finns i analyze.py. Startdata för 23 december kommer från pilotens Whisper-utskrifter med något andra avkodningsinställningar.
