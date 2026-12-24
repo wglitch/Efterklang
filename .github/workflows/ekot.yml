@@ -1,0 +1,32 @@
+name: Ekot
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/ekot.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 2,14 * * *'
+permissions:
+  contents: write
+concurrency: ekot
+jobs:
+  statistik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install faster-whisper==1.2.1 numpy
+      - id: analysis
+        run: python analyze.py
+      - if: always() && steps.analysis.outcome != 'skipped'
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data.js mentions.js
+          git diff --cached --quiet || (git commit -m 'Uppdatera Ekots statistik' && git push)
