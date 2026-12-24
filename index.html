@@ -1,0 +1,36 @@
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Efterklang • Ekot</title>
+<style>
+*{box-sizing:border-box}body{max-width:1060px;margin:auto;padding:4vw 18px;background:#f6f5ee;color:#153431;font:16px/1.5 system-ui}header,section{padding:clamp(16px,3vw,34px);border-radius:20px;margin:16px 0;background:white}header{background:#123d39;color:white}h1{font: bold clamp(42px,8vw,82px) Georgia;letter-spacing:-.05em;margin:0}h2{margin:0;font: bold 26px Georgia}small{font-weight:bold;letter-spacing:.08em;color:#cef699}#metrics{display:flex;flex-wrap:wrap;gap:24px}strong{display:block;color:#cef699;font-size:30px}#chart{display:flex;gap:4px;align-items:end;height:160px}button{flex:1;background:#218579;min-width:0;cursor:pointer;border:none;padding:0;border-radius:4px}button:hover,button.active{background:#ee784a}#axis{display:flex;justify-content:space-between;font-size:13px}select{font:inherit;padding:8px;border-radius:9px;color:inherit;background:white}a{display:inline-block;padding:6px;color:#175949}summary{cursor:pointer}label{display:grid;grid-template-columns:95px 1fr 68px;gap:8px;align-items:center;margin:10px 0}i{height:12px;background:#16887b;border-radius:4px}p{max-width:75ch}
+</style>
+<header><small>EKOT　 /　 REDAKTIONELL STATISTIK</small><h1>Efterklang</h1><p id="period"></p><div id="metrics"></div></header>
+<section><h2>Sändningstid per dygn</h2><p>Välj en stapel för att granska dagens utbud.</p><div id="chart"></div><div id="axis"></div><p><select aria-label="Datum" id="day"></select></p><div id="detail"></div></section>
+<section><h2>Vad hörs i sändningarna?</h2><p id="coverage"></p><div id="topics"></div><p>Varje stapel visar hur många analyserade avsnitt som innehåller minst en träff i ordgruppen. Samma inslag kan höras flera gånger. En träff säger inget om hur länge ämnet diskuterades.</p></section>
+<section><h2>Så räknar vi</h2><p>Rullande 30 avslutade dygn i svensk tid. Längder och publiceringstider från SR:s RSS-flöden. Varje avsnitts-ID räknas en gång, även när två olika avsnitt har samma klockslag. Längderna inkluderar bland annat väder och sport.</p><p>Automatisk utskrift med Whisper base och fasta svenska sökord. Stavfel och sammanhang kan ge missade eller felaktiga träffar. Oanalyserade avsnitt ingår aldrig i nämnaren.</p><a href="https://public-api.sr.se/rss/ekot-senaste-nytt">Ekot senaste nytt</a><a href="https://public-api.sr.se/rss/ekot-nyhetssandning">Ekot nyhetssändning</a></section>
+<script src="data.js"></script><script src="mentions.js"></script><script>
+const el=id=>document.getElementById(id),days=[...new Set(episodes.map(r=>r[0]))],sel=el('day')
+const sum=a=>a.reduce((s,r)=>s+r[3],0),time=a=>Math.floor(sum(a)/3600)+' h '+Math.floor(sum(a)%3600/60)+' min'
+const date=d=>new Date(d+'T12:00:00Z').toLocaleDateString('sv-SE',{day:'numeric',month:'short',year:'numeric'})
+el('period').textContent=date(days[0])+' – '+date(days.at(-1))
+el('metrics').innerHTML=[[episodes.length,'avsnitt'],[time(episodes),'sändningstid'],[days.length,'dygn']].map(([n,l])=>'<div><strong>'+n+'</strong>'+l+'</div>').join('')
+sel.add(new Option('Hela perioden',''))
+const batches=days.map(d=>episodes.filter(r=>r[0]===d)),max=Math.max(...batches.map(sum))
+days.forEach((d,i)=>{
+ sel.add(new Option(date(d),d))
+ const b=document.createElement('button')
+ b.title=date(d)+' · '+time(batches[i]);b.setAttribute('aria-label',b.title)
+ b.style.height=100*sum(batches[i])/max+'%'
+ b.onclick=()=>{sel.value=d;render()};el('chart').append(b)
+})
+el('axis').innerHTML='<span>'+date(days[0])+'</span><span>'+date(days.at(-1))+'</span>'
+function render(){
+ const a=episodes.filter(r=>!sel.value||r[0]===sel.value),m=a.filter(r=>Object.hasOwn(mentions,r[4]))
+ ;[...el('chart').children].forEach((b,i)=>b.classList.toggle('active',days[i]===sel.value))
+ el('detail').innerHTML='<b>'+a.length+' avsnitt · '+time(a)+'</b>'+['Ekot senaste nytt','Ekot nyhetssändning'].map((name,i)=>{
+ const f=a.filter(r=>r[2]===i)
+ return '<details><summary>'+name+' · '+f.length+' avsnitt · '+time(f)+'</summary>'+f.map(r=>'<a href="https://www.sverigesradio.se/avsnitt/'+r[4]+'">'+r[0].slice(5)+' '+r[1]+'</a>').join('')+'</details>'}).join('')
+ el('coverage').textContent=m.length+' av '+a.length+' avsnitt analyserade'+(m.length<a.length?' · Ofullständigt underlag':'')
+ el('topics').innerHTML=m.length?['Ukraina','Ryssland','EU','Vård','Skola','Polis','Ekonomi','Klimat'].map(t=>[t,m.filter(r=>mentions[r[4]].includes(t)).length]).sort((a,b)=>b[1]-a[1]).map(([t,n])=>'<label>'+t+'<i style="width:'+100*n/m.length+'%"></i>'+n+' / '+m.length+'</label>').join(''):'Ljudanalys saknas för dagen.'
+}
+sel.onchange=render;render()
+</script></html>
