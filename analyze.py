@@ -45,14 +45,14 @@ if __name__=="__main__":
     days = sorted(set(r[0] for r in missing))
     chosen = set(days[:2]+days[-1:])
     failures = 0
-    for day,_,_,_,key,url in missing:
+    for day,_,_,duration,key,url in missing:
         if day not in chosen:
             continue
         try:
             parts, stats[str(key)] = scan(url)
             if not stories.get(str(key)):
                 earlier = [t for r in rows if r[0]==day for t in stories.get(str(r[4]),[])]
-                titles = headlines(parts)
+                titles = headlines(parts,earlier,duration)
                 if not titles:
                     raise ValueError("Inga rubriker")
                 stories[str(key)] = list(dict.fromkeys(
