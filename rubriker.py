@@ -67,15 +67,15 @@ def paragraphs(segments):
             out.append(part)
     return out
 
-def headlines(segments,earlier=(),duration=None):
+def headlines(segments,earlier=(),duration=None,special=False):
     blocks=paragraphs(segments)
     if not blocks:
         return []
     text='\n'.join(f'[{i}] {s}' for i,s in enumerate(blocks,1))
-    limit=min(len(blocks),18,max(4,round((duration or len(text)/13)/60)+3))
+    limit=1 if special else min(len(blocks),18,max(4,round((duration or len(text)/13)/60)+3))
     for prefix in ('','Välj bara huvudnyheterna, utan detaljer. '):
         try:
-            draft=summarize(prefix+text,earlier,limit)
+            draft=summarize(('Ett enda fördjupande reportage. Skriv endast en övergripande rubrik för helheten. ' if special else '')+prefix+text,earlier,limit)
         except ValueError:
             if len(text)>14000 and len(segments)>1:
                 mid=len(segments)//2

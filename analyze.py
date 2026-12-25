@@ -52,7 +52,7 @@ if __name__=="__main__":
             parts, stats[str(key)] = scan(url)
             if not stories.get(str(key)):
                 earlier = [t for r in rows if r[0]==day for t in stories.get(str(r[4]),[])]
-                titles = headlines(parts,earlier,duration)
+                titles = headlines(parts,earlier,duration,special='/ekospecial/' in url)
                 if not titles:
                     raise ValueError("Inga rubriker")
                 stories[str(key)] = list(dict.fromkeys(
