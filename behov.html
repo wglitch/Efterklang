@@ -1,0 +1,118 @@
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nyhetsbehoven · Efterklang</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:720px;padding:20px;background:#f7f5ee;color:#153d39;font:17px/1.5 system-ui}header,section,details{padding:clamp(16px,4vw,30px);border-radius:22px;background:white;margin:14px 0}
+header,button{background:#123d39;color:white}header a{color:#d2f69c}h1,h2{font-family:Georgia;margin:8px 0;line-height:1.15}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #abc2b9;border-radius:12px;max-width:100%}button,summary{cursor:pointer;font-weight:bold}button:disabled{opacity:.5}#play,#next{background:#c9ef94;color:#123d39}progress,audio,textarea{width:100%;accent-color:#578433}a{color:inherit}small{display:block}label{display:block;padding:9px 5px}label:has(:checked){background:#edf8dc;border-radius:8px}input{accent-color:#16463f}p{margin:10px 0}fieldset{border:0;padding:0;margin:20px 0}legend,summary{font-weight:bold}footer{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}#warning{color:#a03916}
+</style>
+<header><a href="./">← Efterklang</a><h1>De sex nyhetsbehoven</h1>
+Lyssna på hela nyheten. Vad får publiken ut av just den här versionen? Bedöm funktionen utan att betygsätta kvaliteten. Välj ett huvudbehov och ange hur säker du är.
+<p><select aria-label="Pass" id="pass"></select> <select aria-label="Nyhet" id="item"></select></p>
+<progress id="bar" max="50"></progress><small id="status"></small></header>
+<details><summary>Så definieras behoven</summary><div id="guide"></div></details>
+<section><small id="meta"></small><h2 id="title">Hämtar urvalet …</h2>
+<p><button id="play">▶ Från start</button> <span id="times"></span></p>
+<audio id="sound" controls preload="metadata"></audio>
+<small>Ungefärliga klippgränser. <a id="link" target="_blank" rel="noopener">Hela sändningen hos SR ↗</a></small>
+<p id="warning" role="alert"></p>
+<form id="answer">
+<fieldset><legend>Vilket behov tillgodoses främst?</legend><div id="choices"></div></fieldset>
+<label>Ytterligare behov, om något<br><select id="extra"></select></label>
+<label>Hur säker är du?<br><select id="confidence"><option value="">Välj …</option><option>Säker</option><option>Osäker</option></select></label>
+<label>Kommentar eller fel i ljudet (frivilligt)<textarea id="note" maxlength="800"></textarea></label>
+</form>
+<footer><button id="prev">← Föregående</button><button id="next">Nästa →</button></footer></section>
+<section><h2>Lämna in svar</h2>
+<p id="saved">Svaren sparas i den här webbläsaren. Ladda ner filen och lämna den till testledaren. Ingen automatisk inskickning.</p>
+<label>Bedömarkod, utan namn <input id="code" maxlength="20" size="10"></label>
+<button id="download">Hämta mina svar · CSV</button></section>
+<script>
+const $=id=>document.getElementById(id), needs=[
+['Ge mig koll','Vad har hänt och vad leder det till? Snabba uppdateringar, senaste nytt och sammanfattningar. Svarar på vem, vad, var, när och hur.'],
+['Ge mig fördjupning','Varför händer detta och hur fungerar det? Förklarar bakgrund, orsaker och konsekvenser. Hjälper publiken att förstå mer än själva nyhetshändelsen.'],
+['Belys det från fler håll','Vilka olika perspektiv finns? Lyfter fram olika argument, erfarenheter och ståndpunkter. Ger publiken underlag för att bilda sig en egen uppfattning.'],
+['Visa mig lösningar','Vad kan göras åt problemet? Visar lösningar, framsteg och människor som agerar. Konstruktiv journalistik som också granskar om lösningarna fungerar.'],
+['Berör mig','Hur påverkar det här människor? Berättelser som väcker känslor och igenkänning. Hjälper publiken att känna och förstå varför något angår dem.'],
+['Guida mig','Vad behöver jag veta för att kunna agera? Praktisk information och servicejournalistik. Hjälper publiken att navigera vardagen, fatta beslut och göra rätt.']]
+const key='efterklang-pilot-v1', sound=$('sound'), form=$('answer')
+let data,pos=0,answers={},end=0
+try{answers=JSON.parse(localStorage.getItem(key))||{}}catch{}
+$('code').value=answers.code||''
+$('extra').add(new Option('Inget',''))
+for(const [name,desc] of [...needs,['Går inte att bedöma','']]){
+ if(desc){
+ $('guide').innerHTML+='<p><b>'+name+'</b><br>'+desc+'</p>'
+ $('extra').add(new Option(name,name))
+ }
+ $('choices').innerHTML+='<label><input type="radio" name="main" value="'+name+'"> '+name+'</label>'
+}
+for(let n=0;n<5;n++)$('pass').add(new Option('Pass '+(n+1),n))
+function progress(){
+ const done=id=>answers[id]?.main&&answers[id].confidence
+ const count=data.filter(x=>done(x.id)).length
+ $('bar').value=count
+ $('status').textContent=count+' av 50 bedömda · '+data.slice(pos-pos%10,pos-pos%10+10).filter(x=>done(x.id)).length+' av 10 i passet'
+ for(const opt of $('item').options)opt.textContent=data[opt.value].id+(done(data[opt.value].id)?' ✓':'')
+}
+function sync(){
+ const main=form.elements.main.value
+ $('extra').disabled=!main||main==='Går inte att bedöma'
+ for(const o of $('extra').options)o.disabled=!!main&&o.value===main
+ if($('extra').disabled||$('extra').value===main)$('extra').value=''
+}
+function save(){
+ sync()
+ answers[data[pos].id]={main:form.elements.main.value,extra:$('extra').value,confidence:$('confidence').value,note:$('note').value}
+ answers.code=$('code').value.trim()
+ answers.pos=pos
+ try{localStorage.setItem(key,JSON.stringify(answers))}catch{$('saved').textContent='Lokal lagring blockerad. Hämta filen innan du lämnar sidan.'}
+ progress()
+}
+function clock(t){return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
+function show(i){
+ sound.pause()
+ pos=i
+ const x=data[i],a=answers[x.id]||{}
+ $('pass').value=Math.floor(i/10)
+ $('item').replaceChildren()
+ for(let n=i-i%10;n<i-i%10+10;n++)$('item').add(new Option(data[n].id,n))
+ $('item').value=i
+ $('meta').textContent=x.id+' · '+x.date+' kl. '+x.time
+ $('title').textContent=x.title
+ $('link').href='https://www.sverigesradio.se/avsnitt/'+x.episode
+ $('times').textContent=clock(x.start)+' – '+clock(x.end)
+ $('warning').textContent=''
+ end=x.end
+ sound.onloadedmetadata=()=>{sound.currentTime=x.start}
+ sound.src=x.url+'#t='+x.start+','+end
+ form.reset()
+ if(a.main)form.elements.main.value=a.main
+ for(const field of ['extra','confidence','note'])$(field).value=a[field]||''
+ $('prev').disabled=!i
+ $('next').disabled=i===49
+ sync();progress()
+ window.scrollTo(0,0)
+}
+sound.onerror=()=>{$('warning').textContent='Ljudet kunde inte laddas. Prova länken till SR och ange felet i kommentaren.'}
+sound.ontimeupdate=()=>{if(sound.currentTime>=end&&!sound.paused)sound.pause()}
+$('play').onclick=()=>{sound.currentTime=data[pos].start;sound.play().catch(()=>{$('warning').textContent='Prova spelaren eller länken till SR.'})}
+$('pass').onchange=e=>show(+e.target.value*10)
+$('item').onchange=e=>show(+e.target.value)
+$('prev').onclick=()=>show(pos-1)
+$('next').onclick=()=>show(pos+1)
+form.oninput=$('code').oninput=save
+$('download').onclick=()=>{
+ save()
+ if(!answers.code){$('code').placeholder="Ange kod";$('code').focus();return}
+ const lines=[['Pilot','Kod','ID','Avsnitt','Start','Slut','Huvudbehov','Andra behov','Säkerhet','Kommentar']]
+ for(const x of data){
+  const a=answers[x.id]
+  if(a&&(a.main||a.note))lines.push(['v1',answers.code,x.id,x.episode,x.start,x.end,a.main,a.extra,a.confidence,a.note])
+ }
+ const csv=lines.map(r=>r.map(v=>'"'+String(v).replace(/^\s*[=+@-]/,"'$&").replaceAll('"','""')+'"').join(';')).join('\r\n')
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}))
+ link.download='Efterklang-'+answers.code.replace(/\W/g,'')+'.csv'
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)
+}
+fetch('pilot.json').then(r=>r.json()).then(list=>{data=list;show(answers.pos||0)}).catch(()=>{$('title').textContent='Urvalet kunde inte laddas. Ladda om sidan.'})
+</script></html>
