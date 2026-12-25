@@ -50,6 +50,8 @@ if __name__=="__main__":
     latest = max(r[0] for r in rows)
     recent = [r for r in missing if r[0]==latest]
     older = [r for r in missing if r[0]!=latest]
+    for group in (recent,older):
+        group.sort(key=lambda r:str(r[4]) in stats)
     from itertools import zip_longest
     missing = [r for pair in zip_longest(recent,older) for r in pair if r]
     def checkpoint():
