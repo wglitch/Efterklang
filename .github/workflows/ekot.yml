@@ -34,16 +34,18 @@ jobs:
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add data.js mentions.js stories.js
-          if ! git diff --cached --quiet; then
-            git commit -m 'Uppdatera Ekots statistik'
-            for i in 1 2 3; do
-              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
-              test ! -d .git/rebase-merge || exit 1
-              sleep 10
-            done
-            exit 1
-          fi
+          for i in 1 2 3; do
+            git fetch origin main
+            dest=$(mktemp -d)
+            git worktree add --detach "$dest" FETCH_HEAD
+            python merge_results.py "$dest"
+            git -C "$dest" add data.js mentions.js stories.js
+            if git -C "$dest" diff --cached --quiet; then exit 0; fi
+            git -C "$dest" commit -m 'Uppdatera Ekots statistik'
+            if git -C "$dest" push origin HEAD:main; then exit 0; fi
+            sleep 10
+          done
+          exit 1
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
