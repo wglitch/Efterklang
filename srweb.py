@@ -1,47 +1,89 @@
-"""Read public metadata from SR's Senaste nytt, grouped by article ID."""
-import json, re, sys, urllib.request
+"""Collect public Atom metadata by SR article ID. No audio or article bodies."""
+import json
+import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from concurrent.futures import ThreadPoolExecutor
 
-zone = ZoneInfo("Europe/Stockholm")
+# Program IDs and labels from SR Senaste nytt
+DESKS = {78: 'P4 Jämtland',
+ 83: 'Ekot',
+ 86: 'P4 Kalmar',
+ 87: 'P4 Sörmland',
+ 91: 'P4 Jönköping',
+ 93: 'P4 Värmland',
+ 94: 'P4 Gotland',
+ 95: 'P4 Sjuhärad',
+ 96: 'P4 Malmöhus',
+ 97: 'P4 Skaraborg',
+ 98: 'P4 Norrbotten',
+ 99: 'P4 Gävleborg',
+ 101: 'P4 Kristianstad',
+ 103: 'P4 Stockholm',
+ 104: 'P4 Göteborg',
+ 105: 'P4 Blekinge',
+ 106: 'P4 Kronoberg',
+ 109: 'P4 Västerbotten',
+ 110: 'P4 Västernorrland',
+ 112: 'P4 Västmanland',
+ 114: 'P4 Uppland',
+ 125: 'P4 Väst',
+ 128: 'P4 Halland',
+ 159: 'P4 Örebro',
+ 160: 'P4 Östergötland',
+ 161: 'P4 Dalarna',
+ 179: 'Radiosporten',
+ 183: 'Trafikredaktionen',
+ 478: 'Kulturnytt',
+ 5335: 'P3 Nyheter'}
+zone = ZoneInfo('Europe/Stockholm')
 now = datetime.now(zone)
-url = 'https://www.sverigesradio.se/nyheter/senaste-nytt'
-path = Path('srweb.json')
 cut = str(now.date()-timedelta(days=31))
+path = Path('srweb.json')
 
-def extract(html):
-    stream = ''.join(json.loads(m) for m in re.findall(
-        r'self.__next_f.push\(\[1,(".*?")\]\)', html))
-    found = {}
-    for hit in re.finditer('"initialData":',stream):
-        blocks,_ = json.JSONDecoder().raw_decode(stream[hit.end():])
-        if not isinstance(blocks,list):
+def feed(program):
+    url = f'https://api.sr.se/api/rss/program/{program}'
+    with urllib.request.urlopen(url,timeout=20) as res:
+        root = ET.fromstring(res.read())
+    if not root.tag.endswith('feed'):
+        raise ValueError('Inte Atom')
+    rows = {}
+    for item in root.findall('{*}entry'):
+        key = item.findtext('{*}id','').split('/')[-1]
+        title = item.findtext('{*}title','').strip()
+        published = item.findtext('{*}published')
+        if not (key.isdigit() and title and published):
             continue
-        for block in blocks:
-            for x in block.get('items',[]):
-                desk = x.get('channelName') or x.get('programName')
-                if not desk or not x.get('publishUtc') or not x.get('title') or not x.get('slug'):
-                    continue
-                stamp = datetime.fromisoformat(x['publishUtc'].replace('Z','+00:00')).astimezone(zone)
-                key = str(int(x['id']))
-                row = found.setdefault(key,[str(stamp.date()),stamp.strftime('%H:%M'),x['title'],x['slug'],[]])
-                if desk not in row[4]:
-                    row[4].append(desk)
-    if not found:
-        raise ValueError('SR-listan saknar läsbara artiklar')
-    return found
+        dt = datetime.fromisoformat(published.replace('Z','+00:00')).astimezone(zone)
+        if str(dt.date())>=cut and dt<=now:
+            rows[key] = [str(dt.date()),dt.strftime('%H:%M'),title,key,[DESKS[program]]]
+    return rows
 
 if __name__=='__main__':
     data = json.loads(path.read_text()) if path.exists() else {'items':{}}
-    html = Path(sys.argv[1]).read_text() if len(sys.argv)>1 else urllib.request.urlopen(url,timeout=40).read().decode()
-    batch = extract(html)
-    for key,row in batch.items():
-        old = data['items'].get(key)
-        if old:
-            row[4] = sorted(set(old[4]+row[4]))
-        data['items'][key] = row
-    data['updated'] = now.strftime('%Y-%m-%d %H:%M')
-    data['items'] = {k:v for k,v in data['items'].items() if v[0]>=cut}
+    errors = []
+    with ThreadPoolExecutor(4) as pool:
+        for program,task in [(i,pool.submit(feed,i)) for i in DESKS]:
+            try:
+                batch=task.result()
+                print(DESKS[program],len(batch))
+            except Exception as exc:
+                print(DESKS[program],str(exc))
+                errors.append(DESKS[program])
+                continue
+            for key,row in batch.items():
+                old=data['items'].get(key)
+                if old:
+                    row[3]=old[3]
+                    row[4]=sorted(set(old[4]+row[4]))
+                data['items'][key]=row
+    if len(errors)==len(DESKS):
+        raise SystemExit('Inga SR-flöden kunde läsas')
+    data['missing']=errors
+    data['updated']=now.strftime('%Y-%m-%d %H:%M')
+    data['items']={k:v for k,v in data['items'].items() if v[0]>=cut}
     path.write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n')
-    print(len(batch),'artiklar från',len({n for v in batch.values() for n in v[4]}),'redaktioner')
+    if errors:
+        print('::warning::Saknade flöden: '+', '.join(errors))

@@ -183,7 +183,7 @@ async function loadSR(){
     opt.textContent=opt.dataset.label+(waiting?' · inväntar data':' ('+panels[opt.value].length+')')
    }
    if(route.selectedOptions[0].disabled)route.value='all'
-   note.textContent='Dagens urval · '+web.length+' webbartiklar från '+new Set(web.flatMap(w=>w.desks)).size+' redaktioner, varav '+web.filter(w=>w.desks.includes('Ekot')).length+' artiklar från Ekot. '+(radio.length?n+' av '+radio.length+' sändningar har rubriker. ':'Sändningsdata saknas. ')+(!ready?'Jämförelser av möjliga luckor väntar på mer underlag. ':'')+'Senaste hämtning '+data.updated+'.'
+   note.textContent='Dagens urval · '+web.length+' webbartiklar från '+new Set(web.flatMap(w=>w.desks)).size+' redaktioner, varav '+web.filter(w=>w.desks.includes('Ekot')).length+' artiklar från Ekot. '+(radio.length?n+' av '+radio.length+' sändningar har rubriker. ':'Sändningsdata saknas. ')+(!ready?'Jämförelser av möjliga luckor väntar på mer underlag. ':'')+'Senaste hämtning '+data.updated+'.'+(data.missing?.length?' Saknade flöden: '+data.missing.join(', '):'')
    out.replaceChildren()
    out.scrollTop=0
    function add(parent,tag,text){
