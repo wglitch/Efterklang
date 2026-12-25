@@ -61,6 +61,9 @@ async function loadWorld(){
   const res=await fetch('media.json')
   if(!res.ok)throw Error()
   archive=await res.json()
+  const feedTimes=Object.values(archive).map(f=>f.updated).filter(Boolean).sort()
+  const failed=Object.keys(archive).filter(k=>!archive[k].ok)
+  appendText(el("feeds"),"p","Externa flöden · senast hämtade "+(feedTimes.at(-1)||"okänt")+(failed.length?" · fel hos "+failed.join(", "):""))
   const basis=el('basis')
   const redraw=()=>draw()
   window.refreshComparison=redraw
@@ -149,6 +152,7 @@ async function loadSR(){
   const res=await fetch('srweb.json')
   if(!res.ok)throw Error()
   const data=await res.json()
+  appendText(el("feeds"),"p","SR:s webb · senast hämtad "+data.updated+(data.missing?.length?" · saknas "+data.missing.join(", "):""))
   webItems=Object.values(data.items).map(([day,time,title,slug,desks])=>({
    day,time,title,desks,source:desks.join(' / '),link:'https://www.sverigesradio.se/artikel/'+encodeURIComponent(slug)
   })).sort((a,b)=>a.time.localeCompare(b.time))
