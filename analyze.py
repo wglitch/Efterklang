@@ -41,7 +41,7 @@ def scan(url):
         return parts, [name for name,pattern in terms.items() if re.search(r"\b(?:"+pattern+r")\b",text)]
 
 if __name__=="__main__":
-    missing = [r for r in rows if str(r[4]) not in stories or str(r[4]) not in stats]
+    missing = [r for r in rows if not stories.get(str(r[4])) or str(r[4]) not in stats]
     days = sorted(set(r[0] for r in missing))
     chosen = set(days[:2]+days[-1:])
     failures = 0
@@ -50,9 +50,11 @@ if __name__=="__main__":
             continue
         try:
             parts, stats[str(key)] = scan(url)
-            if str(key) not in stories:
+            if not stories.get(str(key)):
                 earlier = [t for r in rows if r[0]==day for t in stories.get(str(r[4]),[])]
                 titles = headlines(parts)
+                if not titles:
+                    raise ValueError("Inga rubriker")
                 stories[str(key)] = list(dict.fromkeys(
                     next((old for old in earlier if similar(old,t)),t) for t in titles
                 ))

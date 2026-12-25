@@ -39,6 +39,21 @@ def summarize(text):
         valid.append(title)
     return valid
 
+def checked_summary(text):
+    """Retry malformed or empty model responses on smaller passages once."""
+    try:
+        titles = summarize(text)
+    except (json.JSONDecodeError, ValueError):
+        titles = []
+    if titles or len(text)<300:
+        return titles
+    split = text.find(" ",len(text)//2)
+    if split<0:
+        return []
+    for part in (text[:split],text[split:]):
+        titles.extend(summarize(part))
+    return titles
+
 def headlines(segments):
     chunks=[]
     block=[]
@@ -51,7 +66,7 @@ def headlines(segments):
         chunks.append(" ".join(block))
     out=[]
     for text in chunks:
-        for title in summarize(text):
+        for title in checked_summary(text):
             if not any(similar(title,old) for old in out):
                 out.append(title)
     return out
