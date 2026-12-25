@@ -17,6 +17,7 @@ jobs:
       - run: |
           python -m pip install --only-binary=:all: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu llama-cpp-python==0.3.23
           curl -fLsS --retry 3 https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf -o /tmp/q.gguf
+          python -m unittest test_rubriker
           python - <<'PY'
           from rubriker import headlines
           titles=headlines(["Kommunen i Borås har beslutat att hålla biblioteket öppet också på söndagar från nästa månad. Försöket ska pågå under våren och sedan utvärderas.", "I Kiruna har tågen börjat gå igen efter nattens snöoväder. Trafikverket säger att resenärer fortfarande får räkna med förseningar."])
@@ -34,11 +35,17 @@ jobs:
               (2901281, 600, 'https://static-cdn.sr.se/laddahem/ljudit/p1/ekospecial/2026/12/ekospecial_20261224_0525_128.mp3'),
               (2901299, 180, 'https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_senaste_nytt/2026/12/ekot_senaste_nytt_20261224_1500_128.mp3'),
           ]
-          counts=[]
+          expected={2899488:['sabotage','vapenvil','kina'],2901281:['datacenter|datahall|datacentr'],2901299:['burkina','vapenvil','turis','glasögon']}
+          import re
+          errors=[]
           for key,duration,url in samples:
               parts,_=scan(url)
               titles=headlines(parts, duration=duration, special='/ekospecial/' in url)
               print(key, titles, flush=True)
-              counts.append(len(titles))
-          assert counts==[3,1,4], counts
+              for term in expected[key]:
+                  if sum(bool(re.search(term,t,re.I)) for t in titles)!=1:
+                      errors.append((key,term))
+              if len(titles)!=len(expected[key]):
+                  errors.append((key,len(titles)))
+          assert not errors,errors
           PY

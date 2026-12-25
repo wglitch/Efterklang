@@ -27,7 +27,13 @@ def similar(a,b):
     if set(re.findall(guard,a.lower()))!=set(re.findall(guard,b.lower())):
         return False
     x,y=tokens(a),tokens(b)
-    return len(x&y)>=3 and len(x&y)>=.8*max(len(x),len(y))
+    if len(x&y)>=3 and len(x&y)>=.8*max(len(x),len(y)):
+        return True
+    # Inflections and compound words often differ on consecutive readings.
+    def roots(t):
+        return {word[:5] for word in tokens(t) if len(word)>=5}
+    l,r=roots(a),roots(b)
+    return len(l&r)>=3 and len(l&r)>=.75*max(len(l),len(r))
 
 def dedupe(titles,earlier=()):
     out=[]
@@ -58,6 +64,24 @@ def summarize(text,earlier=(),limit=16):
                  temperature=0,max_tokens=640,stop=["<|im_end|>"])
     return json.loads(response["choices"][0]["text"])
 
+def review(starts):
+    """Check proposed boundaries against repeated actors before accepting them."""
+    kept=[]
+    for index,title in sorted(starts.items()):
+        if not isinstance(title,str):
+            continue
+        if kept:
+            last,previous=kept[-1]
+            # Repeated named actors within adjacent paragraphs often signal
+            # extra details of a single event. Preserve legal developments.
+            def names(t):
+                return set(re.findall(r"\b[A-ZÅÄÖ][a-zåäö]{3,}\b|\b[A-ZÅÄÖ]{2,}\b",t))
+            if index-last<=3 and len(names(previous)&names(title))>=2:
+                if not re.search(r'anhåll|häkt|döm|åtal|frikän|grip',title,re.I):
+                    continue
+        kept.append((index,title))
+    return [t for _,t in kept]
+
 def paragraphs(segments):
     out=[]
     for part in segments:
@@ -85,9 +109,9 @@ def headlines(segments,earlier=(),duration=None,special=False):
         starts={}
         for entry in draft:
             i=entry.get('start')
-            if isinstance(i,int) and 1<=i<=len(blocks) and not any(abs(i-prev)<2 for prev in starts if len(blocks)>4):
+            if isinstance(i,int) and 1<=i<=len(blocks):
                 starts.setdefault(i,entry.get('rubrik'))
-        titles=dedupe([starts[i] for i in sorted(starts)],earlier)
+        titles=dedupe(review(starts),earlier)
         if 0<len(titles)<=limit:
             return titles
     return []
