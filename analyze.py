@@ -27,7 +27,7 @@ def scan(url):
     if not url.startswith("https://") or not urlparse(url).hostname.endswith(".sr.se"):
         raise ValueError("Okänd ljudkälla")
     if model is None:
-        model = WhisperModel(os.getenv("MODEL","base"),device="cpu",compute_type="int8",cpu_threads=3)
+        model = WhisperModel(os.getenv("MODEL","KBLab/kb-whisper-small"),device="cpu",compute_type="int8",cpu_threads=3)
     with tempfile.TemporaryDirectory() as folder:
         source = Path(folder)/"audio.mp3"
         with urllib.request.urlopen(url,timeout=60) as response, source.open("wb") as target:
@@ -43,7 +43,7 @@ def scan(url):
 if __name__=="__main__":
     missing = [r for r in rows if not stories.get(str(r[4])) or str(r[4]) not in stats]
     days = sorted(set(r[0] for r in missing))
-    chosen = set(days[:2]+days[-1:])
+    chosen = set(days[:1]+days[-1:])
     failures = 0
     for day,_,_,duration,key,url in missing:
         if day not in chosen:

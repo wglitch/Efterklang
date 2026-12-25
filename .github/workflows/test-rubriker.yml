@@ -34,9 +34,11 @@ jobs:
               (2901281, 600, 'https://static-cdn.sr.se/laddahem/ljudit/p1/ekospecial/2026/12/ekospecial_20261224_0525_128.mp3'),
               (2901299, 180, 'https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_senaste_nytt/2026/12/ekot_senaste_nytt_20261224_1500_128.mp3'),
           ]
+          counts=[]
           for key,duration,url in samples:
               parts,_=scan(url)
               titles=headlines(parts, duration=duration, special='/ekospecial/' in url)
               print(key, titles, flush=True)
-              assert 1 <= len(titles) <= (1 if key==2901281 else 4)
+              counts.append(len(titles))
+          assert counts==[3,1,4], counts
           PY
