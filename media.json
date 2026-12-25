@@ -1059,7 +1059,7 @@
     false
    ]
   ],
-  "updated": "2026-12-25 01:29",
+  "updated": "2026-12-25 01:46",
   "ok": true
  },
  "SVT": {
@@ -1765,7 +1765,7 @@
     false
    ]
   ],
-  "updated": "2026-12-25 01:29",
+  "updated": "2026-12-25 01:46",
   "ok": true
  },
  "DN": {
@@ -2569,7 +2569,7 @@
     false
    ]
   ],
-  "updated": "2026-12-25 01:29",
+  "updated": "2026-12-25 01:46",
   "ok": true
  },
  "SvD": {
@@ -2867,9 +2867,16 @@
     "Påven hoppas på längre julefrid",
     "https://www.svd.se/a/bkzrOl/paven-hoppas-pa-langre-julefrid?utm_medium=rss",
     false
+   ],
+   [
+    "2026-12-25",
+    "01:30",
+    "Tre dödade av bilbomb i Syrien",
+    "https://www.svd.se/a/Vx1wg1/tre-dodade-av-bilbomb-i-syrien?utm_medium=rss",
+    false
    ]
   ],
-  "updated": "2026-12-25 01:29",
+  "updated": "2026-12-25 01:46",
   "ok": true
  },
  "Aftonbladet": {
@@ -3139,9 +3146,16 @@
     "Påven hoppas på längre julefrid",
     "https://www.aftonbladet.se/nyheter/a/xJ4jrB/paven-hoppas-pa-langre-julefrid?utm_medium=rss",
     false
+   ],
+   [
+    "2026-12-25",
+    "01:30",
+    "Tre dödade av bilbomb i Syrien",
+    "https://www.aftonbladet.se/nyheter/a/Br3XMl/tre-dodade-av-bilbomb-i-syrien?utm_medium=rss",
+    false
    ]
   ],
-  "updated": "2026-12-25 01:29",
+  "updated": "2026-12-25 01:46",
   "ok": true
  },
  "Expressen": {
@@ -3287,7 +3301,7 @@
     false
    ]
   ],
-  "updated": "2026-12-25 01:29",
+  "updated": "2026-12-25 01:46",
   "ok": true
  }
 }
