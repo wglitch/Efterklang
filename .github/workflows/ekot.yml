@@ -17,6 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -27,10 +28,27 @@ jobs:
           python -m pip install --only-binary=:all: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu llama-cpp-python==0.3.23
           curl -fLsS --retry 3 https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf -o /tmp/q.gguf
       - id: analysis
+        timeout-minutes: 225
         run: python analyze.py
       - if: always() && steps.analysis.outcome != 'skipped'
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data.js mentions.js stories.js
-          git diff --cached --quiet || (git commit -m 'Uppdatera Ekots statistik' && git pull --rebase origin main && git push origin HEAD:main)
+          if ! git diff --cached --quiet; then
+            git commit -m 'Uppdatera Ekots statistik'
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+              test ! -d .git/rebase-merge || exit 1
+              sleep 10
+            done
+            exit 1
+          fi
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: statistik
+          path: |
+            data.js
+            stories.js
+            mentions.js

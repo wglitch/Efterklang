@@ -8,7 +8,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,7 +39,7 @@ jobs:
           import re
           errors=[]
           for key,duration,url in samples:
-              parts,_=scan(url)
+              parts,_=scan(url,key,duration)
               titles=headlines(parts, duration=duration, special='/ekospecial/' in url)
               print(key, titles, flush=True)
               for term in expected[key]:

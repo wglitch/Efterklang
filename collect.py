@@ -1,3 +1,4 @@
+from source import fetch
 import datetime as dt, json, os, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -11,7 +12,7 @@ for i, feed in enumerate(["ekot-senaste-nytt", "ekot-nyhetssandning"]):
     if os.getenv("RSS_DIR"):
         xml = (Path(os.environ["RSS_DIR"]) / (feed + ".xml")).read_bytes()
     else:
-        xml = urllib.request.urlopen("https://public-api.sr.se/rss/" + feed, timeout=60).read()
+        xml = fetch("https://public-api.sr.se/rss/" + feed)
     for item in ET.fromstring(xml).findall(".//item"):
         t = parsedate_to_datetime(item.findtext("pubDate")).astimezone(zone)
         if not start <= t.date() < end:

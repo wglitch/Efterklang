@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 import numpy as np
 from faster_whisper import WhisperModel
-from collect import rows
+from source import audio
 from rubriker import headlines, similar
 storyfile = Path("stories.js")
 stories = json.loads(storyfile.read_text().split("=",1)[1].strip().rstrip(";"))
@@ -22,7 +22,7 @@ terms = {
 path = Path("mentions.js")
 stats = json.loads(path.read_text().split("=",1)[1].strip().rstrip(";"))
 model = None
-def scan(url):
+def scan(url,key=None,duration=None):
     global model
     if not url.startswith("https://") or not urlparse(url).hostname.endswith(".sr.se"):
         raise ValueError("Okänd ljudkälla")
@@ -30,9 +30,10 @@ def scan(url):
         model = WhisperModel(os.getenv("MODEL","KBLab/kb-whisper-small"),device="cpu",compute_type="int8",cpu_threads=3)
     with tempfile.TemporaryDirectory() as folder:
         source = Path(folder)/"audio.mp3"
-        with urllib.request.urlopen(url,timeout=60) as response, source.open("wb") as target:
-            shutil.copyfileobj(response,target)
+        source.write_bytes(audio(url,key))
         raw = subprocess.check_output(["ffmpeg","-v","error","-i",str(source),"-ar","16000","-ac","1","-f","f32le","-"])
+        if duration and len(raw)/64000 < duration*.90:
+            raise ValueError("Avklippt ljud")
         segments,_ = model.transcribe(np.frombuffer(raw,"f"),language="sv",beam_size=1,condition_on_previous_text=False,temperature=0)
         parts = [s.text.strip() for s in segments]
         text = " ".join(parts).lower()
@@ -41,15 +42,28 @@ def scan(url):
         return parts, [name for name,pattern in terms.items() if re.search(r"\b(?:"+pattern+r")\b",text)]
 
 if __name__=="__main__":
+    from collect import rows
+    import time
+    deadline=time.monotonic()+12000
     missing = [r for r in rows if not stories.get(str(r[4])) or str(r[4]) not in stats]
-    days = sorted(set(r[0] for r in missing))
-    chosen = set(days[:1]+days[-1:])
+    # Interleave the most recent day and the backlog. Retry gaps on subsequent runs.
+    latest = max(r[0] for r in rows)
+    recent = [r for r in missing if r[0]==latest]
+    older = [r for r in missing if r[0]!=latest]
+    from itertools import zip_longest
+    missing = [r for pair in zip_longest(recent,older) for r in pair if r]
+    def checkpoint():
+        for dest,name,data in [(path,"mentions",stats),(storyfile,"stories",stories)]:
+            tmp=dest.with_suffix(".tmp")
+            tmp.write_text("const "+name+"="+json.dumps(data,ensure_ascii=False,sort_keys=True)+";\n")
+            tmp.replace(dest)
     failures = 0
     for day,_,_,duration,key,url in missing:
-        if day not in chosen:
-            continue
+        if time.monotonic()>deadline:
+            print("Tidsbudget nådd, återupptar nästa körning")
+            break
         try:
-            parts, stats[str(key)] = scan(url)
+            parts, stats[str(key)] = scan(url,key,duration)
             if not stories.get(str(key)):
                 earlier = [t for r in rows if r[0]==day for t in stories.get(str(r[4]),[])]
                 titles = headlines(parts,earlier,duration,special='/ekospecial/' in url)
@@ -58,11 +72,11 @@ if __name__=="__main__":
                 stories[str(key)] = list(dict.fromkeys(
                     next((old for old in earlier if similar(old,t)),t) for t in titles
                 ))
+            checkpoint()
             print(day,key,"klar",flush=True)
         except Exception as error:
-            print(key,type(error).__name__,flush=True)
+            print(key,type(error).__name__,str(error)[:120],flush=True)
             failures += 1
-    path.write_text("const mentions="+json.dumps(stats,ensure_ascii=False,sort_keys=True)+";\n")
-    storyfile.write_text("const stories="+json.dumps(stories,ensure_ascii=False,sort_keys=True)+";\n")
+    checkpoint()
     if failures:
         raise SystemExit(f"{failures} avsnitt saknas")
