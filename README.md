@@ -13,3 +13,8 @@ Rapporten mäter publicerade avsnitt och ordträffar. Den mäter inte antal unik
 Välj ett dygn i diagrammet. Direktlänkar använder #ÅÅÅÅ-MM-DD, exempelvis #2026-12-23. Rubrikerna för pilotdagen 23 december 2026 bygger på en separat AI-genomgång av tidskodade utskrifter. För fortsatta körningar använder vi Qwen3-4B lokalt på GitHubs körmaskin. Installera även llama-cpp-python och hämta modellen enligt .github/workflows/ekot.yml vid lokal körning. HEADLINE_MODEL kan ange annan sökväg till samma GGUF-fil.
 
 Varje sändning kan ge flera rubriker. Nästan likalydande rubriker återanvänds inom ett dygn. Samma nyhet kan fortfarande få olika formuleringar och olika händelser kan sammanblandas. Antal rubriker är därför inget mått på antalet unika nyheter. Källänkarna går till hela sändningar. Varken ljud eller fullständiga utskrifter sparas i repot.
+
+## Omvärldsbevakning
+Öppna #world. Sidan behöver HTTP för att hämta media.json, exempelvis via GitHub Pages. Arbetsflödet Omvärld kör media.py varannan timme och sparar ett rullande urval av rubriker, tider, källänkar och Ekot-omnämnanden från sex RSS-flöden. Vid fel behålls tidigare data och källan märks. Äldre versioner finns i Git-historiken.
+
+Tidsjämförelsen gäller första sändningsstart och tidigaste RSS-träff inom samma svenska kalenderdygn och filter, på minutnivå. Automatiken jämför normaliserade ordstammar med Dice-likhet på minst 0,5 och minst två gemensamma ord. Sex Omni-par från pilotdagen har separata kopplingar i world.js. Granska länkarna före redaktionella slutsatser. Även vid full rubriktäckning kan flöden vara ofullständiga och matchningar felaktiga.

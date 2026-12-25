@@ -1,0 +1,26 @@
+name: Omvärld
+on:
+  workflow_dispatch:
+  push:
+    paths: ['media.py', '.github/workflows/media.yml']
+  schedule:
+    - cron: '17 */2 * * *'
+permissions:
+  contents: write
+concurrency: omvarld
+jobs:
+  rss:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: collect
+        run: python3 media.py
+      - if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add media.json
+          git diff --cached --quiet || (git commit -m 'Uppdatera RSS-jämförelsen' && git pull --rebase origin main && git push origin HEAD:main)
