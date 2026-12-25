@@ -9,21 +9,22 @@
 #news a{background:#edf5ee;border-radius:8px;margin:0 6px 10px 0}
 #news p{font-size:15px}#news button{background:#123d39;color:white;padding:10px 15px;border-radius:10px;font:inherit}
 #news{scroll-margin:20px}#news h2{overflow-wrap:anywhere}
-#world select{max-width:100%;margin:4px 4px 4px 0}
-#results details{border-top:1px solid #dce5df;padding:14px 0}
-#results summary{font-weight:620;overflow-wrap:anywhere}
-#results span{display:block;color:#14675e;font:14px/1.6 system-ui;margin-top:4px}
-#results a{display:block;overflow-wrap:anywhere}
+#sr select,#world select{max-width:100%;margin:4px 4px 4px 0}
+#srList details,#results details{border-top:1px solid #dce5df;padding:14px 0}
+#srList summary,#results summary{font-weight:620;overflow-wrap:anywhere}
+#srList span,#results span{display:block;color:#14675e;font:14px/1.6 system-ui;margin-top:4px}
+#srList a,#results a{display:block;overflow-wrap:anywhere}
 #sources,#note{font-size:14px}
-#results{max-height:68vh;overflow:auto;padding-right:6px}
+#srList,#results{max-height:68vh;overflow:auto;padding-right:6px}
 header a{color:#cef699;padding:12px 0 0}
 </style>
-<header><small>EKOT　 /　 REDAKTIONELL STATISTIK</small><h1>Efterklang</h1><p id="period"></p><div id="metrics"></div><a href="#world">Omvärldsbevakning ↓</a></header>
+<header><small>EKOT　 /　 REDAKTIONELL STATISTIK</small><h1>Efterklang</h1><p id="period"></p><div id="metrics"></div><a href="#world">Omvärldsbevakning ↓</a>　<a href="#sr">Inom SR ↓</a></header>
 <section><h2>Sändningstid per dygn</h2><p>Välj en stapel för att granska dagens utbud.</p><div id="chart"></div><div id="axis"></div><p><select aria-label="Datum" id="day"></select></p><div id="detail"></div></section>
 <section id="world" hidden>
 <h2>Omvärldsbevakning</h2>
-<p>Jämför Ekots första sändning för dagen med den tidigaste RSS-tiden i urvalet. Alla tider är svenska.</p>
+<p>Jämför Ekots första sändning eller webbpublicering för dagen med den tidigaste RSS-tiden i urvalet. Alla tider är svenska.</p>
 <select aria-label="Jämförelsedag" id="worldDay"></select>
+<select aria-label="Ekotkälla" id="basis"><option value="radio">Ekot · sändningar</option><option value="web">Ekot · webb</option><option value="both">Ekot · tidigast av båda</option></select>
 <select aria-label="Medium" id="source"><option value="">Alla medier</option></select>
 <select aria-label="Jämförelse" id="kind">
 <option value="match">Möjliga matchningar</option>
@@ -38,6 +39,23 @@ header a{color:#cef699;padding:12px 0 0}
 <p id="sources"></p><p id="note"></p>
 <details><summary>Hur säker är jämförelsen?</summary><p>RSS-flödena innehåller urval och kan sakna delar av dygnet. Tiderna gäller sändningens start och artikelns RSS-tid. Ekots webb och tidigare dygn ingår inte. Att en träff saknas visar ingen säker lucka i bevakningen.</p><p>Vi jämför ord i rubrikerna. Olika händelser kan blandas ihop och samma händelse kan få flera träffar. Sex pilotpar den 23 december 2026 matchades separat. ”Nämner Ekot” söker efter Ekot eller Ekots i RSS-rubrik och beskrivning. Kontrollera alltid källorna.</p></details>
 <div id="results"></div></section>
+<section id="sr">
+<h2>Inom SR</h2>
+<p>Följ en nyhet mellan Ekots webb, sändningarna och andra redaktioner. Öppna en rubrik för att se tidsordning och källor.</p>
+<select aria-label="Dag inom SR" id="srDay"></select>
+<select aria-label="SR-redaktion" id="desk"></select>
+<select aria-label="Publiceringsväg" id="route">
+<option value="all">Alla nyhetsgrupper</option>
+<option value="shared">Flera webbredaktioner</option>
+<option value="local">Annan redaktion och Ekot</option>
+<option value="outside">Annan redaktion utan Ekot-träff</option>
+<option value="both">Ekot på webb och i radio</option>
+<option value="web">Ekots webb utan radioträff</option>
+<option value="radio">Ekots radio utan webbträff</option>
+</select>
+<p id="srCount">Hämtar SR:s nyhetslista …</p>
+<details><summary>Vad säger jämförelsen?</summary><p>En artikel räknas en gång per artikel-ID. Vi jämför liknande rubriker inom samma svenska dygn. Gemensam bevakning kan bero på samarbete eller självständiga publiceringar. Listan kan ha luckor, särskilt första dygnet. Klockslagen gäller webbpublicering respektive sändningsstart.</p><a href="https://www.sverigesradio.se/nyheter/senaste-nytt">SR:s senaste nytt ↗</a></details>
+<div id="srList"></div></section>
 <section id="news"></section><section><h2>Vad hörs i sändningarna?</h2><p id="coverage"></p><div id="topics"></div><p>Varje stapel visar hur många analyserade avsnitt som innehåller minst en träff i ordgruppen. Samma inslag kan höras flera gånger. En träff säger inget om hur länge ämnet diskuterades.</p></section>
 <section><h2>Så räknar vi</h2><p>Rullande 30 avslutade dygn i svensk tid. Längder och publiceringstider från SR:s RSS-flöden. Varje avsnitts-ID räknas en gång, även när två olika avsnitt har samma klockslag. Längderna inkluderar bland annat väder och sport.</p><p>Automatisk utskrift med Whisper base och fasta svenska sökord. Stavfel och sammanhang kan ge missade eller felaktiga träffar. Oanalyserade avsnitt ingår aldrig i nämnaren.</p><a href="https://public-api.sr.se/rss/ekot-senaste-nytt">Ekot senaste nytt</a><a href="https://public-api.sr.se/rss/ekot-nyhetssandning">Ekot nyhetssändning</a></section>
 <script src="data.js"></script><script src="stories.js"></script><script src="mentions.js"></script><script>
