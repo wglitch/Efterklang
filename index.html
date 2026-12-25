@@ -30,6 +30,7 @@ days.forEach((d,i)=>{
  b.onclick=()=>{sel.value=d;render()};el('chart').append(b)
 })
 el('axis').innerHTML='<span>'+date(days[0])+'</span><span>'+date(days.at(-1))+'</span>'
+let newsOrder='most'
 function showNews(a){
  const root=el('news')
  root.replaceChildren()
@@ -58,15 +59,39 @@ function showNews(a){
   return
  }
  add('p',groups.size+' rubriker · '+covered.length+' av '+a.length+' sändningar med rubriker')
- add('p','AI-tolkningar av talet i Ekot. Namn och sakuppgifter kan bli fel och samma nyhet kan få flera rubriker. Öppna en rubrik för att lyssna på hela sändningen hos SR.')
- for(const [title,refs] of [...groups].sort((a,b)=>b[1].length-a[1].length)){
+ add('p','AI-tolkningar av talet i Ekot. Namn och sakuppgifter kan bli fel och samma nyhet kan få flera rubriker. Tiden gäller den första sändningen med rubriken under valt dygn. Öppna en rubrik för att lyssna på hela sändningen hos SR.')
+ const controls=add('p','Sortera efter ')
+ const order=add('select','',controls)
+ order.setAttribute('aria-label','Sortera rubriker')
+ for(const [key,name] of Object.entries({most:'Flest sändningar',few:'Färst sändningar',early:'Tidigast först',late:'Senast först'})){
+  order.add(new Option(name,key))
+ }
+ order.value=newsOrder
+ const cards=[]
+ function sortCards(){
+  newsOrder=order.value
+  cards.sort((x,y)=>{
+   const count=y.count-x.count
+   const time=x.first.localeCompare(y.first)
+   if(newsOrder==='most')return count||time
+   if(newsOrder==='few')return -count||time
+   return (newsOrder==='early'?time:-time)||count
+  })
+  for(const card of cards)root.append(card.item)
+ }
+ order.onchange=sortCards
+ for(const [title,refs] of groups){
+  refs.sort((a,b)=>a[1].localeCompare(b[1]))
   const item=add('details',''),summary=add('summary',title,item)
-  add('span',refs.length>1?refs.length+' sändningar':refs[0][1],summary)
+  const first=refs[0][1]
+  cards.push({item,first,count:refs.length})
+  add('span','Först '+first+' · '+refs.length+(refs.length===1?' sändning':' sändningar'),summary)
   for(const r of refs){
    const link=add('a','▶ '+r[1]+(r[2]?' Ekot':' Senaste nytt'),item)
    link.href='https://www.sverigesradio.se/avsnitt/'+r[4];link.target='_blank';link.rel='noopener'
   }
  }
+ sortCards()
 }
 function render(){
  const a=episodes.filter(r=>!sel.value||r[0]===sel.value),m=a.filter(r=>Object.hasOwn(mentions,r[4]))
