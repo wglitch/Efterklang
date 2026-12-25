@@ -8,3 +8,8 @@ GitHub Actions försöker 02.27 och 14.27 UTC, samt manuellt under Actions → E
 
 ## Tolkning
 Rapporten mäter publicerade avsnitt och ordträffar. Den mäter inte antal unika nyheter, ämnenas sändningstid eller deltagare. Risken för systematiska fel är särskilt stor vid låg täckning. Kontrollera mot ett urval av originalen innan ni drar slutsatser.
+
+## Dagens rubriker
+Välj ett dygn i diagrammet. Direktlänkar använder #ÅÅÅÅ-MM-DD, exempelvis #2026-12-23. Rubrikerna för pilotdagen 23 december 2026 bygger på en separat AI-genomgång av tidskodade utskrifter. För fortsatta körningar använder vi Qwen3-4B lokalt på GitHubs körmaskin. Installera även llama-cpp-python och hämta modellen enligt .github/workflows/ekot.yml vid lokal körning. HEADLINE_MODEL kan ange annan sökväg till samma GGUF-fil.
+
+Varje sändning kan ge flera rubriker. Nästan likalydande rubriker återanvänds inom ett dygn. Samma nyhet kan fortfarande få olika formuleringar och olika händelser kan sammanblandas. Antal rubriker är därför inget mått på antalet unika nyheter. Källänkarna går till hela sändningar. Varken ljud eller fullständiga utskrifter sparas i repot.

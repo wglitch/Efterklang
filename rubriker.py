@@ -34,7 +34,7 @@ def summarize(text):
             continue
         if set(re.findall(r'\d+',title))-set(re.findall(r'\d+',text)):
             continue
-        if title.lower() in text.lower() and len(title)>90:
+        if title.lower() in text.lower() and len(title)>75:
             continue
         valid.append(title)
     return valid

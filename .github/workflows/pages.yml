@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: mkdir site && cp index.html data.js mentions.js site/
+      - run: mkdir site && cp index.html data.js mentions.js stories.js site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

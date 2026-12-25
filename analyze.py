@@ -5,6 +5,9 @@ from urllib.parse import urlparse
 import numpy as np
 from faster_whisper import WhisperModel
 from collect import rows
+from rubriker import headlines, similar
+storyfile = Path("stories.js")
+stories = json.loads(storyfile.read_text().split("=",1)[1].strip().rstrip(";"))
 
 terms = {
  "Ukraina":r"ukraina|ukrainsk\w*",
@@ -31,13 +34,14 @@ def scan(url):
             shutil.copyfileobj(response,target)
         raw = subprocess.check_output(["ffmpeg","-v","error","-i",str(source),"-ar","16000","-ac","1","-f","f32le","-"])
         segments,_ = model.transcribe(np.frombuffer(raw,"f"),language="sv",beam_size=1,condition_on_previous_text=False,temperature=0)
-        text = " ".join(s.text for s in segments).lower()
+        parts = [s.text.strip() for s in segments]
+        text = " ".join(parts).lower()
         if len(text)<30:
             raise ValueError("Tom transkription")
-        return [name for name,pattern in terms.items() if re.search(r"\b(?:"+pattern+r")\b",text)]
+        return parts, [name for name,pattern in terms.items() if re.search(r"\b(?:"+pattern+r")\b",text)]
 
 if __name__=="__main__":
-    missing = [r for r in rows if str(r[4]) not in stats]
+    missing = [r for r in rows if str(r[4]) not in stories or str(r[4]) not in stats]
     days = sorted(set(r[0] for r in missing))
     chosen = set(days[:2]+days[-1:])
     failures = 0
@@ -45,11 +49,18 @@ if __name__=="__main__":
         if day not in chosen:
             continue
         try:
-            stats[str(key)] = scan(url)
+            parts, stats[str(key)] = scan(url)
+            if str(key) not in stories:
+                earlier = [t for r in rows if r[0]==day for t in stories.get(str(r[4]),[])]
+                titles = headlines(parts)
+                stories[str(key)] = list(dict.fromkeys(
+                    next((old for old in earlier if similar(old,t)),t) for t in titles
+                ))
             print(day,key,"klar",flush=True)
         except Exception as error:
             print(key,type(error).__name__,flush=True)
             failures += 1
     path.write_text("const mentions="+json.dumps(stats,ensure_ascii=False,sort_keys=True)+";\n")
+    storyfile.write_text("const stories="+json.dumps(stories,ensure_ascii=False,sort_keys=True)+";\n")
     if failures:
         raise SystemExit(f"{failures} avsnitt saknas")
