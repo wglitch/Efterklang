@@ -147,7 +147,7 @@
   "9371411": [
    "2026-12-24",
    "18:54",
-   "Lastbilsolycka på E4 – vägen blockerad",
+   "Lastbilsolycka på E4 – blockerade körbanan",
    "lastbilsolycka-pa-e4-vagen-blockerad",
    [
     "Trafikredaktionen"
@@ -255,7 +255,7 @@
   "9371307": [
    "2026-12-24",
    "15:00",
-   "Biltvätt och chokladask – Det köper folk som sista minuten-julklappar hos Elin på macken",
+   "Det köper folk som sista minuten-julklappar hos Elin på macken",
    "var-kan-man-kopa-sista-minuten-julklappar",
    [
     "P4 Jönköping"
@@ -5574,13 +5574,346 @@
   "9371480": [
    "2026-12-25",
    "09:43",
-   "JUST NU: Stor vattenläcka i Uppsala – flera stadsdelar påverkas",
+   "Elin om juldagsläckan: ”Hela gatan var fylld med vatten”",
    "9371480",
    [
     "P4 Uppland"
    ]
+  ],
+  "9371507": [
+   "2026-12-25",
+   "14:00",
+   "Forskare följer myskoxar på vintern - för första gången",
+   "9371507",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9368754": [
+   "2026-12-25",
+   "12:00",
+   "Ny satsning: Här ska civila kunna rycka ut på olyckor",
+   "9368754",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9371556": [
+   "2026-12-25",
+   "17:10",
+   "Daniel Alling: Robotincidenten i Finland – en känslig fråga",
+   "9371556",
+   [
+    "Ekot"
+   ]
+  ],
+  "9365414": [
+   "2026-12-25",
+   "16:30",
+   "Region Värmland bäst på att rapportera misstänkta biverkningar",
+   "9365414",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371541": [
+   "2026-12-25",
+   "15:54",
+   "Kristna firar jul i Nasaret – försöker lägga oron åt sidan",
+   "9371541",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371547": [
+   "2026-12-25",
+   "15:47",
+   "Felicia Hassan: ”Hade kunnat göra mycket stor skada”",
+   "9371547",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371530": [
+   "2026-12-25",
+   "13:21",
+   "Skjutningarna halveras – för andra året i rad",
+   "9371530",
+   [
+    "Ekot"
+   ]
+  ],
+  "9368973": [
+   "2026-12-25",
+   "13:14",
+   "Stödet till Ukraina minskar i Polen: ”Det räcker nu”",
+   "9368973",
+   [
+    "Ekot"
+   ]
+  ],
+  "9370014": [
+   "2026-12-25",
+   "13:01",
+   "Kungens jultal: Vi har utmaningar som inte stannar vid nationsgränser",
+   "9370014",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371520": [
+   "2026-12-25",
+   "12:27",
+   "Ebba Busch (KD) kallar upp Rysslands ambassadör",
+   "9371520",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371517": [
+   "2026-12-25",
+   "12:27",
+   "Huovinen om misstänkta ryska roboten: ”Extremt allvarligt”",
+   "9371517",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371505": [
+   "2026-12-25",
+   "11:47",
+   "Finland: Troligen en rysk robot i finskt luftrum",
+   "9371505",
+   [
+    "Ekot"
+   ]
+  ],
+  "9370048": [
+   "2026-12-25",
+   "11:07",
+   "80-åringen väljs in i Hall of fame: ”På tiden”",
+   "9370048",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9371535": [
+   "2026-12-25",
+   "14:16",
+   "Hanna om nya Harry Potter-serien: Barnskådespelarna ser jättebra ut",
+   "9371535",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9371483": [
+   "2026-12-25",
+   "11:16",
+   "Patient med bröstsmärtor skickades hem – hittades senare död",
+   "9371483",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9370977": [
+   "2026-12-25",
+   "11:58",
+   "Max ska se nya Harry Potter – trots kritiken mot Rowling",
+   "9370977",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9371013": [
+   "2026-12-25",
+   "14:00",
+   "Lättare att handla sprit med Systembolagets nya självscanning",
+   "9371013",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9371524": [
+   "2026-12-25",
+   "12:46",
+   "Dubbla olyckor – polisen varnar för hala väglaget",
+   "9371524",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9370937": [
+   "2026-12-25",
+   "13:15",
+   "Logopeden: ”Tvinga inte barn att äta julmat”",
+   "9370937",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9368462": [
+   "2026-12-25",
+   "12:04",
+   "Så delas middagsnotan rättvist: ”Skicka en förfrågan”",
+   "9368462",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9371488": [
+   "2026-12-25",
+   "10:28",
+   "Försvunnet äldre par i Norrtälje – man och kvinna hittade avlidna",
+   "9371488",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9371485": [
+   "2026-12-25",
+   "15:58",
+   "Flera hundra deltog i julbadet i Fiskebäck – i fyragradigt vatten",
+   "9371485",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9366173": [
+   "2026-12-25",
+   "11:55",
+   "Hunden får följa med in i matbutiken — åker i korgen",
+   "9366173",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9371490": [
+   "2026-12-25",
+   "10:52",
+   "Två brännskadade i källarbrand i Göteborg",
+   "9371490",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9343511": [
+   "2026-12-25",
+   "12:45",
+   "Mer musik för mindre pengar – 100 barn i kö till skolan",
+   "9343511",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9371512": [
+   "2026-12-25",
+   "11:59",
+   "SMHI varnar för plötslig ishalka längs Norrlandskusten",
+   "9371512",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9371527": [
+   "2026-12-25",
+   "12:59",
+   "Misstankarna försvagade – man frisläppt efter kvinnas död",
+   "9371527",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9371540": [
+   "2026-12-25",
+   "16:00",
+   "Efter läckan: Drabbade får hämta vatten vid brandpost",
+   "9371540",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9371523": [
+   "2026-12-25",
+   "12:49",
+   "Boende påverkade efter läckan – Sture: ”Vi har fått in en del vatten”",
+   "9371523",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9371072": [
+   "2026-12-25",
+   "12:00",
+   "Emilia får fler barn att stanna kvar i simningen – kan få pris",
+   "9371072",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9371518": [
+   "2026-12-25",
+   "12:21",
+   "Kattpensionatet fullt – så firar katterna jul hemifrån",
+   "9371518",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9371472": [
+   "2026-12-25",
+   "11:49",
+   "Efter bråkig hundpromenad – man misstänks för rattfylleri",
+   "9371472",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9371494": [
+   "2026-12-25",
+   "11:03",
+   "Buss och bil i krock i Lindvallen – Fjällvägen öppen igen",
+   "9371494",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9368981": [
+   "2026-12-25",
+   "18:00",
+   "Garpenlöv: Så går det för Sverige i JVM",
+   "9368981",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371560": [
+   "2026-12-25",
+   "18:14",
+   "Olycka med flera fordon – E18 avstängd",
+   "9371560",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9371496": [
+   "2026-12-25",
+   "11:17",
+   "Tågen kör igen mellan Hässleholm och Karlskrona – efter tidigare stopp",
+   "9371496",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9371491": [
+   "2026-12-25",
+   "10:52",
+   "Vägen öppen igen efter tidigare krock vid Lindvallen",
+   "9371491",
+   [
+    "Trafikredaktionen"
+   ]
   ]
  },
- "updated": "2026-12-25 10:10",
+ "updated": "2026-12-25 18:16",
  "missing": []
 }
