@@ -103,7 +103,10 @@ function showNews(a){
   return
  }
  add('p',groups.size+' rubriker · '+covered.length+' av '+a.length+' sändningar med rubriker')
- add('p','AI-tolkningar av talet i Ekot. Namn och sakuppgifter kan bli fel och samma nyhet kan få flera rubriker. Tiden gäller den första sändningen med rubriken under valt dygn. Öppna en rubrik för att lyssna på hela sändningen hos SR.')
+ const method=['2026-12-23','2026-12-24'].includes(sel.value)
+  ? 'AI-rubriker efter separat genomgång av utskrifterna.'
+  : 'Automatiska AI-rubriker utan fullständig eftergranskning.'
+ add('p',method+' Namn och sakuppgifter kan bli fel och samma nyhet kan få flera rubriker. Tiden gäller den första sändningen med rubriken under valt dygn. Öppna en rubrik för att lyssna på hela sändningen hos SR.')
  const controls=add('p','Sortera efter ')
  const order=add('select','',controls)
  order.setAttribute('aria-label','Sortera rubriker')
