@@ -1,11 +1,11 @@
-"""Count episodes containing selected Swedish terms. Never save speech."""
+"""Count episodes containing selected Swedish terms. Keep only encrypted timed transcripts."""
 import json, re, subprocess, tempfile, urllib.request, shutil, os
 from pathlib import Path
 from urllib.parse import urlparse
 import numpy as np
 from faster_whisper import WhisperModel
 from source import audio
-from rubriker import headlines, similar
+
 storyfile = Path("stories.js")
 stories = json.loads(storyfile.read_text().split("=",1)[1].strip().rstrip(";"))
 
@@ -22,7 +22,15 @@ terms = {
 path = Path("mentions.js")
 stats = json.loads(path.read_text().split("=",1)[1].strip().rstrip(";"))
 model = None
-def scan(url,key=None,duration=None):
+def encrypt(record):
+    folder=Path("encrypted")
+    folder.mkdir(exist_ok=True)
+    target=folder/(str(record["id"])+".cms")
+    blob=subprocess.check_output(["openssl","cms","-encrypt","-binary","-aes-256-gcm","-outform","DER","archive.pem"],
+        input=json.dumps(record,ensure_ascii=False).encode())
+    target.write_bytes(blob)
+
+def scan(url,key=None,duration=None,metadata=None):
     global model
     if not url.startswith("https://") or not urlparse(url).hostname.endswith(".sr.se"):
         raise ValueError("Okänd ljudkälla")
@@ -35,49 +43,38 @@ def scan(url,key=None,duration=None):
         if duration and len(raw)/64000 < duration*.90:
             raise ValueError("Avklippt ljud")
         segments,_ = model.transcribe(np.frombuffer(raw,"f"),language="sv",beam_size=1,condition_on_previous_text=False,temperature=0)
-        parts = [s.text.strip() for s in segments]
+        timed = [[round(s.start,2),round(s.end,2),s.text.strip()] for s in segments]
+        parts = [s[2] for s in timed]
         text = " ".join(parts).lower()
         if len(text)<30:
             raise ValueError("Tom transkription")
+        if metadata:
+            encrypt(dict(metadata,id=key,duration=duration,segments=timed))
         return parts, [name for name,pattern in terms.items() if re.search(r"\b(?:"+pattern+r")\b",text)]
 
 if __name__=="__main__":
     from collect import rows
     import time
     deadline=time.monotonic()+12000
-    missing = [r for r in rows if not stories.get(str(r[4])) or str(r[4]) not in stats]
-    # Interleave the most recent day and the backlog. Retry gaps on subsequent runs.
-    latest = max(r[0] for r in rows)
-    recent = [r for r in missing if r[0]==latest]
-    older = [r for r in missing if r[0]!=latest]
-    for group in (recent,older):
-        group.sort(key=lambda r:str(r[4]) in stats)
-    from itertools import zip_longest
-    missing = [r for pair in zip_longest(recent,older) for r in pair if r]
+    index=Path("archived.json")
+    archived=json.loads(index.read_text()) if index.exists() else {}
+    missing=sorted((r for r in rows if str(r[4]) not in archived),key=lambda r:r[0],reverse=True)
     def checkpoint():
         for dest,name,data in [(path,"mentions",stats),(storyfile,"stories",stories)]:
             tmp=dest.with_suffix(".tmp")
             tmp.write_text("const "+name+"="+json.dumps(data,ensure_ascii=False,sort_keys=True)+";\n")
             tmp.replace(dest)
     failures = 0
-    for day,_,_,duration,key,url in missing:
+    for day,clock,feed,duration,key,url in missing:
         if time.monotonic()>deadline:
             print("Tidsbudget nådd, återupptar nästa körning")
             break
         try:
-            parts, stats[str(key)] = scan(url,key,duration)
-            if not stories.get(str(key)):
-                earlier = [t for r in rows if r[0]==day for t in stories.get(str(r[4]),[])]
-                titles = headlines(parts,earlier,duration,special='/ekospecial/' in url)
-                if not titles:
-                    raise ValueError("Inga rubriker")
-                stories[str(key)] = list(dict.fromkeys(
-                    next((old for old in earlier if similar(old,t)),t) for t in titles
-                ))
+            _, stats[str(key)] = scan(url,key,duration,dict(date=day,time=clock,feed=feed))
             checkpoint()
             print(day,key,"klar",flush=True)
         except Exception as error:
-            print(key,type(error).__name__,str(error)[:120],flush=True)
+            print(key,type(error).__name__,flush=True)
             failures += 1
     checkpoint()
     if failures:

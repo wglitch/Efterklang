@@ -1,0 +1,4 @@
+
+encrypted/
+*privat*.pem
+__pycache__/

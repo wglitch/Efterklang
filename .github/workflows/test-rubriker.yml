@@ -29,7 +29,8 @@ jobs:
           sudo apt-get install -y ffmpeg
           python -m pip install faster-whisper==1.2.1
           python - <<'PY'
-          from analyze import scan, headlines
+          from analyze import scan
+          from rubriker import headlines
           samples = [
               (2899488, 120, 'https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261224_0000.mp3'),
               (2901281, 600, 'https://static-cdn.sr.se/laddahem/ljudit/p1/ekospecial/2026/12/ekospecial_20261224_0525_128.mp3'),

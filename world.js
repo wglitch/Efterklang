@@ -1,13 +1,26 @@
 const world=document.getElementById('world')
-const skip=new Set('efter före under över inte utan detta denna enligt fler flera många första andra säger eller från att som ska till med för och mot ett har när vid han hon nya den det nya upp kan var blir vill finns sina även misstänkt misstänkta'.split(' '))
+const skip=new Set('efter före under över inte utan detta denna enligt fler flera många första andra säger eller från att som ska till med för och mot ett har när vid han hon nya den det nya upp kan var blir vill finns sina även misstänkt misstänkta person personer uppger uppgifter rapporterar blivit döda död två tre man kvinna fick hade hittat allvarligt'.split(' '))
 function words(title){
  return new Set((title.toLowerCase().replaceAll('kyjiv','kyiv').match(/[a-zåäöéü0-9]{3,}/g)||[])
  .filter(w=>!skip.has(w)).map(w=>w.length>6?w.slice(0,6):w))
 }
 function score(a,b){
  const shared=[...a].filter(w=>b.has(w))
- if(shared.length<2||!shared.some(w=>w.length>=5))return 0
- return 2*shared.length/(a.size+b.size)
+ const value=2*shared.length/(a.size+b.size)
+ if(!shared.some(w=>w.length>=5))return 0
+ if(shared.length<3 && !(shared.length===2 && value>=.8 && shared.every(w=>w.length>=5)))return 0
+ return value>=.6?value:0
+}
+function closest(tokens,groups,title){
+ const exact=groups.find(g=>g.title.toLowerCase()===title.toLowerCase())
+ if(exact)return exact
+ let top=0,second=0,winner
+ for(const g of groups){
+  const value=score(tokens,g.words)
+  if(value>top){second=top;top=value;winner=g}
+  else second=Math.max(second,value)
+ }
+ return top-second>=.1?winner:undefined
 }
 // Six pilot pairs reviewed against article publication times on 23 December.
 const pilot={Qrx0Kq:'Röda Korsets kontor',Oy3JaA:'Närmare hundra magsjuka',kM3L7k:'Omkring 300 svenskar',PvyzaR:'Polis i Brasilien', '1v7GLM':'USA uppger att tullpausen',oM6zLW:'Många villaägare'}
@@ -19,11 +32,7 @@ function matchDay(day,rows,articles,web=[]){
  const groups=[...eco.values()]
  for(const art of web){
   const tokens=words(art.title)
-  let group,best=.499
-  for(const g of groups){
-   const value=score(tokens,g.words)
-   if(value>best){best=value;group=g}
-  }
+  let group=closest(tokens,groups,art.title)
   if(!group){
    group={title:art.title,words:tokens,articles:[]}
    groups.push(group)
@@ -39,11 +48,7 @@ function matchDay(day,rows,articles,web=[]){
   art.pilot=!!group
   if(!group){
    const tokens=words(art.title)
-   let best=art.desks ? .59 : .499
-   for(const g of groups){
-    const value=score(tokens,g.words)
-    if(value>best){best=value;group=g}
-   }
+   group=closest(tokens,groups,art.title)
    if(!group){
     group={title:art.title,words:tokens,articles:[]}
     groups.push(group)
@@ -156,6 +161,8 @@ async function loadSR(){
   webItems=Object.values(data.items).map(([day,time,title,slug,desks])=>({
    day,time,title,desks,source:desks.join(' / '),link:'https://www.sverigesradio.se/artikel/'+encodeURIComponent(slug)
   })).sort((a,b)=>a.time.localeCompare(b.time))
+  ekotWeb=webItems.filter(x=>x.desks.includes('Ekot'))
+  showNews(episodes.filter(r=>!sel.value||r[0]===sel.value))
   const dates=[...new Set([...days,...webItems.map(w=>w.day)])].sort().reverse()
   for(const d of dates)day.add(new Option(date(d),d))
   day.value=sel.value||dates.find(d=>days.includes(d)&&webItems.some(w=>w.day===d))||dates[0]
@@ -213,6 +220,6 @@ async function loadSR(){
   draw()
   window.refreshComparison?.()
   if(location.hash==='#sr')el('sr').scrollIntoView()
- }catch(err){note.textContent='SR:s webbdata kunde inte hämtas.';console.error(err)}
+ }catch(err){if(ekotWeb===null){ekotWeb=false;showNews(episodes.filter(r=>r[0]===sel.value))}note.textContent='SR:s webbdata kunde inte hämtas.';console.error(err)}
 }
 loadSR()

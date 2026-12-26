@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import shutil
 import sys
+import os
 
 def combine(current,incoming):
     return {**incoming,**{k:v for k,v in current.items() if v or k not in incoming}}
@@ -11,7 +12,14 @@ def read(file):
     return json.loads(file.read_text().split('=',1)[1].strip().rstrip(';'))
 
 def publish(dest):
-    for name in ['stories','mentions']:
+    if os.getenv("ARCHIVE_ID"):
+        index=dest/"archived.json"
+        archived=json.loads(index.read_text()) if index.exists() else {}
+        for file in Path("encrypted").glob("*.cms"):
+            archived[file.stem]=os.environ["ARCHIVE_ID"]
+        active={str(r[4]) for r in read(Path("data.js"))}
+        index.write_text(json.dumps({k:v for k,v in archived.items() if k in active},sort_keys=True,indent=1)+"\n")
+    for name in ['mentions']:
         local=Path(name+'.js')
         target=dest/local
         old=read(target)

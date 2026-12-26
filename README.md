@@ -2,15 +2,18 @@
 Statistik från Ekots två öppna RSS-flöden. Öppna index.html lokalt eller använd GitHub Pages med Settings → Pages → Source → GitHub Actions. Kör sedan Actions → Publicera statistik → Run workflow. Nästa publicering sker efter varje Ekot-körning. Inga ljud eller utskrifter i repot.
 
 ## Körning
-Python 3.12 och ffmpeg behövs. Installera med `python -m pip install faster-whisper==1.2.1 numpy`. Kör `python collect.py` för 30 avslutade dygn eller `python analyze.py` för både insamling och talanalys. KBLab/kb-whisper-small hämtas första gången. Analysen sparar rubriker och matchande ordgrupper per avsnitts-ID. Sökorden finns i analyze.py. Startdata för 23 december kommer från pilotens Whisper-utskrifter med något andra avkodningsinställningar.
+Python 3.12 och ffmpeg behövs. Installera med `python -m pip install faster-whisper==1.2.1 numpy`. Kör `python collect.py` för 30 avslutade dygn eller `python analyze.py` för både insamling och talanalys. KBLab/kb-whisper-small hämtas första gången. Analysen sparar krypterade tidskodade utskrifter och matchande ordgrupper per avsnitts-ID. Sökorden finns i analyze.py. Startdata för 23 december kommer från pilotens Whisper-utskrifter med något andra avkodningsinställningar.
 
-GitHub Actions försöker 02.27 och 14.27 UTC, samt manuellt under Actions → Ekot. Varje gång prioriteras senaste saknade dygnet och det äldsta i fönstret. Misslyckade avsnitt försöks igen. Kontrollera röda körningar och täckning i sidan. Kommandot behöver skrivrättighet på main. Tidigare träffar behålls i mentions.js. Byt inte ordlista utan att räkna om tidigare resultat.
+GitHub Actions försöker 02.27 och 14.27 UTC, samt manuellt under Actions → Ekot. Varje gång prioriteras de senaste saknade dygnen. Misslyckade avsnitt försöks igen. Kontrollera röda körningar och täckning i sidan. Kommandot behöver skrivrättighet på main. Tidigare träffar behålls i mentions.js. Byt inte ordlista utan att räkna om tidigare resultat.
 
 ## Tolkning
 Rapporten mäter publicerade avsnitt och ordträffar. Den mäter inte antal unika nyheter, ämnenas sändningstid eller deltagare. Risken för systematiska fel är särskilt stor vid låg täckning. Kontrollera mot ett urval av originalen innan ni drar slutsatser.
 
 ## Dagens rubriker
-Välj ett dygn i diagrammet. Direktlänkar använder #ÅÅÅÅ-MM-DD, exempelvis #2026-12-23. Rubrikerna för pilotdagen 23 december 2026 bygger på en separat AI-genomgång av tidskodade utskrifter. För fortsatta körningar använder vi Qwen3-4B lokalt på GitHubs körmaskin. Installera även llama-cpp-python och hämta modellen enligt .github/workflows/ekot.yml vid lokal körning. HEADLINE_MODEL kan ange annan sökväg till samma GGUF-fil.
+Välj ett dygn i diagrammet. Direktlänkar använder #ÅÅÅÅ-MM-DD, exempelvis #2026-12-23. Radio och webb visas i samma lista. Pilotdagarna 23 och 24 december 2026 bygger på separat AI-genomgång. Nya radiorubriker och matchningar granskas på begäran i omgångar. Äldre automatiska rubriker kan innehålla fel.
+
+## Underlag för genomgång
+Ekot använder OpenSSL CMS och det publika certifikatet archive.pem. Bara krypterade filer laddas upp som Actions-artefakter i 30 dagar. archived.json kopplar avsnitt till artefakt-ID efter lyckad uppladdning. Förvara den privata nyckeln utanför repot. Den som har den kan läsa arkivet. Med autentiserad gh och OpenSSL 3 kan du hämta ett datumintervall till en ny lokal katalog med exempelvis `python batch.py 2026-12-24 2026-12-25 ~/Efterklang-privat.pem ~/granskning`. Radera klartexten efter granskning. Publicera endast rubriker i stories.js.
 
 Varje sändning kan ge flera rubriker. Nästan likalydande rubriker återanvänds inom ett dygn. Samma nyhet kan fortfarande få olika formuleringar och olika händelser kan sammanblandas. Antal rubriker är därför inget mått på antalet unika nyheter. Källänkarna går till hela sändningar. Varken ljud eller fullständiga utskrifter sparas i repot.
 

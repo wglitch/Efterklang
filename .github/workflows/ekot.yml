@@ -26,17 +26,21 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg
           python -m pip install faster-whisper==1.2.1 numpy
-          python -m pip install --only-binary=:all: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu llama-cpp-python==0.3.23
-          curl -fLsS --retry 3 https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf -o /tmp/q.gguf
       - id: analysis
         timeout-minutes: 225
         run: python analyze.py
       - if: always() && steps.analysis.outcome != 'skipped'
+        id: archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: utskrifter-${{ github.run_id }}-${{ github.run_attempt }}
+          path: encrypted/*.cms
+          retention-days: 30
+          if-no-files-found: ignore
+      - if: always() && steps.analysis.outcome != 'skipped'
         env:
-          GH_TOKEN: ${{ github.token }}
+          ARCHIVE_ID: ${{ steps.archive.outputs.artifact-id }}
         run: |
-          # Fail closed for titles. Statistics are independent of this check.
-          tested=$(gh run list --workflow test-rubriker.yml --branch main --status completed --limit 1 --json headSha,conclusion --jq '.[0] | select(.conclusion=="success") | .headSha' || true)
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           for i in 1 2 3; do
@@ -45,23 +49,10 @@ jobs:
             git worktree add --detach "$dest" FETCH_HEAD
             python merge_results.py "$dest"
             git -C "$dest" add data.js mentions.js
-            files=(rubriker.py analyze.py source.py .github/workflows/test-rubriker.yml)
-            if [[ "$tested" =~ ^[0-9a-f]{40}$ ]] && git diff --quiet "$tested" HEAD -- "${files[@]}" && git diff --quiet "$tested" FETCH_HEAD -- "${files[@]}"; then
-              git -C "$dest" add stories.js
-            else
-              echo "::warning::Nya rubriker inväntar godkänt test. Se statistikfilen."
-            fi
+            if [ -n "$ARCHIVE_ID" ]; then git -C "$dest" add archived.json; fi
             if git -C "$dest" diff --cached --quiet; then exit 0; fi
             git -C "$dest" commit -m 'Uppdatera Ekots statistik'
             if git -C "$dest" push origin HEAD:main; then exit 0; fi
             sleep 10
           done
           exit 1
-      - if: always() && steps.analysis.outcome != 'skipped'
-        uses: actions/upload-artifact@v4
-        with:
-          name: statistik
-          path: |
-            data.js
-            stories.js
-            mentions.js
