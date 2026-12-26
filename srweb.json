@@ -12,7 +12,7 @@
   "9371433": [
    "2026-12-24",
    "22:44",
-   "Drunkning i hamnen i Helsingborg – en till sjukhus",
+   "Drunkningslarm i hamnen i Helsingborg – en till sjukhus",
    "sokinsats-efter-drunkningslarm-i-helsingborg",
    [
     "P4 Malmöhus"
@@ -6807,13 +6807,211 @@
   "9371679": [
    "2026-12-26",
    "13:34",
-   "Bil voltade utanför Bruzaholm – väg 40 avstängd",
+   "Bil voltade utanför Bruzaholm på väg 40",
    "9371679",
    [
     "Trafikredaktionen"
    ]
+  ],
+  "9371694": [
+   "2026-12-26",
+   "19:42",
+   "Växande it-hot mot svenska företag: ”Många förstår inte allvaret”",
+   "9371694",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371721": [
+   "2026-12-26",
+   "17:57",
+   "Mellandagsrean omsprungen av Black Friday – men inte oviktig",
+   "9371721",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371705": [
+   "2026-12-26",
+   "16:48",
+   "Mordhot mot politiker i Israel – oron för våld växer",
+   "9371705",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371704": [
+   "2026-12-26",
+   "16:15",
+   "Kaos vid matudelning i Nigeria – 20 kvinnor döda",
+   "9371704",
+   [
+    "Ekot"
+   ]
+  ],
+  "9367252": [
+   "2026-12-26",
+   "15:16",
+   "EU-kommissionen vill sätta stopp för djurhållning i bur",
+   "9367252",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371686": [
+   "2026-12-26",
+   "15:13",
+   "Dödsdömda premiärministerns återkomst skakar Bangladesh",
+   "9371686",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371733": [
+   "2026-12-26",
+   "19:12",
+   "Kraftig brand på bilverkstad i Helsingborg – inte under kontroll",
+   "9371733",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9371713": [
+   "2026-12-26",
+   "16:47",
+   "Riksdagsledamoten Rose-Marie Carlsson (S) är död",
+   "9371713",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9371684": [
+   "2026-12-26",
+   "15:04",
+   "Snöfritt jullov ger ett uppsving för biografen: ”Bra med folk just nu”",
+   "9371684",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9371106": [
+   "2026-12-26",
+   "16:00",
+   "18-åring filmade poliser i Kristianstad – döms till böter",
+   "9371106",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9371729": [
+   "2026-12-26",
+   "19:02",
+   "Polis omringade villa på Lidingö – tjuven lyckades ändå fly",
+   "9371729",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9365092": [
+   "2026-12-26",
+   "19:00",
+   "Räddningstjänsten: Då ska du testa din brandvarnare",
+   "9365092",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9371676": [
+   "2026-12-26",
+   "16:54",
+   "Stadsmissionen serverade julbord i dagarna tre",
+   "9371676",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9371718": [
+   "2026-12-26",
+   "18:05",
+   "VSK vinner annandagsderbyt: ”Jag känner mig lite tung efter julmaten”",
+   "9371718",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9371737": [
+   "2026-12-26",
+   "19:41",
+   "Gripen vann annandagsderbyt mot IFK Vänersborg",
+   "9371737",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9371698": [
+   "2026-12-26",
+   "15:42",
+   "Vänersborg föll mot Villa i annandagsderbyt",
+   "9371698",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9371687": [
+   "2026-12-26",
+   "14:57",
+   "Olycka i Linköping – buss och bil har krockat",
+   "9371687",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9371724": [
+   "2026-12-26",
+   "18:07",
+   "Sandviken vände – efter Edlunds målshow: ”Dags att vakna”",
+   "9371724",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371703": [
+   "2026-12-26",
+   "16:10",
+   "Hammarby förstörde Sirius hemmafest: ”Rasar ihop”",
+   "9371703",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371688": [
+   "2026-12-26",
+   "15:52",
+   "Marcus Lantz lämnar IFK Göteborg",
+   "9371688",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371710": [
+   "2026-12-26",
+   "16:36",
+   "Väg 27 åter öppen efter kökrock med tre bilar",
+   "9371710",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9370148": [
+   "2026-12-26",
+   "15:00",
+   "Mexikansk författare gripen – roman ska ha inspirerat mördare",
+   "9370148",
+   [
+    "Kulturnytt"
+   ]
   ]
  },
- "updated": "2026-12-26 14:25",
+ "updated": "2026-12-26 19:56",
  "missing": []
 }
