@@ -3,6 +3,7 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:720px;padding:20px;background:#f7f5ee;color:#153d39;font:17px/1.5 system-ui}header,section,details{padding:clamp(16px,4vw,30px);border-radius:22px;background:white;margin:14px 0}
 header,button{background:#123d39;color:white}header a{color:#d2f69c}h1,h2{font-family:Georgia;margin:8px 0;line-height:1.15}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #abc2b9;border-radius:12px;max-width:100%}button,summary{cursor:pointer;font-weight:bold}button:disabled{opacity:.5}#play,#next{background:#c9ef94;color:#123d39}progress,audio,textarea{width:100%;accent-color:#578433}a{color:inherit}small{display:block}label{display:block;padding:9px 5px}label:has(:checked){background:#edf8dc;border-radius:8px}input{accent-color:#16463f}p{margin:10px 0}fieldset{border:0;padding:0;margin:20px 0}legend,summary{font-weight:bold}footer{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}#warning{color:#a03916}
+dialog{color:inherit;width:min(92vw,460px);border:0;border-radius:22px;padding:24px}dialog::backdrop{background:#092824aa}dialog button{width:100%;margin-top:10px}#more{background:#c9ef94;color:#123d39}#review{background:white;color:inherit}
 </style>
 <header><a href="./">← Efterklang</a><h1>De sex nyhetsbehoven</h1>
 Lyssna på hela nyheten. Vad får publiken ut av just den här versionen? Bedöm funktionen utan att betygsätta kvaliteten. Välj ett huvudbehov och ange hur säker du är.
@@ -25,6 +26,13 @@ Lyssna på hela nyheten. Vad får publiken ut av just den här versionen? Bedöm
 <p id="saved">Svaren sparas i den här webbläsaren. Ladda ner filen och lämna den till testledaren. Ingen automatisk inskickning.</p>
 <label>Bedömarkod, utan namn <input id="code" maxlength="20" size="10"></label>
 <button id="download">Hämta mina svar · CSV</button></section>
+<dialog id="finish" aria-labelledby="thanks">
+<small id="result"></small><h2 id="thanks">Tack för dina svar!</h2>
+<p id="summary"></p><p>För att lämna in svaren behöver du ladda ner filen och skicka den till testledaren. Inget skickas automatiskt.</p>
+<button id="export">Gå till nedladdning</button>
+<button id="more"></button>
+<button id="review">Tillbaka till mina svar</button>
+</dialog>
 <script>
 const $=id=>document.getElementById(id), needs=[
 ['Ge mig koll','Vad har hänt och vad leder det till? Snabba uppdateringar, senaste nytt och sammanfattningar. Svarar på vem, vad, var, när och hur.'],
@@ -46,8 +54,34 @@ for(const [name,desc] of [...needs,['Går inte att bedöma','']]){
  $('choices').innerHTML+='<label><input type="radio" name="main" value="'+name+'"> '+name+'</label>'
 }
 for(let n=0;n<5;n++)$('pass').add(new Option('Pass '+(n+1),n))
+const done=id=>answers[id]?.main&&answers[id].confidence
+function missing(start){
+ return data.findIndex((x,i)=>i>=start&&i<start+10&&!done(x.id))
+}
+function finish(){
+ sound.pause()
+ const start=pos-pos%10
+ const next=[1,2,3,4].map(n=>(start+n*10)%50).find(i=>missing(i)>=0)
+ $('result').textContent='Pass '+(start/10+1)+' · 10 av 10 ljud bedömda'
+ $('summary').textContent=next===undefined?'Du är klar med alla 50 ljud.':'Passet är klart. Vill du lämna in dina svar eller fortsätta?'
+ $('more').hidden=next===undefined
+ if(next!==undefined){
+  const count=data.slice(next,next+10).filter(x=>!done(x.id)).length
+  $('more').textContent='Fortsätt med pass '+(next/10+1)+' · '+count+' ljud kvar'
+  $('more').onclick=()=>{$('finish').close();show(missing(next))}
+ }
+ $('finish').showModal()
+}
+$('review').onclick=()=>$('finish').close()
+$('export').onclick=()=>{
+ $('finish').close()
+ const target=$('code').value.trim()?$('download'):$('code')
+ target.focus()
+ target.scrollIntoView({block:'center'})
+}
 function progress(){
- const done=id=>answers[id]?.main&&answers[id].confidence
+ const complete=missing(pos-pos%10)<0
+ $('next').textContent=complete?'Passet klart ✓':pos%10===9?'Till obesvarat ljud →':'Nästa →'
  const count=data.filter(x=>done(x.id)).length
  $('bar').value=count
  $('status').textContent=count+' av 50 bedömda · '+data.slice(pos-pos%10,pos-pos%10+10).filter(x=>done(x.id)).length+' av 10 i passet'
@@ -59,13 +93,15 @@ function sync(){
  for(const o of $('extra').options)o.disabled=!!main&&o.value===main
  if($('extra').disabled||$('extra').value===main)$('extra').value=''
 }
-function save(){
+function save(event){
+ const wasDone=done(data[pos].id)
  sync()
  answers[data[pos].id]={main:form.elements.main.value,extra:$('extra').value,confidence:$('confidence').value,note:$('note').value}
  answers.code=$('code').value.trim()
  answers.pos=pos
  try{localStorage.setItem(key,JSON.stringify(answers))}catch{$('saved').textContent='Lokal lagring blockerad. Hämta filen innan du lämnar sidan.'}
  progress()
+ if(event?.target.form===form&&!wasDone&&missing(pos-pos%10)<0)finish()
 }
 function clock(t){return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')}
 function show(i){
@@ -88,7 +124,7 @@ function show(i){
  if(a.main)form.elements.main.value=a.main
  for(const field of ['extra','confidence','note'])$(field).value=a[field]||''
  $('prev').disabled=!i
- $('next').disabled=i===49
+
  sync();progress()
  window.scrollTo(0,0)
 }
@@ -98,7 +134,11 @@ $('play').onclick=()=>{sound.currentTime=data[pos].start;sound.play().catch(()=>
 $('pass').onchange=e=>show(+e.target.value*10)
 $('item').onchange=e=>show(+e.target.value)
 $('prev').onclick=()=>show(pos-1)
-$('next').onclick=()=>show(pos+1)
+$('next').onclick=()=>{
+ const gap=missing(pos-pos%10)
+ if(gap<0)finish()
+ else show(pos%10===9?gap:pos+1)
+}
 form.oninput=$('code').oninput=save
 $('download').onclick=()=>{
  save()
