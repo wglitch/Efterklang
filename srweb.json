@@ -7275,7 +7275,7 @@
   "9278476": [
    "2026-12-27",
    "05:14",
-   "Två anhållna efter dödsskjutning i södra Stockholm",
+   "Två anhållna efter dubbelmordet i Tallkrogen",
    "9278476",
    [
     "P4 Stockholm"
@@ -7815,7 +7815,7 @@
   "9371841": [
    "2026-12-27",
    "11:08",
-   "Tre begärs häktade efter mordförsök på julafton",
+   "Tre häktade efter mordförsök på julafton",
    "9371841",
    [
     "P4 Östergötland"
@@ -7824,7 +7824,7 @@
   "9371887": [
    "2026-12-27",
    "14:08",
-   "Olycka på E45 – vägen blockerad",
+   "Två bilar i krock på E45 – skapade långa köer",
    "9371887",
    [
     "P4 Dalarna"
@@ -7896,13 +7896,184 @@
   "9371847": [
    "2026-12-27",
    "11:34",
-   "Lastbil med farligt gods i olycka - väg 363 avstängd",
+   "Lastbil med farligt gods i olycka på väg 363 - växelvis trafik",
    "9371847",
    [
     "Trafikredaktionen"
    ]
+  ],
+  "9371891": [
+   "2026-12-27",
+   "15:36",
+   "Vajerhaveri vid skidanläggning – en person skadad",
+   "9371891",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9371921": [
+   "2026-12-27",
+   "17:48",
+   "Nya beskedet: Virusmätning i avloppsvattnet kan fortsätta",
+   "9371921",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371918": [
+   "2026-12-27",
+   "17:22",
+   "Sorg och ilska över Israels attack söder om Beirut",
+   "9371918",
+   [
+    "Ekot"
+   ]
+  ],
+  "9367323": [
+   "2026-12-27",
+   "16:58",
+   "Han skrev flest motioner i riksdagen – 222 stycken",
+   "9367323",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371907": [
+   "2026-12-27",
+   "15:46",
+   "Tåg i Danmark evakuerades – en person gripen",
+   "9371907",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371904": [
+   "2026-12-27",
+   "15:33",
+   "Finland bekräftar: Nedskjutna roboten var rysk",
+   "9371904",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371012": [
+   "2026-12-27",
+   "19:55",
+   "Lokala Hagforspartiet kan ta plats i Kil – efter V-avhoppen",
+   "9371012",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9371931": [
+   "2026-12-27",
+   "18:57",
+   "Karlstad City Futsal närmar sig slutspel",
+   "9371931",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9370013": [
+   "2026-12-27",
+   "17:02",
+   "Skånska hus med historia efterlyses av populärt husprogram",
+   "9370013",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9370145": [
+   "2026-12-27",
+   "19:00",
+   "Göteborgs hamn har fått världens största eldrivna bogserbåt",
+   "9370145",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9371896": [
+   "2026-12-27",
+   "15:12",
+   "Stor skadegörelse på kyrka i Göteborg – gravar vandaliserade",
+   "9371896",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9371871": [
+   "2026-12-27",
+   "14:58",
+   "Timrå och Modo laddar för publikfest i mellandagarna",
+   "9371871",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9352717": [
+   "2026-12-27",
+   "19:01",
+   "Han räddade Iron Maidens konsert – så gick det till",
+   "9352717",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9371856": [
+   "2026-12-27",
+   "15:05",
+   "”Grått nytt år” – så blir vädret på nyår",
+   "9371856",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9371923": [
+   "2026-12-27",
+   "17:40",
+   "Historiska segern: Slog rivalen för första gången",
+   "9371923",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371915": [
+   "2026-12-27",
+   "16:44",
+   "Olycka vid Fittja skapade långa köer",
+   "9371915",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9371912": [
+   "2026-12-27",
+   "16:25",
+   "Tre bilar i krock på väg 70 utanför Mora",
+   "9371912",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9371899": [
+   "2026-12-27",
+   "15:09",
+   "Lastbilsbrand skapar långa köer på E4",
+   "9371899",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9370142": [
+   "2026-12-27",
+   "15:00",
+   "Nyfiken och smula vemodig bok om sökandet efter sammanhang",
+   "9370142",
+   [
+    "Kulturnytt"
+   ]
   ]
  },
- "updated": "2026-12-27 14:35",
+ "updated": "2026-12-27 19:56",
  "missing": []
 }
