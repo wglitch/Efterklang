@@ -6870,7 +6870,7 @@
   "9371733": [
    "2026-12-26",
    "19:12",
-   "Kraftig brand bröt ut i Helsingborg – under kontroll",
+   "Polisen efterlyser tips – en anhållen för mordbrand i Helsingborg",
    "9371733",
    [
     "P4 Malmöhus"
@@ -7068,7 +7068,7 @@
   "9371763": [
    "2026-12-27",
    "00:14",
-   "Villa slog nästjumbon på annandagen: ”Lite väl svajig”",
+   "Villa fick svettas mot bottenlaget på annandagen: ”Svajig matchbild”",
    "9371763",
    [
     "P4 Skaraborg"
@@ -7275,7 +7275,7 @@
   "9278476": [
    "2026-12-27",
    "05:14",
-   "Två döda efter skjutning i södra Stockholm",
+   "Två anhållna efter dödsskjutning i södra Stockholm",
    "9278476",
    [
     "P4 Stockholm"
@@ -7388,8 +7388,521 @@
    [
     "P3 Nyheter"
    ]
+  ],
+  "9369516": [
+   "2026-12-27",
+   "12:00",
+   "Pärras nya jobb – vägvisare i Sveg med förvirrande skyltarna",
+   "9369516",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9348716": [
+   "2026-12-27",
+   "09:00",
+   "Så forskar du om ditt hus: Experten tipsar",
+   "9348716",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9371892": [
+   "2026-12-27",
+   "14:34",
+   "Polisanställd en av de ihjälskjutna i Tallkrogen",
+   "9371892",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371868": [
+   "2026-12-27",
+   "13:31",
+   "Malers: Det talar mot ett militärt svar på attacken",
+   "9371868",
+   [
+    "Ekot"
+   ]
+  ],
+  "9370052": [
+   "2026-12-27",
+   "12:50",
+   "Presidentval i Serbien – ny ledning väntas",
+   "9370052",
+   [
+    "Ekot"
+   ]
+  ],
+  "9369701": [
+   "2026-12-27",
+   "09:32",
+   "Odenberg: Elområdena ligger inte bakom rusande priserna",
+   "9369701",
+   [
+    "Ekot"
+   ]
+  ],
+  "9355944": [
+   "2026-12-27",
+   "11:56",
+   "Så begränsar du barnets skärmtid: ”Gemensamma regler”",
+   "9355944",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9371817": [
+   "2026-12-27",
+   "09:09",
+   "Här beslagtar polisen mest lyxprylar i hela landet",
+   "9371817",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9371805": [
+   "2026-12-27",
+   "08:42",
+   "Blev våldtagen på juldagen – känner förövaren",
+   "9371805",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9371858": [
+   "2026-12-27",
+   "12:43",
+   "Påverkad man gjorde våldsamt motstånd – fick hand- och fotbojor",
+   "9371858",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9370497": [
+   "2026-12-27",
+   "12:30",
+   "Läkaren om nya bedövningsmetoden: ”Ökar chansen att fler väljer spiral”",
+   "9370497",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9371828": [
+   "2026-12-27",
+   "10:09",
+   "Efter butiksbranden: Minst två gripna misstänkta för brott",
+   "9371828",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9370127": [
+   "2026-12-27",
+   "07:00",
+   "Två döda när ambulansen avvaktat – Harmångermordet kan ha påverkat",
+   "9370127",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9371886": [
+   "2026-12-27",
+   "14:07",
+   "Stor sorg efter Roberts bortgång: ”Har betytt oerhört mycket”",
+   "9371886",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9371809": [
+   "2026-12-27",
+   "08:48",
+   "Enduroföraren Robert Kvarnström har gått bort: ”Djupt saknad”",
+   "9371809",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9371866": [
+   "2026-12-27",
+   "13:03",
+   "Åtalet mot klimataktivist på Grimsås mosse läggs ned",
+   "9371866",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9369380": [
+   "2026-12-27",
+   "12:07",
+   "Sagas kropp sa ifrån: ”Tänker man är odödlig”",
+   "9369380",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9367631": [
+   "2026-12-27",
+   "07:55",
+   "Veterinärens knep: Så botar du hundens raketrädsla",
+   "9367631",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9371794": [
+   "2026-12-27",
+   "07:50",
+   "Tre fordon kolliderade på väg 27 – en person till sjukhus",
+   "9371794",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9371877": [
+   "2026-12-27",
+   "13:42",
+   "Lyxbeslag för 65 miljoner – polisen i Syd tar mest",
+   "9371877",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9371149": [
+   "2026-12-27",
+   "07:27",
+   "22-åring sköt mot villa – får 18 års fängelse för flera mordförsök",
+   "9371149",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9359833": [
+   "2026-12-27",
+   "07:00",
+   "Efter cancer och utmattning – Pernilla hjälper andra med dans",
+   "9359833",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9353578": [
+   "2026-12-27",
+   "09:00",
+   "Årstider: Elisabeth älskar vintern – Peter hatar den",
+   "9353578",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9371800": [
+   "2026-12-27",
+   "08:26",
+   "Grov misshandel – flera gripna efter rop på hjälp",
+   "9371800",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9371789": [
+   "2026-12-27",
+   "07:40",
+   "Villa besegrade IFK Vänersborg – siktar mot SM-final",
+   "9371789",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9371832": [
+   "2026-12-27",
+   "10:14",
+   "Bandybråk i Bollnäs – stort slagsmål efter annandagsmatch",
+   "9371832",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9354820": [
+   "2026-12-27",
+   "07:00",
+   "Peter från Gävle vågar satsa – trots hårdare regler i Japan",
+   "9354820",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9371816": [
+   "2026-12-27",
+   "11:42",
+   "Skrev om muslimer och sopstationer – nu åtalas 79-åring",
+   "9371816",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9371811": [
+   "2026-12-27",
+   "09:07",
+   "Sköt raketer mot person – sedan mot polisbil",
+   "9371811",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9371803": [
+   "2026-12-27",
+   "08:33",
+   "Oväntad rusningstrafik – 20 kor intog rondellen",
+   "9371803",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9371855": [
+   "2026-12-27",
+   "12:11",
+   "Reportern på plats: ”Stora avspärrningar och oroliga grannar”",
+   "9371855",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9371759": [
+   "2026-12-27",
+   "09:00",
+   "Ambulanspersonal saknar patientjournaler: ”Får lita på magkänslan”",
+   "9371759",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9370107": [
+   "2026-12-27",
+   "07:02",
+   "Förslaget: Kompensera föräldrarna efter skolskjutshaveriet",
+   "9370107",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9371873": [
+   "2026-12-27",
+   "13:36",
+   "Ny tränare klar för IFK Göteborg",
+   "9371873",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9369058": [
+   "2026-12-27",
+   "12:00",
+   "Döms efter fem år på flykt – polischefen: ”Viktigt signalvärde”",
+   "9369058",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9371813": [
+   "2026-12-27",
+   "09:16",
+   "Misstänkt knivhot i Ronneby – två ungdomar misstänkta",
+   "9371813",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9365890": [
+   "2026-12-27",
+   "08:46",
+   "Nu ska skyddsrummen kontrolleras: ”Skiftande kvalitet”",
+   "9365890",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9370283": [
+   "2026-12-27",
+   "07:00",
+   "160 tvångsåtgärder på ätstörningskliniken: ”Förfärligt”",
+   "9370283",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9370239": [
+   "2026-12-27",
+   "07:30",
+   "Patient skickades hem från sjukhuset – visade sig ha livshotande inflammation",
+   "9370239",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9370738": [
+   "2026-12-27",
+   "06:56",
+   "Skymda trafikljus vid Skallbergsmotet – bilister kör mot rött",
+   "9370738",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9362127": [
+   "2026-12-27",
+   "07:00",
+   "Backstreet Boys delade Malins dans i köket",
+   "9362127",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9371827": [
+   "2026-12-27",
+   "10:51",
+   "Pizzeria i Dalsland blandade kebabsås med byggvisp",
+   "9371827",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9367738": [
+   "2026-12-27",
+   "07:26",
+   "Barn har slutat gå på disco: ”Mister halva barndomen”",
+   "9367738",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9371861": [
+   "2026-12-27",
+   "12:44",
+   "Återstarten av Ringhals 3 skjuts upp – med två dagar",
+   "9371861",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9371542": [
+   "2026-12-27",
+   "09:02",
+   "Kocken: Så förnyar du julmatsresterna",
+   "9371542",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9369287": [
+   "2026-12-27",
+   "07:30",
+   "Så låter en tapet – ”Tapetmannen” släpper musik",
+   "9369287",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9371840": [
+   "2026-12-27",
+   "13:54",
+   "Kritiken: Transporterna av tvångsvårdade bryter mot lagen",
+   "9371840",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9371841": [
+   "2026-12-27",
+   "11:08",
+   "Tre begärs häktade efter mordförsök på julafton",
+   "9371841",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9371887": [
+   "2026-12-27",
+   "14:08",
+   "Olycka på E45 – vägen blockerad",
+   "9371887",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9371843": [
+   "2026-12-27",
+   "11:19",
+   "Efter två förluster mot AIK – så ska Leksands IF ta revansch",
+   "9371843",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9371785": [
+   "2026-12-27",
+   "07:03",
+   "Carport brann ner till grunden – Polisen utreder mordbrand",
+   "9371785",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9349740": [
+   "2026-12-27",
+   "07:00",
+   "Fler äldre vågar sig ut när kommunen bekämpar halkan på nytt sätt",
+   "9349740",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9371890": [
+   "2026-12-27",
+   "14:30",
+   "Norska beskedet: Allvarlig nackskada",
+   "9371890",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371829": [
+   "2026-12-27",
+   "10:02",
+   "Ivar Stenberg satte svenskt rookierekord i NHL",
+   "9371829",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9371882": [
+   "2026-12-27",
+   "13:53",
+   "E45 avstängd mellan Orsa och Sveg",
+   "9371882",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9371849": [
+   "2026-12-27",
+   "11:44",
+   "Kökrock med fem bilar stängde E4 norr om Gävle",
+   "9371849",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9371847": [
+   "2026-12-27",
+   "11:34",
+   "Lastbil med farligt gods i olycka - väg 363 avstängd",
+   "9371847",
+   [
+    "Trafikredaktionen"
+   ]
   ]
  },
- "updated": "2026-12-27 06:57",
+ "updated": "2026-12-27 14:35",
  "missing": []
 }
