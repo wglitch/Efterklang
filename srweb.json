@@ -6411,7 +6411,7 @@
   "9353703": [
    "2026-12-26",
    "12:00",
-   "Ekonomens tips för mellandagsrean – göm undan betalkortet",
+   "Ekonomens tips för mellandagsrean: Göm betalkortet",
    "9353703",
    [
     "P4 Jämtland"
@@ -7022,8 +7022,8 @@
   ],
   "9371749": [
    "2026-12-26",
-   "22:07",
-   "Israel slog till mot Hizbollahledare i Libanon",
+   "22:00",
+   "Hizbollahledare dödad i israelisk attack",
    "9371749",
    [
     "Ekot"
@@ -7068,7 +7068,7 @@
   "9371763": [
    "2026-12-27",
    "00:14",
-   "Villa Lidköping slog nästjumbon på annandagen: ”Lite väl svajig”",
+   "Villa slog nästjumbon på annandagen: ”Lite väl svajig”",
    "9371763",
    [
     "P4 Skaraborg"
@@ -7154,8 +7154,242 @@
    [
     "P4 Dalarna"
    ]
+  ],
+  "9358137": [
+   "2026-12-27",
+   "05:54",
+   "Färre köper nya snöskotrar – stor marknad för begagnade",
+   "9358137",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9367079": [
+   "2026-12-27",
+   "03:52",
+   "Ida lockades av IT – nu har AI tagit jobben",
+   "9367079",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371731": [
+   "2026-12-27",
+   "03:03",
+   "FN-styrkor lämnar Libanon: ”Varje dag skjuts det”",
+   "9371731",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371769": [
+   "2026-12-27",
+   "00:59",
+   "Över 120 skadade i våldsamma protester i Tel Aviv",
+   "9371769",
+   [
+    "Ekot"
+   ]
+  ],
+  "9356014": [
+   "2026-12-27",
+   "05:54",
+   "Sverige långt från målet – mycket mat kastas efter jul och nyår",
+   "9356014",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9315750": [
+   "2026-12-27",
+   "06:55",
+   "Elitspelaren Francia Rojas ska locka fler tjejer till pingis",
+   "9315750",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9364720": [
+   "2026-12-27",
+   "05:55",
+   "Tjädrar får fredat skogsområde när Ostlänken byggs",
+   "9364720",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9334639": [
+   "2026-12-27",
+   "05:58",
+   "Skräpet kan stå matte dyrt – så många hundar skadas",
+   "9334639",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9356165": [
+   "2026-12-27",
+   "05:55",
+   "Här är kommunerna som vill ta emot fler kvotflyktingar 2027",
+   "9356165",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9367639": [
+   "2026-12-27",
+   "05:55",
+   "Nu ska alla sortera hemma – men nya soptunnorna är försenade",
+   "9367639",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9363405": [
+   "2026-12-27",
+   "05:58",
+   "Ett år efter stormen: Petras tak är fortfarande trasigt",
+   "9363405",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9369181": [
+   "2026-12-27",
+   "05:57",
+   "Psykologen: Låt barnen bli arga – sätt stopp för spelandet",
+   "9369181",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9358398": [
+   "2026-12-27",
+   "05:57",
+   "Hälften så många har hemtjänst – Margit sa upp hjälpen",
+   "9358398",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9278476": [
+   "2026-12-27",
+   "05:14",
+   "Två döda efter skjutning i södra Stockholm",
+   "9278476",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9358935": [
+   "2026-12-27",
+   "05:56",
+   "Forskare varnar: Hemtjänsten oförberedd på fler svårt sjuka",
+   "9358935",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9369183": [
+   "2026-12-27",
+   "06:53",
+   "Här tar nästan alla gymnasieexamen – bäst i landet",
+   "9369183",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9357255": [
+   "2026-12-27",
+   "05:55",
+   "Jenny vill stoppa sökandet efter metall vid sin hästgård",
+   "9357255",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9359013": [
+   "2026-12-27",
+   "05:58",
+   "Region Uppsala stärker vården för patienter i livets slutskede",
+   "9359013",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9362151": [
+   "2026-12-27",
+   "05:55",
+   "Rean en mardröm för Niklas – få synskadade får ledsagning",
+   "9362151",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9362033": [
+   "2026-12-27",
+   "06:55",
+   "Hunden Alice attackerades – då hamnade dyr nota hos matte",
+   "9362033",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9343578": [
+   "2026-12-27",
+   "05:55",
+   "Så ska biogasfabriken överleva – när bussarna går på el",
+   "9343578",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9362106": [
+   "2026-12-27",
+   "05:55",
+   "Här blir Dalatrafik först ut med bokningsbar buss – via app",
+   "9362106",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9369227": [
+   "2026-12-27",
+   "05:00",
+   "Alpina duon skapar förvirring: ”Några har frågat”",
+   "9369227",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9368825": [
+   "2026-12-27",
+   "05:00",
+   "Talangen berättar om stödet från Almgren: ”Svarar alltid”",
+   "9368825",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9370731": [
+   "2026-12-27",
+   "06:00",
+   "Stort mosaikfynd från klassiska antiken: ”Det vackraste”",
+   "9370731",
+   [
+    "Kulturnytt"
+   ]
+  ],
+  "9358305": [
+   "2026-12-27",
+   "06:00",
+   "Sverige hajpas utomlands: ”Förknippas med balanserad livsstil”",
+   "9358305",
+   [
+    "P3 Nyheter"
+   ]
   ]
  },
- "updated": "2026-12-27 00:45",
+ "updated": "2026-12-27 06:57",
  "missing": []
 }
