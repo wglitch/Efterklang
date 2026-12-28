@@ -1,10 +1,11 @@
 const world=document.getElementById('world')
-const skip=new Set('efter före under över inte utan detta denna enligt fler flera många första andra säger eller från att som ska till med för och mot ett har när vid han hon nya den det nya upp kan var blir vill finns sina även misstänkt misstänkta person personer uppger uppgifter rapporterar blivit döda död två tre man kvinna fick hade hittat allvarligt'.split(' '))
+const skip=new Set('efter före under över inte utan detta denna enligt fler flera många första andra säger eller från att som ska till med för och mot ett har när vid han hon nya den det nya upp kan var blir vill finns sina även misstänkt misstänkta person personer uppger uppgifter fortsätter rapporterar blivit döda död två tre man kvinna fick hade hittat allvarligt'.split(' '))
 function words(title){
- return new Set((title.toLowerCase().replaceAll('kyjiv','kyiv').match(/[a-zåäöéü0-9]{3,}/g)||[])
+ return new Set((title.toLowerCase().replaceAll('kyjiv','kyiv').replaceAll('kongo-kinshasa','kongokinshasa').match(/[a-zåäöéü0-9]{3,}/g)||[])
  .filter(w=>!skip.has(w)).map(w=>w.length>6?w.slice(0,6):w))
 }
 function score(a,b){
+ if(a.has('spräng')!==b.has('spräng')&&a.has('robote')&&b.has('robote'))return 0
  const shared=[...a].filter(w=>b.has(w))
  const value=2*shared.length/(a.size+b.size)
  if(!shared.some(w=>w.length>=5))return 0
@@ -23,6 +24,47 @@ function closest(tokens,groups,title){
  return top-second>=.1?winner:undefined
 }
 // Six pilot pairs reviewed against article publication times on 23 December.
+const checkedPairs={
+ "2026-12-21 https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel": "Allt yngre barn får läkemedel mot obesitas",
+ "2026-12-22 https://www.svt.se/nyheter/lokalt/vasternorrland/i-dag-kommer-hovrattens-dom-om-brattasmorden": "Man frias i hovrätten för dubbelmordet i Brattås",
+ "2026-12-25 https://omni.se/skjutningarna-halverade-for-andra-aret-i-rad/a/dJm9rw": "Skjutningarna i Sverige har halverats enligt preliminära siffror",
+ "2026-12-25 https://www.dn.se/sverige/skjutningarna-rasar-det-har-gatt-snabbt/": "Skjutningarna i Sverige har halverats enligt preliminära siffror",
+ "2026-12-25 https://www.svd.se/a/pMpjKR/skjutningarna-rasar-forvanande?utm_medium=rss": "Skjutningarna i Sverige har halverats enligt preliminära siffror",
+ "2026-12-25 https://www.aftonbladet.se/nyheter/a/6PkAWQ/skjutningarna-rasar-forvanande?utm_medium=rss": "Skjutningarna i Sverige har halverats enligt preliminära siffror",
+ "2026-12-25 https://www.expressen.se/nyheter/sverige/skjutningarna-minskar-forvanande/": "Skjutningarna i Sverige har halverats enligt preliminära siffror",
+ "2026-12-25 https://omni.se/subb-nedskjutna-farkosten-var-rysk-kryssningsrobot/a/53nqQ6": "Finland pekar ut Ryssland efter nedskjutningen av kryssningsroboten",
+ "2026-12-25 https://www.svd.se/a/mM1jnE/nedskjutna-farkosten-var-rysk?utm_medium=rss": "Finland pekar ut Ryssland efter nedskjutningen av kryssningsroboten",
+ "2026-12-25 https://www.expressen.se/nyheter/varlden/stubb-pekar-ut-ryssland--for-roboten/": "Finland pekar ut Ryssland efter nedskjutningen av kryssningsroboten",
+ "2026-12-25 https://www.svd.se/a/GPQA2x/stubb-rysk-robot-krankte-finlands-luftrum?utm_medium=rss": "Finland pekar ut Ryssland efter nedskjutningen av kryssningsroboten",
+ "2026-12-25 https://www.aftonbladet.se/nyheter/a/7P5AM3/stubb-rysk-robot-krankte-finlands-luftrum?utm_medium=rss": "Finland pekar ut Ryssland efter nedskjutningen av kryssningsroboten",
+ "2026-12-25 https://omni.se/finska-ud-kallar-upp-rysk-ambassador/a/pMpjeV": "Finland kallar upp Rysslands ambassadör",
+ "2026-12-25 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81532&utm_medium=rss": "Finland kallar upp Rysslands ambassadör",
+ "2026-12-25 https://omni.se/finlandska-forsvaret-har-sprangt-roboten/a/qORBqe": "Finlands militär spränger resterna av roboten",
+ "2026-12-25 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81535&utm_medium=rss": "Finlands militär spränger resterna av roboten",
+ "2026-12-25 https://www.aftonbladet.se/nyheter/a/1v7pJq/finska-flygvapnet-inte-avsiktligt?utm_medium=rss": "Finlands militär spränger resterna av roboten",
+ "2026-12-25 https://www.svt.se/nyheter/utrikes/ex-topp-i-assads-regim-gripen-i-syrien": "Tidigare höga företrädare för Assadregimen gripna i Syrien",
+ "2026-12-25 https://www.aftonbladet.se/nyheter/a/KLpAQ6/ex-topp-i-assads-regim-gripen-i-syrien?utm_medium=rss": "Tidigare höga företrädare för Assadregimen gripna i Syrien",
+ "2026-12-25 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81537&utm_medium=rss": "Tonårspojke gripen i Norge misstänkt för terrorbrott",
+ "2026-12-25 https://www.aftonbladet.se/nyheter/a/vkOj0w/tonaring-misstankt-for-terrorbrott-i-norge?utm_medium=rss": "Tonårspojke gripen i Norge misstänkt för terrorbrott",
+ "2026-12-25 https://www.expressen.se/nyheter/expressen-direkt/?post=7298b82b-e6b5-4a21-8636-6067f21c9174": "Tonårspojke gripen i Norge misstänkt för terrorbrott",
+ "2026-12-25 https://omni.se/misstankt-rysk-krankning-over-finska-viken/a/mM196g": "Ryskt militärflyg misstänks ha kränkt finskt luftrum",
+ "2026-12-25 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81539&utm_medium=rss": "Ryskt militärflyg misstänks ha kränkt finskt luftrum",
+ "2026-12-25 https://www.expressen.se/nyheter/varlden/misstankt-rysk-krankning-over-finska-viken/": "Ryskt militärflyg misstänks ha kränkt finskt luftrum",
+ "2026-12-25 https://omni.se/smhi-varnar-for-plotslig-ishalka-under-kvallen/a/2v3Aml": "Varning för ishalka i norra Sverige",
+ "2026-12-25 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81525&utm_medium=rss": "Varning för ishalka i norra Sverige",
+ "2026-12-25 https://www.expressen.se/nyheter/expressen-direkt/?post=7f4d3002-5623-4b3f-a53b-b14936471c01": "Varning för ishalka i norra Sverige",
+ "2026-12-26 https://omni.se/hundratals-doda-i-strider-med-boko-haram-i-tchad/a/kM3rek": "Dödlig attack vid Tchadsjön",
+ "2026-12-26 https://omni.se/uppgifter-finland-och-ryssland-ska-motas-nasta-vecka/a/dJm1VA": "Finland och Ryssland ska mötas efter luftrumskränkning",
+ "2026-12-26 https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon": "Israelisk attack uppges ha riktats mot Hizbollahledare i Libanon",
+ "2026-12-26 https://www.aftonbladet.se/nyheter/a/kM3V3B/israel-attack-mot-hizbollah-ledare-i-libanon?utm_medium=rss": "Israelisk attack uppges ha riktats mot Hizbollahledare i Libanon",
+ "2026-12-26 https://www.dn.se/varlden/vapenvilan-ar-over-tusentals-utan-varme/": "Tusentals bostadshus i Kiev utan värme efter attackerna",
+ "2026-12-26 https://www.svd.se/a/1v797M/explosioner-i-kiev-efter-vapenvilan?utm_medium=rss": "Ryssland attackerar Kiev efter vapenvilan",
+ "2026-12-26 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81542&utm_medium=rss": "Ryssland attackerar Kiev efter vapenvilan",
+ "2026-12-26 https://www.aftonbladet.se/nyheter/a/M51r1o/explosioner-i-kiev-efter-vapenvilan?utm_medium=rss": "Ryssland attackerar Kiev efter vapenvilan",
+ "2026-12-26 https://www.aftonbladet.se/nyheter/a/vkO77V/nytt-kaos-vid-matutdelning-i-nigeria-20-doda?utm_medium=rss": "Flera döda i trängsel vid matutdelning i Nigeria",
+ "2026-12-26 https://www.expressen.se/nyheter/expressen-direkt/?post=4f97503f-0bd4-4271-9705-ed2110ba2f7b": "Flera döda i trängsel vid matutdelning i Nigeria",
+ "2026-12-26 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81547&utm_medium=rss": "Risk för halka på vägarna"
+}
 const pilot={Qrx0Kq:'Röda Korsets kontor',Oy3JaA:'Närmare hundra magsjuka',kM3L7k:'Omkring 300 svenskar',PvyzaR:'Polis i Brasilien', '1v7GLM':'USA uppger att tullpausen',oM6zLW:'Många villaägare'}
 function matchDay(day,rows,articles,web=[]){
  const eco=new Map()
@@ -44,7 +86,8 @@ function matchDay(day,rows,articles,web=[]){
  }
  for(const art of articles){
   const key=art.link.split('/').pop()
-  let group=day==='2026-12-23'&&art.source==='Omni'&&pilot[key]&&groups.find(g=>g.title.startsWith(pilot[key]))
+  const checked=checkedPairs[day+' '+art.link]
+  let group=groups.find(g=>g.radio&&g.title===checked) || day==='2026-12-23'&&art.source==='Omni'&&pilot[key]&&groups.find(g=>g.title.startsWith(pilot[key]))
   art.pilot=!!group
   if(!group){
    const tokens=words(art.title)
@@ -132,7 +175,7 @@ async function loadWorld(){
     }
     if(g.radio)link('Ekot radio '+g.radio[1]+' · Hela sändningen','https://www.sverigesradio.se/avsnitt/'+g.radio[4])
     for(const w of g.webRefs||[])link('Ekot webb '+w.time+' · '+w.title,w.link)
-    for(const x of a)link(x.source+' '+x.time+' · '+x.title+(x.cites?' · nämner Ekot':'')+(x.pilot?' · pilotpar':''),x.link)
+    for(const x of a)link(x.source+' '+x.time+' · '+x.title+(x.cites?' · nämner Ekot':'')+(x.pilot?' · separat jämförd':''),x.link)
    }
   }
   for(const option of filter.options)option.dataset.label=option.textContent
