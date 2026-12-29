@@ -25,6 +25,47 @@ function closest(tokens,groups,title){
 }
 // Six pilot pairs reviewed against article publication times on 23 December.
 const checkedPairs={
+ ...{
+ "2026-12-27 https://omni.se/skjutning-i-bostad-i-sodra-stockholm-under-natten/a/mM123q": "Två personer skjutna till döds i Tallkrogen",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/lMz29A/skjutning-i-tallkrogen?utm_medium=rss": "Två personer skjutna till döds i Tallkrogen",
+ "2026-12-27 https://www.svt.se/nyheter/lokalt/stockholm/skjutning-i-bostad-i-stockholm": "Två personer skjutna till döds i Tallkrogen",
+ "2026-12-27 https://www.expressen.se/nyheter/sverige/skottlossning-i-stockholm/": "Två personer skjutna till döds i Tallkrogen",
+ "2026-12-27 https://omni.se/polisanstalld-ett-av-offren-i-tallkrogen/a/z0r2m4": "En av de dödade i Tallkrogen var civilanställd hos polisen",
+ "2026-12-27 https://www.svd.se/a/7P5vR4/skjutning-i-bostad-i-stockholm?utm_medium=rss": "En av de dödade i Tallkrogen var civilanställd hos polisen",
+ "2026-12-27 https://www.svd.se/a/bkzxjk/tva-doda-efter-skjutning-i-tallkrogen-i-sodra-stockholm?utm_medium=rss": "En av de dödade i Tallkrogen var civilanställd hos polisen",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/4EzwRV/skjutning-i-bostad-i-stockholm?utm_medium=rss": "En av de dödade i Tallkrogen var civilanställd hos polisen",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/kM3Vz6/uppgifter-tonarspojkar-misstanks-for-villamorden?utm_medium=rss": "En av de dödade i Tallkrogen var civilanställd hos polisen",
+ "2026-12-27 https://www.expressen.se/nyheter/sverige/en-av-de-doda-i-villaskjutningen-var-polisanstalld/": "En av de dödade i Tallkrogen var civilanställd hos polisen",
+ "2026-12-27 https://omni.se/finsk-polis-bekraftar-roboten-kom-fran-ryssland/a/j3z2R0": "Finland bekräftar att den nedskjutna roboten var rysk",
+ "2026-12-27 https://www.expressen.se/nyheter/expressen-direkt/?post=8d3e5308-a969-486f-b281-05420bb52db4": "Finland bekräftar att den nedskjutna roboten var rysk",
+ "2026-12-27 https://omni.se/polisen-utreder-data-fran-ryska-roboten-kan-ge-svar/a/1v7J9G": "Finland undersöker elektroniken i nedskjutna roboten",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/0v4dy0/data-fran-ryska-roboten-kan-ge-svar?utm_medium=rss": "Finland undersöker elektroniken i nedskjutna roboten",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/qORaK0/finland-ryska-roboten-ska-undersokas-i-labb?utm_medium=rss": "Finland undersöker elektroniken i nedskjutna roboten",
+ "2026-12-27 https://omni.se/vandning-virusmatningar-i-avloppsvatten-fortsatter/a/4EzkdE": "Folkhälsomyndigheten får fortsätta mäta virus i avloppsvatten",
+ "2026-12-27 https://omni.se/presentkort-obrukbara-en-manad-efter-angreppet/a/M51l7E": "Presentkort går fortfarande inte att använda efter it-attack",
+ "2026-12-27 https://omni.se/studentlistan-utropar-seger-ett-vackrare-serbien/a/dJmEq1": "Studentlistans kandidat går mot seger i Serbiens presidentval",
+ "2026-12-27 https://www.svd.se/a/9BEwB9/serbien-studentlistan-utropar-seger-i-presidentval?utm_medium=rss": "Studentlistans kandidat går mot seger i Serbiens presidentval",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/yz7wzA/serbien-studentlistan-utropar-seger-i-presidentval?utm_medium=rss": "Studentlistans kandidat går mot seger i Serbiens presidentval",
+ "2026-12-27 https://www.expressen.se/nyheter/varlden/vallokalerna-oppna-i-serbien/": "Serbien går till presidentval",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/JnE8Ab/ebba-busch-om-krankningarna-stresstest-av-nato?utm_medium=rss": "Busch om kränkningarna i Finland – Ryssland kan vilja testa Nato",
+ "2026-12-27 https://www.aftonbladet.se/nyheter/a/Xo61E7/usa-flyttar-militara-resurser-narmare-kuba?utm_medium=rss": "Tecken på att USA förbereder ett militärt ingripande mot Kuba",
+ "2026-12-28 https://omni.se/tredje-person-anhallen/a/JnEe5j": "Ytterligare en person anhållen efter dubbelmordet i Tallkrogen",
+ "2026-12-28 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81577&utm_medium=rss": "Ytterligare en person anhållen efter dubbelmordet i Tallkrogen",
+ "2026-12-28 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81612&utm_medium=rss": "En tidigare anhållen släppt efter dubbelmordet i Tallkrogen",
+ "2026-12-28 https://omni.se/trump-vi-har-attackerat-havana/a/yz7woJ": "USA har attackerat hamnområdet i Havanna",
+ "2026-12-28 https://www.dn.se/varlden/donald-trump-usa-har-bombat-kuba/": "USA har attackerat hamnområdet i Havanna",
+ "2026-12-28 https://www.svd.se/a/ezPrQ9/trump-usa-har-attackerat-kuba?utm_medium=rss": "USA har attackerat hamnområdet i Havanna",
+ "2026-12-28 https://omni.se/putin-erkanner-roboten-var-rysk/a/lMzoEL": "Putin medger att roboten som kränkte finskt luftrum var rysk",
+ "2026-12-28 https://www.dn.se/varlden/president-stubb-putin-medger-rysk-robot-over-finland/": "Putin medger att roboten som kränkte finskt luftrum var rysk",
+ "2026-12-28 https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81616&utm_medium=rss": "Putin medger att roboten som kränkte finskt luftrum var rysk",
+ "2026-12-28 https://www.svd.se/a/9BEaEd/putin-erkanner-rysk-kryssningsrobot-i-finland?utm_medium=rss": "Putin medger att roboten som kränkte finskt luftrum var rysk",
+ "2026-12-28 https://www.aftonbladet.se/nyheter/a/yz7o7r/putin-erkanner-rysk-kryssningsrobot-i-finland?utm_medium=rss": "Putin medger att roboten som kränkte finskt luftrum var rysk",
+ "2026-12-28 https://www.aftonbladet.se/nyheter/a/kM3oRA/putin-rysk-robot-i-finland-var-ett-misstag?utm_medium=rss": "Putin medger att roboten som kränkte finskt luftrum var rysk",
+ "2026-12-28 https://omni.se/kuba-fornekar-vapeninnehav-inte-heller-i-framtiden/a/vkOogj": "Kuba avvisar USA:s anklagelser",
+ "2026-12-28 https://www.svd.se/a/Wmq6Mj/har-ar-2026-ars-nyord?utm_medium=rss": "Årets nyordslista presenterad",
+ "2026-12-28 https://omni.se/moggat-tvangsvegetarisk-och-slopaganda-bland-nyorden/a/9BEw4l": "Årets nyordslista presenterad",
+ "2026-12-28 https://www.aftonbladet.se/nyheter/a/2v37xq/villnarmasigeu?utm_medium=rss": "Studentlistans kandidat vinner presidentvalet i Serbien"
+},
  "2026-12-21 https://www.svt.se/nyheter/inrikes/rekordmanga-barn-och-unga-far-obesitaslakemedel": "Allt yngre barn får läkemedel mot obesitas",
  "2026-12-22 https://www.svt.se/nyheter/lokalt/vasternorrland/i-dag-kommer-hovrattens-dom-om-brattasmorden": "Man frias i hovrätten för dubbelmordet i Brattås",
  "2026-12-25 https://omni.se/skjutningarna-halverade-for-andra-aret-i-rad/a/dJm9rw": "Skjutningarna i Sverige har halverats enligt preliminära siffror",
@@ -92,6 +133,8 @@ function matchDay(day,rows,articles,web=[]){
   if(!group){
    const tokens=words(art.title)
    group=closest(tokens,groups,art.title)
+   if(day==='2026-12-27'&&art.title.startsWith('Studenternas kandidat solklar favorit'))group=undefined
+   if(day==='2026-12-28'&&art.title.startsWith('Fem anledningar: Därför attackerar'))group=undefined
    if(!group){
     group={title:art.title,words:tokens,articles:[]}
     groups.push(group)
