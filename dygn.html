@@ -1,0 +1,90 @@
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>23 december · Efterklang</title>
+<style>
+*{box-sizing:border-box}body{max-width:820px;margin:auto;padding:16px;background:#f7f5ee;color:#153d39;font:16px/1.5 system-ui}header,section{padding:clamp(16px,4vw,32px);border-radius:20px;margin-bottom:16px;background:white}header{background:#123d39;color:white}header a,header b{color:#d2f69c}h1,h2{font-family:Georgia;line-height:1.15;margin:14px 0}h1{font-size:clamp(30px,6vw,48px)}h2{font-size:26px}#numbers{display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap;font-size:14px}#numbers b{display:block;font: bold 28px Georgia}a{color:inherit}summary{cursor:pointer;font-weight:bold}details{border-top:1px solid #dce5df;padding:14px 0}small{display:block;font-weight:400}button,select{font:inherit;max-width:100%;border:1px solid #9db6ac;border-radius:10px;padding:8px;background:#eef5e5;color:inherit;cursor:pointer;margin:4px}audio{width:100%}#listen{position:sticky;bottom:0;background:#f7f5ee;padding:10px;border-top:2px solid #153d39}progress{width:100%;accent-color:#28755e;height:15px}p{margin:10px 0}.row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.row span{white-space:nowrap}article{padding:7px 0}
+</style>
+<style>audio{width:100%;margin-top:12px}button{margin:4px 3px 4px 0;cursor:pointer}article{padding:9px 0}article+article{border-top:1px dotted #abc}#player{background:#e6f3dd;padding:12px;border-radius:12px}p{line-height:1.55}small{font-size:14px}#numbers{margin:20px 0}</style>
+<header><a href="./#2026-12-23">← Efterklang</a> · <a href="roster.html">Tidigare pilot</a>
+<p>EKOT · 23 DECEMBER 2026</p><h1>Vilka kom till tals?</h1>
+<p>Alla 27 sändningar i båda flödena har undersökts. Resultaten är preliminära och bygger på tidsmärkta utskrifter och taldetektering.</p>
+<label><input id="uncertain" type="checkbox" checked> Ta med sannolika träffar</label>
+<div id="numbers" aria-live="polite">Laddar …</div>
+<small>En person räknas en gång per sändning. Taltiden är uppskattad och inkluderar repriser.</small>
+<p><a href="#broadcasts">Alla sändningar ↓</a> · <a href="#method">Metod ↓</a></p></header>
+<section><h2>Vilka roller hördes?</h2><div id="roles"></div><p><a id="download" download="ekot-2026-12-23.csv">Hämta urvalet som CSV</a></p></section>
+<section><h2>Medverkande efter taltid</h2><p>Öppna en rad och välj ett klockslag för att höra ett svar i SR:s ljud.</p><div id="people"></div></section>
+<section id="broadcasts"><h2>Sändning för sändning</h2><p>Här visas även arkiv och passager att kontrollera. De ingår inte i summorna.</p><div id="episodes"></div></section>
+<section id="method"><h2>Så räknade vi</h2>
+<p>Vi sökte efter externa röster i hela dygnets maskinella utskrifter. Presentationer, frågor, svar och upprepade inslag användes för att koppla repliker till personer. En etikett kan vara en roll när namnet är osäkert. Två personer kan ha slagits ihop eller samma person delats upp.</p>
+<p>Tydlig betyder att sammanhanget pekar ut talaren. Sannolik betyder att bytet av talare eller kopplingen mellan svar är osäker. Ingen fullständig manuell genomlyssning har gjorts. Korta röster kan saknas. Noll träffar betyder att ingen extern röst identifierats i urvalet.</p>
+<p>SR:s egna röster, omnämnanden och upplästa citat räknas inte. Äldre intervjuer och tacktal visas som arkiv. Filmklipp och möjliga översättningar behöver kontrolleras för att avgöra vem som faktiskt hörs. Kontrollfönster kan innehålla flera personer eller enbart reporter.</p>
+<p>Vi summerade tal som Silero VAD hittade inom markerade tidsintervall. Verktyget skiljer inte personer åt. Pauser, överlapp och grova tidsgränser kan påverka resultatet. Siffrorna avrundas först efter summering.</p>
+<p>Rollerna är preliminära. Parti anges när det framgår. Platsen avser anknytning till nyheten. Reporterns närvaro, kön och ålder är okända i denna genomgång.</p>
+<a href="dygn.json">Alla intervall och källor (JSON)</a></section>
+<div id="player" hidden><small id="playing"></small><audio controls></audio><small id="error"></small></div>
+<script>
+const $=id=>document.getElementById(id), player=$('player'), audio=document.querySelector('audio')
+let stopAt=0, data=[], csvUrl
+audio.ontimeupdate=()=>{if(audio.currentTime>=stopAt)audio.pause()}
+audio.onerror=()=>{$('error').textContent='Ljudet kunde inte laddas. Prova länken till SR.'}
+function playClip(btn,r,v,[a,b]){
+ audio.pause()
+ btn.parentNode.append(player)
+ player.hidden=false
+ $('playing').textContent=r.time+' · '+v.name+' · '+a+'–'+b+' s'
+ $('error').textContent=''
+ stopAt=b
+ audio.src=r.url+'#t='+a+','+b
+ audio.onloadedmetadata=()=>{
+  audio.currentTime=a
+  audio.play().catch(()=>{$('error').textContent='Tryck på spela i ljudspelaren eller öppna SR.'})
+ }
+ audio.load()
+}
+const duration=x=>Math.floor(Math.round(x)/60)+' min '+Math.round(x)%60+' s'
+const sum=list=>list.reduce((s,v)=>s+v.seconds,0)
+function group(list,key){
+ const g=new Map()
+ for(const v of list){if(!g.has(v[key]))g.set(v[key],[]);g.get(v[key]).push(v)}
+ return [...g].sort((a,b)=>sum(b[1])-sum(a[1]))
+}
+function section(id,title){
+ const d=document.createElement('details')
+ d.innerHTML='<summary>'+title+'</summary>'
+ $(id).append(d)
+ return d
+}
+function row(d,v){
+ const art=document.createElement('article'),r=v.r
+ art.innerHTML='<strong>'+v.name+'</strong><small>'+[v.status,v.role,v.place,['Tydlig','Sannolik'].includes(v.status)?duration(v.seconds):''].filter(Boolean).join(' · ')+'</small>'
+ v.spans.forEach((s,i)=>{
+  const btn=document.createElement('button')
+  btn.textContent='▶ '+r.time+' · '+(i+1)
+  btn.onclick=()=>playClip(btn,r,v,s)
+  art.append(btn)
+ })
+ d.append(art)
+}
+function render(){
+ audio.pause();player.hidden=true;document.body.append(player)
+ const active=v=>v.status==='Tydlig'||($('uncertain').checked&&v.status==='Sannolik')
+ const all=data.flatMap(r=>r.voices.map(v=>({...v,r}))),list=all.filter(active), persons=group(list,'name')
+ $('numbers').innerHTML=[[persons.length,'personer'],[list.length,'exponeringar'],[duration(sum(list)),'uppskattat tal'],[new Set(list.map(v=>v.r.id)).size+' av 27','sändningar med träff']].map(([n,t])=>'<div><b>'+n+'</b>'+t+'</div>').join('')
+ $('roles').innerHTML=group(list,'role').map(([k,l])=>'<article><b>'+k+'</b><small>'+group(l,'name').length+' pers · '+l.length+' exp · '+duration(sum(l))+'</small></article>').join('')
+ $('people').replaceChildren();$('episodes').replaceChildren()
+ for(const [name,l] of persons){
+  const d=section('people',name+'<small>'+l.length+' exp · '+duration(sum(l))+' · '+l[0].status+'</small>')
+  l.forEach(v=>row(d,v))
+ }
+ for(const r of data){
+  const l=all.filter(v=>v.r===r), n=l.filter(active).length
+  const d=section('episodes',r.time+' · '+n+' i urvalet<small>'+r.title+' · '+l.length+' rader totalt</small>')
+  d.innerHTML+='<a href="https://www.sverigesradio.se/avsnitt/'+r.id+'">Hela sändningen hos SR ↗</a>'
+  l.forEach(v=>row(d,v))
+ }
+ const lines=[['Datum','Tid','Avsnitt','Person','Roll','Parti','Plats','Bedömning','Talsekunder','Intervall i sekunder','Ljud'],...list.map(v=>['2026-12-23',v.r.time,v.r.id,v.name,v.role,v.party,v.place,v.status,String(v.seconds).replace('.',','),JSON.stringify(v.spans),v.r.url])]
+ if(csvUrl)URL.revokeObjectURL(csvUrl)
+ $('download').href=csvUrl=URL.createObjectURL(new Blob(['\ufeff'+lines.map(l=>l.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(';')).join('\r\n')],{type:'text/csv'}))
+}
+fetch('dygn.json').then(r=>r.json()).then(d=>{data=d;render();$('uncertain').onchange=render}).catch(()=>{$('numbers').textContent='Kunde inte läsa dygnets data.'})
+</script></html>

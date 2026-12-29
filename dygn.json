@@ -1,0 +1,1805 @@
+[
+ {
+  "time": "00:00",
+  "id": 2899457,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0000.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": []
+ },
+ {
+  "time": "01:00",
+  "id": 2899459,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0100.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Kyrkorådets ordförande",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "Gävle · Gävleborg",
+    "party": "",
+    "spans": [
+     [
+      70,
+      78
+     ],
+     [
+      96,
+      112.7
+     ]
+    ],
+    "seconds": 24.31
+   }
+  ]
+ },
+ {
+  "time": "02:00",
+  "id": 2899460,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0200.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": []
+ },
+ {
+  "time": "03:00",
+  "id": 2899461,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0300.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      25,
+      37
+     ]
+    ],
+    "seconds": 9.71
+   },
+   {
+    "name": "Boverket",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      69.15,
+      83.62
+     ]
+    ],
+    "seconds": 14.37
+   },
+   {
+    "name": "Villaägare i Falun",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Falun · Dalarna",
+    "party": "",
+    "spans": [
+     [
+      101.6,
+      112
+     ]
+    ],
+    "seconds": 9.91
+   }
+  ]
+ },
+ {
+  "time": "04:00",
+  "id": 2899462,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0400.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Eastwood, äldre intervju",
+    "role": "Kulturutövare",
+    "status": "Arkiv",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      39,
+      55.4
+     ]
+    ],
+    "seconds": 13.81
+   }
+  ]
+ },
+ {
+  "time": "05:00",
+  "id": 2899463,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0500.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Militär rådgivare, Saab",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      39.1,
+      52.46
+     ]
+    ],
+    "seconds": 12.55
+   },
+   {
+    "name": "Lärare vid Försvarshögskolan",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      78.25,
+      89.9
+     ]
+    ],
+    "seconds": 10.86
+   }
+  ]
+ },
+ {
+  "time": "06:00",
+  "id": 2899465,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0600.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      124,
+      130
+     ],
+     [
+      138,
+      144
+     ],
+     [
+      154,
+      166
+     ]
+    ],
+    "seconds": 8.66
+   }
+  ]
+ },
+ {
+  "time": "06:00",
+  "id": 2901256,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_0600/2026/12/ekot_nyhetssandning_ekot_0600_ryssland_pekas_ut_e_20261223_0632080744.mp3",
+  "title": "Ekot 06:00 Ryssland pekas ut efter explosionerna vid sprängmedelsfabriken i Serbien",
+  "voices": [
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      66,
+      74
+     ]
+    ],
+    "seconds": 6.86
+   },
+   {
+    "name": "Boverket",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      266.35,
+      275.45
+     ],
+     [
+      302.78,
+      317.25
+     ]
+    ],
+    "seconds": 23.45
+   },
+   {
+    "name": "Villaägare i Falun",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Falun · Dalarna",
+    "party": "",
+    "spans": [
+     [
+      332.89,
+      343.29
+     ],
+     [
+      352.8,
+      372.65
+     ]
+    ],
+    "seconds": 28.6
+   },
+   {
+    "name": "Chef vid Noa",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      402,
+      413
+     ],
+     [
+      469,
+      487
+     ]
+    ],
+    "seconds": 26.01
+   },
+   {
+    "name": "Polisens sambandsman i Irak",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      444,
+      458
+     ]
+    ],
+    "seconds": 14
+   },
+   {
+    "name": "Trump – möjlig överlagd översättning",
+    "role": "Makthavare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      529,
+      534
+     ],
+     [
+      542,
+      548
+     ],
+     [
+      579,
+      584
+     ],
+     [
+      589,
+      617
+     ]
+    ],
+    "seconds": 42.57
+   },
+   {
+    "name": "Försvarsexpert om Ukraina",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      678,
+      688
+     ],
+     [
+      753,
+      764
+     ]
+    ],
+    "seconds": 20.6
+   }
+  ]
+ },
+ {
+  "time": "07:00",
+  "id": 2899467,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0700.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      47,
+      53
+     ]
+    ],
+    "seconds": 3.54
+   },
+   {
+    "name": "Chef vid Noa",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      102,
+      114
+     ]
+    ],
+    "seconds": 9.98
+   },
+   {
+    "name": "Polisens sambandsman i Irak",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      145,
+      159
+     ]
+    ],
+    "seconds": 13.55
+   },
+   {
+    "name": "Försvarsexpert om Ukraina",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      206,
+      216
+     ],
+     [
+      255,
+      266
+     ]
+    ],
+    "seconds": 20.41
+   }
+  ]
+ },
+ {
+  "time": "08:00",
+  "id": 2899469,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0800.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Boverket",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      17.98,
+      27.08
+     ],
+     [
+      54.41,
+      68.88
+     ]
+    ],
+    "seconds": 23.57
+   },
+   {
+    "name": "Villaägare i Falun",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Falun · Dalarna",
+    "party": "",
+    "spans": [
+     [
+      83.27,
+      93.67
+     ]
+    ],
+    "seconds": 9.52
+   },
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      139,
+      146
+     ]
+    ],
+    "seconds": 3.78
+   },
+   {
+    "name": "Trump – möjlig överlagd översättning",
+    "role": "Makthavare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      234,
+      239
+     ],
+     [
+      246,
+      250
+     ],
+     [
+      280,
+      289
+     ]
+    ],
+    "seconds": 17.03
+   }
+  ]
+ },
+ {
+  "time": "08:00",
+  "id": 2901264,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_0800/2026/12/ekot_nyhetssandning_ekot_0800_filmlegendaren_clin_20261223_0833112239.mp3",
+  "title": "Ekot 08:00 Filmlegendaren Clint Eastwood är död",
+  "voices": [
+   {
+    "name": "Boverket",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      43.98,
+      53.08
+     ],
+     [
+      80.41,
+      94.88
+     ]
+    ],
+    "seconds": 23.45
+   },
+   {
+    "name": "Villaägare i Falun",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Falun · Dalarna",
+    "party": "",
+    "spans": [
+     [
+      110.52,
+      120.92
+     ],
+     [
+      130.43,
+      150.28
+     ]
+    ],
+    "seconds": 28.66
+   },
+   {
+    "name": "Chef vid Noa",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      177,
+      189
+     ],
+     [
+      244,
+      263
+     ]
+    ],
+    "seconds": 27.27
+   },
+   {
+    "name": "Polisens sambandsman i Irak",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      220,
+      234
+     ]
+    ],
+    "seconds": 13.82
+   },
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      320,
+      326
+     ],
+     [
+      337,
+      347
+     ]
+    ],
+    "seconds": 5.45
+   },
+   {
+    "name": "Trump – möjlig överlagd översättning",
+    "role": "Makthavare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      580,
+      585
+     ],
+     [
+      593,
+      599
+     ],
+     [
+      630,
+      635
+     ]
+    ],
+    "seconds": 15.16
+   },
+   {
+    "name": "Försvarsexpert om Ukraina",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      670,
+      680
+     ],
+     [
+      719,
+      730
+     ]
+    ],
+    "seconds": 20.26
+   }
+  ]
+ },
+ {
+  "time": "09:00",
+  "id": 2899471,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0900.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      184,
+      191
+     ]
+    ],
+    "seconds": 3.44
+   }
+  ]
+ },
+ {
+  "time": "10:00",
+  "id": 2899473,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1000.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Militär rådgivare, Saab",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      43.45,
+      60
+     ],
+     [
+      71.52,
+      84.88
+     ]
+    ],
+    "seconds": 28.03
+   },
+   {
+    "name": "Lärare vid Försvarshögskolan",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      110.67,
+      122.32
+     ]
+    ],
+    "seconds": 11.18
+   }
+  ]
+ },
+ {
+  "time": "11:00",
+  "id": 2899474,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1100.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Joakim vid Stegra",
+    "role": "Berörd person",
+    "status": "Sannolik",
+    "place": "Boden · Norrbotten",
+    "party": "",
+    "spans": [
+     [
+      17,
+      23
+     ],
+     [
+      26,
+      43
+     ]
+    ],
+    "seconds": 21.23
+   },
+   {
+    "name": "Ställningsbyggare vid Stegra",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Boden · Norrbotten",
+    "party": "",
+    "spans": [
+     [
+      71,
+      77
+     ],
+     [
+      80,
+      84
+     ]
+    ],
+    "seconds": 9.22
+   },
+   {
+    "name": "Peter om hastighetsgränser",
+    "role": "Vanlig medborgare",
+    "status": "Sannolik",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      120,
+      126
+     ],
+     [
+      130,
+      132
+     ],
+     [
+      137,
+      143
+     ],
+     [
+      152,
+      158
+     ]
+    ],
+    "seconds": 19.52
+   }
+  ]
+ },
+ {
+  "time": "12:00",
+  "id": 2899475,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1200.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Patrik, cybersäkerhet",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      150,
+      155
+     ],
+     [
+      185,
+      210
+     ]
+    ],
+    "seconds": 29.48
+   },
+   {
+    "name": "Verksamhetschef i hemtjänsten",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "Kungsbacka · Halland",
+    "party": "",
+    "spans": [
+     [
+      231,
+      240
+     ],
+     [
+      253,
+      263
+     ],
+     [
+      268,
+      274
+     ],
+     [
+      283,
+      296.3
+     ]
+    ],
+    "seconds": 36.25
+   },
+   {
+    "name": "Forskare om julmat",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      352,
+      362
+     ]
+    ],
+    "seconds": 9.2
+   },
+   {
+    "name": "Agtech Sweden",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      388,
+      400
+     ],
+     [
+      415,
+      420
+     ],
+     [
+      423,
+      431
+     ]
+    ],
+    "seconds": 24.8
+   },
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      510,
+      525
+     ],
+     [
+      530,
+      533
+     ]
+    ],
+    "seconds": 13.99
+   }
+  ]
+ },
+ {
+  "time": "12:30",
+  "id": 2901269,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1230/2026/12/ekot_1230_20261223_1230_128.mp3",
+  "title": "Ekot 12:30",
+  "voices": [
+   {
+    "name": "Patrik, cybersäkerhet",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      240,
+      250
+     ],
+     [
+      281,
+      306
+     ],
+     [
+      333,
+      349
+     ]
+    ],
+    "seconds": 49.2
+   },
+   {
+    "name": "Verksamhetschef i hemtjänsten",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "Kungsbacka · Halland",
+    "party": "",
+    "spans": [
+     [
+      400,
+      408.7
+     ],
+     [
+      422,
+      431.5
+     ],
+     [
+      437.2,
+      442.8
+     ],
+     [
+      452,
+      465.6
+     ]
+    ],
+    "seconds": 35.59
+   },
+   {
+    "name": "Forskare om julmat",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      522,
+      527
+     ],
+     [
+      934,
+      946
+     ],
+     [
+      949,
+      957
+     ]
+    ],
+    "seconds": 24.44
+   },
+   {
+    "name": "Annika, UNHCR",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      554,
+      591
+     ]
+    ],
+    "seconds": 36.36
+   },
+   {
+    "name": "Biståndsminister (M)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "M",
+    "spans": [
+     [
+      643,
+      676.4
+     ]
+    ],
+    "seconds": 33.06
+   },
+   {
+    "name": "Spanien – möjlig översättning",
+    "role": "Makthavare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      810,
+      816
+     ]
+    ],
+    "seconds": 5.39
+   },
+   {
+    "name": "Trump – möjlig överlagd översättning",
+    "role": "Makthavare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      858,
+      863
+     ],
+     [
+      871,
+      881
+     ],
+     [
+      908,
+      912
+     ]
+    ],
+    "seconds": 18.1
+   },
+   {
+    "name": "Agtech Sweden",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      983,
+      990
+     ],
+     [
+      1011,
+      1016
+     ],
+     [
+      1018,
+      1027
+     ]
+    ],
+    "seconds": 20.17
+   },
+   {
+    "name": "Erik, hyrtomte",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      1047,
+      1074
+     ],
+     [
+      1086,
+      1098
+     ],
+     [
+      1161,
+      1179
+     ]
+    ],
+    "seconds": 51.71
+   },
+   {
+    "name": "Taxi Stockholm",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      1110,
+      1118
+     ]
+    ],
+    "seconds": 7.73
+   },
+   {
+    "name": "Andreas, tomteförmedlare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      1131,
+      1155
+     ]
+    ],
+    "seconds": 23.64
+   },
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      1247,
+      1260
+     ]
+    ],
+    "seconds": 10.88
+   },
+   {
+    "name": "Freeman, tacktal",
+    "role": "Kulturutövare",
+    "status": "Arkiv",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      1302.6,
+      1324
+     ]
+    ],
+    "seconds": 14.16
+   }
+  ]
+ },
+ {
+  "time": "13:00",
+  "id": 2899476,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1300.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": []
+ },
+ {
+  "time": "15:00",
+  "id": 2899479,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1500.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Annika, UNHCR",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      68,
+      80
+     ]
+    ],
+    "seconds": 12
+   },
+   {
+    "name": "Biståndsminister (M)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "M",
+    "spans": [
+     [
+      117,
+      138
+     ]
+    ],
+    "seconds": 21
+   }
+  ]
+ },
+ {
+  "time": "16:00",
+  "id": 2899480,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1600.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Erik, Folkhälsomyndigheten",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      47,
+      66
+     ],
+     [
+      73,
+      90
+     ]
+    ],
+    "seconds": 35.35
+   }
+  ]
+ },
+ {
+  "time": "16:45",
+  "id": 2901274,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1645/2026/12/ekot_nyhetssandning_ekot_1645_man_haktad_misstank_20261223_1803217997.mp3",
+  "title": "Ekot 16:45 Man häktad misstänkt för sabotageförsök",
+  "voices": [
+   {
+    "name": "Henrik, åklagare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      40,
+      50
+     ],
+     [
+      70,
+      89
+     ],
+     [
+      107.4,
+      111.4
+     ]
+    ],
+    "seconds": 28.58
+   },
+   {
+    "name": "Camilla i Vasa",
+    "role": "Vanlig medborgare",
+    "status": "Sannolik",
+    "place": "Vasa · Finland",
+    "party": "",
+    "spans": [
+     [
+      205,
+      209
+     ],
+     [
+      212.5,
+      215.28
+     ]
+    ],
+    "seconds": 6.23
+   },
+   {
+    "name": "Mikael i Vasa",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "Vasa · Finland",
+    "party": "",
+    "spans": [
+     [
+      215.28,
+      228
+     ]
+    ],
+    "seconds": 8.0
+   },
+   {
+    "name": "Utrikespolitisk talesperson (S)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "S",
+    "spans": [
+     [
+      416.5,
+      427.5
+     ]
+    ],
+    "seconds": 10.72
+   },
+   {
+    "name": "Biståndspolitisk talesperson (C)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "C",
+    "spans": [
+     [
+      475.4,
+      491.7
+     ],
+     [
+      499.15,
+      509.7
+     ]
+    ],
+    "seconds": 25.84
+   },
+   {
+    "name": "Erik, Folkhälsomyndigheten",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      528,
+      549
+     ],
+     [
+      556,
+      570
+     ],
+     [
+      585,
+      599
+     ]
+    ],
+    "seconds": 44.93
+   },
+   {
+    "name": "Mattias om Eastwood",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      679.66,
+      695
+     ]
+    ],
+    "seconds": 14.65
+   },
+   {
+    "name": "Film eller arkivljud – flera möjliga röster",
+    "role": "Kulturutövare",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      718.6,
+      724.2
+     ]
+    ],
+    "seconds": 3.91
+   },
+   {
+    "name": "Lars om Eastwood",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      730,
+      737.2
+     ]
+    ],
+    "seconds": 7.2
+   },
+   {
+    "name": "Lena om Eastwood",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      742.68,
+      750
+     ]
+    ],
+    "seconds": 7.08
+   }
+  ]
+ },
+ {
+  "time": "17:45",
+  "id": 2901275,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1745/2026/12/ekot_nyhetssandning_ekot_1745_finlandska_flygvapn_20261223_1843229773.mp3",
+  "title": "Ekot 17:45 Finländska flygvapnet sköt ner misstänkt drönare",
+  "voices": [
+   {
+    "name": "Camilla i Vasa",
+    "role": "Vanlig medborgare",
+    "status": "Sannolik",
+    "place": "Vasa · Finland",
+    "party": "",
+    "spans": [
+     [
+      114,
+      118
+     ],
+     [
+      120,
+      123
+     ]
+    ],
+    "seconds": 5.88
+   },
+   {
+    "name": "Mikael i Vasa",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "Vasa · Finland",
+    "party": "",
+    "spans": [
+     [
+      123,
+      135
+     ]
+    ],
+    "seconds": 7.59
+   },
+   {
+    "name": "Henrik, åklagare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      156,
+      165
+     ],
+     [
+      186,
+      204
+     ],
+     [
+      222,
+      226
+     ]
+    ],
+    "seconds": 28.6
+   },
+   {
+    "name": "Utrikespolitisk talesperson (S)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "S",
+    "spans": [
+     [
+      402.07,
+      413.07
+     ]
+    ],
+    "seconds": 10.75
+   },
+   {
+    "name": "Biståndspolitisk talesperson (C)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "C",
+    "spans": [
+     [
+      460.97,
+      477.27
+     ],
+     [
+      484.72,
+      495.27
+     ]
+    ],
+    "seconds": 26.55
+   },
+   {
+    "name": "Libanon – möjlig översättning",
+    "role": "Oklart",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      650,
+      663
+     ],
+     [
+      682,
+      685
+     ],
+     [
+      718,
+      734
+     ]
+    ],
+    "seconds": 29.48
+   },
+   {
+    "name": "Erik, hyrtomte",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      749,
+      770
+     ],
+     [
+      781,
+      794
+     ],
+     [
+      835,
+      852
+     ]
+    ],
+    "seconds": 46.48
+   },
+   {
+    "name": "Taxi Stockholm",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      803,
+      808
+     ]
+    ],
+    "seconds": 4.74
+   },
+   {
+    "name": "Andreas, tomteförmedlare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      817,
+      828
+     ]
+    ],
+    "seconds": 11
+   }
+  ]
+ },
+ {
+  "time": "18:00",
+  "id": 2899482,
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1800.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Erik, hyrtomte",
+    "role": "Berörd person",
+    "status": "Tydlig",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      42,
+      53
+     ]
+    ],
+    "seconds": 7.98
+   }
+  ]
+ },
+ {
+  "time": "19:00",
+  "id": 2901276,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_senaste_nytt/2026/12/ekot_senaste_nytt_20261223_1900_128.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Johan, överstelöjtnant",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      11,
+      32
+     ],
+     [
+      49,
+      81
+     ]
+    ],
+    "seconds": 52.34
+   },
+   {
+    "name": "Peter om hastighetsgränser",
+    "role": "Vanlig medborgare",
+    "status": "Sannolik",
+    "place": "Stockholm · Stockholm",
+    "party": "",
+    "spans": [
+     [
+      136,
+      141
+     ],
+     [
+      144,
+      147
+     ],
+     [
+      152,
+      158
+     ],
+     [
+      166,
+      172
+     ]
+    ],
+    "seconds": 20
+   }
+  ]
+ },
+ {
+  "time": "20:00",
+  "id": 2901277,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_senaste_nytt/2026/12/ekot_senaste_nytt_20261223_2000_128.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Henrik, Svensk Handel",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      13,
+      34
+     ],
+     [
+      67,
+      75
+     ],
+     [
+      86,
+      93
+     ]
+    ],
+    "seconds": 35.64
+   },
+   {
+    "name": "Nina, julhandlare",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      47,
+      58
+     ]
+    ],
+    "seconds": 11
+   }
+  ]
+ },
+ {
+  "time": "21:00",
+  "id": 2901278,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_senaste_nytt/2026/12/ekot_senaste_nytt_20261223_2100_128.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Mannens försvarare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      26.32,
+      52.5
+     ]
+    ],
+    "seconds": 24.98
+   },
+   {
+    "name": "Kvinnans försvarare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      74.34,
+      83.54
+     ]
+    ],
+    "seconds": 8.3
+   }
+  ]
+ },
+ {
+  "time": "22:00",
+  "id": 2901280,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_2200/2026/12/ekot_2200_20261223_2200_128.mp3",
+  "title": "Ekot 22:00 Vapenvila i Ukraina börjar",
+  "voices": [
+   {
+    "name": "Johan, överstelöjtnant",
+    "role": "Expert",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      144,
+      166
+     ],
+     [
+      182,
+      215
+     ]
+    ],
+    "seconds": 53.77
+   },
+   {
+    "name": "Henrik, åklagare",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      229,
+      237
+     ],
+     [
+      258,
+      277
+     ],
+     [
+      296,
+      300
+     ]
+    ],
+    "seconds": 28.73
+   },
+   {
+    "name": "Utrikespolitisk talesperson (S)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "S",
+    "spans": [
+     [
+      360.83,
+      371.83
+     ]
+    ],
+    "seconds": 10.72
+   },
+   {
+    "name": "Biståndspolitisk talesperson (C)",
+    "role": "Makthavare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "C",
+    "spans": [
+     [
+      419.73,
+      436.03
+     ],
+     [
+      443.48,
+      454.03
+     ]
+    ],
+    "seconds": 26.12
+   },
+   {
+    "name": "Henrik, Svensk Handel",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      493,
+      514
+     ],
+     [
+      546,
+      555
+     ],
+     [
+      565,
+      573
+     ]
+    ],
+    "seconds": 37.56
+   },
+   {
+    "name": "Nina, julhandlare",
+    "role": "Vanlig medborgare",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      527,
+      537
+     ]
+    ],
+    "seconds": 10
+   }
+  ]
+ },
+ {
+  "time": "23:00",
+  "id": 2899210,
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p3/ekot_senaste_nytt/2026/12/ekot_senaste_nytt_20261223_2300_128.mp3",
+  "title": "Ekot senaste nytt",
+  "voices": [
+   {
+    "name": "Libanon – möjlig översättning",
+    "role": "Oklart",
+    "status": "Kontroll",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      161,
+      174
+     ],
+     [
+      192,
+      198
+     ],
+     [
+      236,
+      245
+     ]
+    ],
+    "seconds": 22.71
+   },
+   {
+    "name": "Erik, Folkhälsomyndigheten",
+    "role": "Företrädare/representant",
+    "status": "Tydlig",
+    "place": "",
+    "party": "",
+    "spans": [
+     [
+      296,
+      325
+     ],
+     [
+      336,
+      355
+     ],
+     [
+      363,
+      369
+     ],
+     [
+      376,
+      392
+     ]
+    ],
+    "seconds": 69.19
+   }
+  ]
+ }
+]
