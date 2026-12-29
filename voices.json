@@ -1,0 +1,272 @@
+[
+ {
+  "who": 0,
+  "time": "03:00",
+  "id": 2899461,
+  "seconds": 14.37,
+  "spans": [
+   [
+    69.15,
+    83.62
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0300.mp3"
+ },
+ {
+  "who": 1,
+  "time": "03:00",
+  "id": 2899461,
+  "seconds": 9.91,
+  "spans": [
+   [
+    101.6,
+    112
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0300.mp3"
+ },
+ {
+  "who": 2,
+  "time": "05:00",
+  "id": 2899463,
+  "seconds": 12.55,
+  "spans": [
+   [
+    39.1,
+    52.46
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0500.mp3"
+ },
+ {
+  "who": 3,
+  "time": "05:00",
+  "id": 2899463,
+  "seconds": 10.86,
+  "spans": [
+   [
+    78.25,
+    89.9
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0500.mp3"
+ },
+ {
+  "who": 0,
+  "time": "06:00",
+  "id": 2901256,
+  "seconds": 23.45,
+  "spans": [
+   [
+    266.35,
+    275.45
+   ],
+   [
+    302.78,
+    317.25
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_0600/2026/12/ekot_nyhetssandning_ekot_0600_ryssland_pekas_ut_e_20261223_0632080744.mp3"
+ },
+ {
+  "who": 1,
+  "time": "06:00",
+  "id": 2901256,
+  "seconds": 28.6,
+  "spans": [
+   [
+    332.89,
+    343.29
+   ],
+   [
+    352.8,
+    372.65
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_0600/2026/12/ekot_nyhetssandning_ekot_0600_ryssland_pekas_ut_e_20261223_0632080744.mp3"
+ },
+ {
+  "who": 0,
+  "time": "08:00",
+  "id": 2899469,
+  "seconds": 23.57,
+  "spans": [
+   [
+    17.98,
+    27.08
+   ],
+   [
+    54.41,
+    68.88
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0800.mp3"
+ },
+ {
+  "who": 1,
+  "time": "08:00",
+  "id": 2899469,
+  "seconds": 9.52,
+  "spans": [
+   [
+    83.27,
+    93.67
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_0800.mp3"
+ },
+ {
+  "who": 0,
+  "time": "08:00",
+  "id": 2901264,
+  "seconds": 23.45,
+  "spans": [
+   [
+    43.98,
+    53.08
+   ],
+   [
+    80.41,
+    94.88
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_0800/2026/12/ekot_nyhetssandning_ekot_0800_filmlegendaren_clin_20261223_0833112239.mp3"
+ },
+ {
+  "who": 1,
+  "time": "08:00",
+  "id": 2901264,
+  "seconds": 28.66,
+  "spans": [
+   [
+    110.52,
+    120.92
+   ],
+   [
+    130.43,
+    150.28
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_0800/2026/12/ekot_nyhetssandning_ekot_0800_filmlegendaren_clin_20261223_0833112239.mp3"
+ },
+ {
+  "who": 2,
+  "time": "10:00",
+  "id": 2899473,
+  "seconds": 28.03,
+  "spans": [
+   [
+    43.45,
+    60
+   ],
+   [
+    71.52,
+    84.88
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1000.mp3"
+ },
+ {
+  "who": 3,
+  "time": "10:00",
+  "id": 2899473,
+  "seconds": 11.18,
+  "spans": [
+   [
+    110.67,
+    122.32
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/podradio/et2w/p4/ekot_senaste_nytt/2026/12/Ekot_senaste_nytt_20261223_1000.mp3"
+ },
+ {
+  "who": 4,
+  "time": "16:45",
+  "id": 2901274,
+  "seconds": 10.72,
+  "spans": [
+   [
+    416.5,
+    427.5
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1645/2026/12/ekot_nyhetssandning_ekot_1645_man_haktad_misstank_20261223_1803217997.mp3"
+ },
+ {
+  "who": 5,
+  "time": "16:45",
+  "id": 2901274,
+  "seconds": 25.84,
+  "spans": [
+   [
+    475.4,
+    491.7
+   ],
+   [
+    499.15,
+    509.7
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1645/2026/12/ekot_nyhetssandning_ekot_1645_man_haktad_misstank_20261223_1803217997.mp3"
+ },
+ {
+  "who": 4,
+  "time": "17:45",
+  "id": 2901275,
+  "seconds": 10.75,
+  "spans": [
+   [
+    402.07,
+    413.07
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1745/2026/12/ekot_nyhetssandning_ekot_1745_finlandska_flygvapn_20261223_1843229773.mp3"
+ },
+ {
+  "who": 5,
+  "time": "17:45",
+  "id": 2901275,
+  "seconds": 26.55,
+  "spans": [
+   [
+    460.97,
+    477.27
+   ],
+   [
+    484.72,
+    495.27
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_1745/2026/12/ekot_nyhetssandning_ekot_1745_finlandska_flygvapn_20261223_1843229773.mp3"
+ },
+ {
+  "who": 4,
+  "time": "22:00",
+  "id": 2901280,
+  "seconds": 10.72,
+  "spans": [
+   [
+    360.83,
+    371.83
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_2200/2026/12/ekot_2200_20261223_2200_128.mp3"
+ },
+ {
+  "who": 5,
+  "time": "22:00",
+  "id": 2901280,
+  "seconds": 26.12,
+  "spans": [
+   [
+    419.73,
+    436.03
+   ],
+   [
+    443.48,
+    454.03
+   ]
+  ],
+  "url": "https://static-cdn.sr.se/laddahem/ljudit/p1/ekot_2200/2026/12/ekot_2200_20261223_2200_128.mp3"
+ }
+]

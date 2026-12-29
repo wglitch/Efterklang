@@ -1,0 +1,73 @@
+<!doctype html><html lang="sv"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medverkande · Efterklang</title>
+<style>
+*{box-sizing:border-box}body{max-width:820px;margin:auto;padding:16px;background:#f7f5ee;color:#153d39;font:16px/1.5 system-ui}header,section{padding:clamp(16px,4vw,32px);border-radius:20px;margin-bottom:16px;background:white}header{background:#123d39;color:white}header a,header b{color:#d2f69c}h1,h2{font-family:Georgia;line-height:1.15;margin:14px 0}h1{font-size:clamp(30px,6vw,48px)}h2{font-size:26px}#numbers{display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap;font-size:14px}#numbers b{display:block;font: bold 28px Georgia}a{color:inherit}summary{cursor:pointer;font-weight:bold}details{border-top:1px solid #dce5df;padding:14px 0}small{display:block;font-weight:400}button,select{font:inherit;max-width:100%;border:1px solid #9db6ac;border-radius:10px;padding:8px;background:#eef5e5;color:inherit;cursor:pointer;margin:4px}audio{width:100%}#listen{position:sticky;bottom:0;background:#f7f5ee;padding:10px;border-top:2px solid #153d39}progress{width:100%;accent-color:#28755e;height:15px}p{margin:10px 0}.row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.row span{white-space:nowrap}article{padding:7px 0}
+</style>
+<header><a href="./#2026-12-23">← Efterklang</a><p>PILOT · 23 DECEMBER 2026</p><h1>Vilka hörs i Ekot?</h1>
+<p>Tre utvalda nyheter i nio sändningar. Siffrorna gäller bara de valda inslagen.</p>
+<div id="numbers"></div></header>
+<section><h2>Röster och taltid</h2>
+<label>Urval <select id="topic"><option value="-1">Alla tre nyheter</option><option value="0">Energibidrag till småhus</option><option value="1">Radarplan till Sverige</option><option value="2">Fryst bistånd</option></select></label>
+<p><label>Visa <select id="by"><option>Roll</option><option>Politiskt parti</option><option>Kommun</option><option>Län</option><option>Kön</option><option>Ålder</option></select></label></p>
+<div id="chart"></div><p id="note"></p></section>
+<section><h2>Lyssna på rösterna</h2><p>Öppna en medverkande och välj ett svar. Varje rad motsvarar en sändning.</p><div id="list"></div></section>
+<section><h2>Så räknar vi</h2>
+<p>En extern röst ger en exponering per avsnitt, även när personen svarar flera gånger. Två olika avsnitt kl. 08 räknas var för sig. Återanvända svar räknas med varje gång de sänds. Journalister, omnämnanden och upplästa citat ingår inte.</p>
+<p>Vi har markerat svar i tidskodade utskrifter och jämfört återkommande ljudsekvenser mellan sändningarna. Silero VAD uppskattar hur mycket tal som hörs inom intervallen. Pauser på omkring 0,3 sekunder eller längre räknas bort. Klippgränser, bakgrundstal och överlapp kan påverka resultatet. Tider avrundas efter summering.</p>
+<p>Rollerna är preliminära. Här räknas partiernas talespersoner som makthavare och Saabs rådgivare som företrädare för företaget. Göteborg avser reporterns besök hos Saab. Falun är villaägarens uppgivna ort. Intervjuns plats är oklar.</p>
+<p>Kön och ålder står som okända när säkert underlag saknas. Partier anges när de nämns i sändningen.</p></section>
+<div id="listen" hidden><span id="label"></span><audio controls id="player"></audio><a id="source" target="_blank" rel="noopener">Hela sändningen hos SR ↗</a></div>
+<script>
+const $=id=>document.getElementById(id)
+const roles=['Berörd person','Expert','Företrädare/representant','Kulturutövare','Makthavare','Vanlig medborgare']
+const people=[['Boverket',2],['Villaägare i Falun',0],['Militär rådgivare hos Saab',2],['Lärare vid Försvarshögskolan',1],['Utrikespolitisk talesperson (S)',4,'Socialdemokraterna'],['Biståndspolitisk talesperson (C)',4,'Centerpartiet']]
+const format=n=>Math.floor(Math.round(n)/60)+':'+String(Math.round(n)%60).padStart(2,'0')
+const sum=a=>a.reduce((n,r)=>n+r.seconds,0)
+const player=$('player')
+let end=0
+player.ontimeupdate=()=>{if(player.currentTime>=end&&!player.paused)player.pause()}
+function play(x,a,b){
+ $('listen').hidden=false
+ $('source').href='https://www.sverigesradio.se/avsnitt/'+x.id
+ $('label').textContent=people[x.who][0]+' · '+x.time+' · '+format(a)+'–'+format(b)
+ end=b
+ player.src=x.url+'#t='+a+','+b
+ player.onloadedmetadata=()=>{player.currentTime=a}
+ player.play().catch(()=>{$('label').textContent='Prova spelaren eller öppna hela sändningen.'})
+}
+function draw(){
+ player.pause();$('listen').hidden=true
+ const rows=data.filter(x=>$('topic').value<0||Math.floor(x.who/2)==$('topic').value)
+ const ids=[...new Set(rows.map(x=>x.who))]
+ $('numbers').innerHTML='<div><b>'+ids.length+'</b>röster</div><div><b>'+rows.length+'</b>exponeringar</div><div><b>'+format(sum(rows))+'</b>tal, min:sek</div>'
+ const field=$('by').selectedIndex
+ const group=i=>[roles[people[i][1]],people[i][2]||'Ej angivet',i===2?'Göteborg · på plats':i===1?'Falun · närvaro oklar':'Okänd',i===2?'Västra Götaland · på plats':i===1?'Dalarna · närvaro oklar':'Okänt','Okänt','Okänd'][field]
+ const labels=[roles,[],[],[],['Ickebinär','Kvinna','Man'],['Ung','Vuxen','Äldre']][field]
+ $('chart').replaceChildren()
+ for(const label of new Set([...labels,...ids.map(group)])){
+  const a=rows.filter(x=>group(x.who)===label)
+  const box=document.createElement('article')
+  box.innerHTML='<div class="row"><strong>'+label+'</strong><span>'+format(sum(a))+'</span></div><progress max="'+sum(rows)+'" value="'+sum(a)+'"></progress><small>'+a.length+' exponeringar · '+Math.round(100*sum(a)/sum(rows))+' % av taltiden</small>'
+  $('chart').append(box)
+ }
+ $('note').textContent=field>=4?'Demografin har inte bedömts i piloten. Noll innebär att uppgift saknas.':field>=2?'Närvaro gäller reportern. På plats och ej på plats kräver belägg. Övriga fall markeras som oklara.':''
+ $('list').replaceChildren()
+ for(const i of ids){
+  const a=rows.filter(x=>x.who===i),d=document.createElement('details')
+  d.innerHTML='<summary>'+people[i][0]+'<small>'+roles[people[i][1]]+' · '+a.length+' exponeringar · '+format(sum(a))+'</small></summary>'
+  for(const x of a){
+   const line=document.createElement('p')
+   line.textContent=x.time+(x.time==='08:00'?(x.id===2899469?' Senaste nytt':' Ekot'):'')+' · '+format(x.seconds)+' '
+   x.spans.forEach(([a,b],j)=>{
+    const btn=document.createElement('button')
+    btn.textContent='▶ Svar '+(j+1)
+    btn.onclick=()=>play(x,a,b);line.append(btn)
+   })
+   d.append(line)
+  }
+  $('list').append(d)
+ }
+}
+let data
+fetch('voices.json').then(r=>r.json()).then(a=>{data=a;$('by').onchange=$('topic').onchange=draw;draw()}).catch(()=>{$('numbers').textContent='Kunde inte läsa mätningen.'})
+</script></html>
