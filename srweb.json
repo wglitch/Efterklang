@@ -8886,7 +8886,7 @@
   "9372375": [
    "2026-12-28",
    "16:17",
-   "Företagsuppgifter i Nyköping kan ha läckt efter dataintrång",
+   "Företagsuppgifter kan ha läckt efter dataintrång",
    "9372375",
    [
     "P4 Sörmland"
@@ -9172,9 +9172,9 @@
    ]
   ],
   "9372186": [
-   "2026-12-28",
-   "19:55",
-   "Pyroteknikern: Fler vill ha fyrverkerier som låter mindre",
+   "2026-12-29",
+   "18:55",
+   "Mindre pang på nyår – fler vill ha tysta fyrverkerier",
    "9372186",
    [
     "P4 Kristianstad"
@@ -10011,7 +10011,7 @@
   "9372746": [
    "2026-12-29",
    "11:30",
-   "Sjukhuset larmar om högt ryck: Turismen pressar vården",
+   "300 patienter på två dagar – pressat läge på akuten",
    "9372746",
    [
     "P4 Jämtland"
@@ -10803,7 +10803,7 @@
   "9372550": [
    "2026-12-29",
    "11:00",
-   "Miljardären satsar på svensk basket – ger bort 80 miljoner",
+   "Miljardären satsar igen – ger bort 80 miljoner",
    "9372550",
    [
     "Radiosporten"
@@ -10848,7 +10848,7 @@
   "9372852": [
    "2026-12-29",
    "13:25",
-   "Stopp på riksväg 50 – husbil krockat med älg",
+   "Köer på riksväg 50 – husbil krockat med älg",
    "9372852",
    [
     "Trafikredaktionen"
@@ -10961,8 +10961,1043 @@
    [
     "P3 Nyheter"
    ]
+  ],
+  "9373194": [
+   "2026-12-29",
+   "19:56",
+   "Posten ska delas ut mer sällan – datumet att hålla koll på",
+   "9373194",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9372979": [
+   "2026-12-29",
+   "15:40",
+   "Bergs kommun drabbat av dataintrång – läckta företagsuppgifter",
+   "9372979",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9372904": [
+   "2026-12-29",
+   "14:26",
+   "Man hörd efter liftolyckan – fick hjärnblödning när vajer lossnade",
+   "9372904",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9373234": [
+   "2026-12-29",
+   "22:16",
+   "Så blir snöläget på populära skidorterna",
+   "9373234",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373239": [
+   "2026-12-29",
+   "22:10",
+   "Italiens regeringen splittrad – leveranser till Ukraina väntas dröja",
+   "9373239",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373186": [
+   "2026-12-29",
+   "20:31",
+   "Det här är Monroedoktrinen",
+   "9373186",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373172": [
+   "2026-12-29",
+   "18:52",
+   "Återstart av Ringhals 3 försenas ännu en gång",
+   "9373172",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373145": [
+   "2026-12-29",
+   "18:39",
+   "Så säger vi 2027 – uttal av årtalen kan ha förändrats",
+   "9373145",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373144": [
+   "2026-12-29",
+   "18:10",
+   "Flera länder rasar mot USA: ”Brott mot folkrätten”",
+   "9373144",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373146": [
+   "2026-12-29",
+   "18:00",
+   "Fångutväxling mellan Ryssland och Ukraina – 1 400 totalt",
+   "9373146",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373133": [
+   "2026-12-29",
+   "17:44",
+   "Högern får i uppdrag att bilda spansk regering",
+   "9373133",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373125": [
+   "2026-12-29",
+   "17:40",
+   "Larmet: Bränder orsakade av fyrverkerier ökar",
+   "9373125",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373037": [
+   "2026-12-29",
+   "17:40",
+   "AFD tar bort skrivelse om människovärde",
+   "9373037",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373046": [
+   "2026-12-29",
+   "16:08",
+   "Ny analys ska avgöra om Stegra kan få statligt stöd",
+   "9373046",
+   [
+    "Ekot"
+   ]
+  ],
+  "9372856": [
+   "2026-12-29",
+   "15:51",
+   "Då kan det bli svårare för Trump att utföra nya attacker",
+   "9372856",
+   [
+    "Ekot"
+   ]
+  ],
+  "9350853": [
+   "2026-12-29",
+   "15:47",
+   "Efter hackerattacken – intresset för smarta kylar har ökat",
+   "9350853",
+   [
+    "Ekot"
+   ]
+  ],
+  "9372880": [
+   "2026-12-29",
+   "15:03",
+   "Svensk-kubaner splittrade kring USA:s attacker",
+   "9372880",
+   [
+    "Ekot"
+   ]
+  ],
+  "9372899": [
+   "2026-12-29",
+   "14:24",
+   "Kubas oppositionsledare bortförd",
+   "9372899",
+   [
+    "Ekot"
+   ]
+  ],
+  "9372933": [
+   "2026-12-29",
+   "20:49",
+   "Psykologens tröst när nyårslöftet bryts: ”Kan bli en erfarenhet”",
+   "9372933",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9373026": [
+   "2026-12-29",
+   "16:22",
+   "Bussföretag kör vidare efter olyckan – Ask: ”Vi ställer krav”",
+   "9373026",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9372791": [
+   "2026-12-29",
+   "15:58",
+   "Tvärnit i FBC Kalmarsund: ”Borde gjorts för fyra-fem år sen”",
+   "9372791",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9372875": [
+   "2026-12-29",
+   "13:57",
+   "Kraschade färdtjänstbuss – ska ha kört utan körkort",
+   "9372875",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9372417": [
+   "2026-12-29",
+   "19:00",
+   "Knarkpaket i Bahrain avslöjade stort narkotikalager i Strängnäs",
+   "9372417",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9373119": [
+   "2026-12-29",
+   "17:22",
+   "Didar stoppades vid porten när lägenheten stod i lågor",
+   "9373119",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9373045": [
+   "2026-12-29",
+   "16:00",
+   "Två till sjukhus efter lägenhetsbrand i Eskilstuna",
+   "9373045",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9373203": [
+   "2026-12-29",
+   "20:12",
+   "Tre till sjukhus efter frontalkrock norr om Bredaryd",
+   "9373203",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9372682": [
+   "2026-12-29",
+   "20:01",
+   "Snö i backen – trots plusgrader och regn",
+   "9372682",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9373180": [
+   "2026-12-29",
+   "19:10",
+   "En person till sjukhus efter bilolycka i Nässjö",
+   "9373180",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9372982": [
+   "2026-12-29",
+   "17:42",
+   "HV71 sist i tabellen – tränaren: ”Vi saknar den svenska kärnan”",
+   "9372982",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9373013": [
+   "2026-12-29",
+   "15:55",
+   "Pärlemormoln smyckar Jönköpings himmel – ovanligt i södra Sverige",
+   "9373013",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9373005": [
+   "2026-12-29",
+   "15:32",
+   "Rejäl smäll på E4 – husbil krockade in i personbil",
+   "9373005",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9372600": [
+   "2026-12-29",
+   "20:57",
+   "Kliniken: Ägarens beteende kan göra hunden rädd för raketer",
+   "9372600",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9372916": [
+   "2026-12-29",
+   "19:56",
+   "Olagliga fyrverkerier säljs online – så synar du köpet",
+   "9372916",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9373041": [
+   "2026-12-29",
+   "15:55",
+   "Regionens uppmaning: Åk inte till akuten om du inte måste",
+   "9373041",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9373102": [
+   "2026-12-29",
+   "16:59",
+   "Stabsläge på Visby lasarett på grund av covid och influensa",
+   "9373102",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9373161": [
+   "2026-12-29",
+   "20:55",
+   "Theo, 18, ska ha fyrverkerier på nyår – ”Man måste skjuta”",
+   "9373161",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9372368": [
+   "2026-12-29",
+   "19:57",
+   "Jaquelines största utmaning i Farmen: Tio veckor utan barnen",
+   "9372368",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9373027": [
+   "2026-12-29",
+   "20:57",
+   "MFF-ikonen blev biten av råtta – fick amputera halva benet",
+   "9373027",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9372657": [
+   "2026-12-29",
+   "19:50",
+   "Här är stationen där tågen var minst punktliga – i hela landet",
+   "9372657",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373105": [
+   "2026-12-29",
+   "18:52",
+   "Stalledängan: Malmökillarnas virala jullåt gör succé",
+   "9373105",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373128": [
+   "2026-12-29",
+   "18:30",
+   "Pokémonkupp i Ystad – tjuvliga stal kort för 60 000",
+   "9373128",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373143": [
+   "2026-12-29",
+   "18:05",
+   "Polisen larmar: Låt inte ungarna skjuta raketer",
+   "9373143",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373016": [
+   "2026-12-29",
+   "15:38",
+   "Man misshandlades med sax och hammare – och stängdes in i brunn",
+   "9373016",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9372974": [
+   "2026-12-29",
+   "15:23",
+   "Katastrofår för danska tåg – nu kan kollektivtrafiken bli gratis",
+   "9372974",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9372836": [
+   "2026-12-29",
+   "14:27",
+   "Danmark vill kopiera Sverige – med beväpnade vakter",
+   "9372836",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9372512": [
+   "2026-12-29",
+   "20:17",
+   "Julens sovtider kan ge jetlag utan att du reser",
+   "9372512",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9373113": [
+   "2026-12-29",
+   "18:18",
+   "Sjukhusets smittråd – personal rekommenderas bära munskydd",
+   "9373113",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9372907": [
+   "2026-12-29",
+   "15:49",
+   "Britt kan inte se – nu oroas hon för vägen till skyddsrummet",
+   "9372907",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9373160": [
+   "2026-12-29",
+   "20:57",
+   "Årets höjdpunkt för pyro-älskare: ”De största säljer slut först”",
+   "9373160",
+   [
+    "P4 Norrbotten"
+   ]
+  ],
+  "9372721": [
+   "2026-12-29",
+   "20:02",
+   "Ny utbildning ska höja försvarets teknikkunnande vid fronten",
+   "9372721",
+   [
+    "P4 Norrbotten"
+   ]
+  ],
+  "9373054": [
+   "2026-12-29",
+   "16:10",
+   "Regeringen stänger inte dörren – fortsatt analys av Stegra",
+   "9373054",
+   [
+    "P4 Norrbotten"
+   ]
+  ],
+  "9370451": [
+   "2026-12-29",
+   "21:45",
+   "Vårdhunden Freke gör Johan lugnare på LSS-boendet i Gävle",
+   "9370451",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9373116": [
+   "2026-12-29",
+   "20:45",
+   "Dubbelt så många skadas av pyroteknik – näthandeln pekas ut",
+   "9373116",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9372659": [
+   "2026-12-29",
+   "20:00",
+   "Nästa generation får betala för den skog som blåste omkull",
+   "9372659",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9372776": [
+   "2026-12-29",
+   "14:14",
+   "Papegojan Chico på rymmen i Gävle: ”Vi är jätteoroliga”",
+   "9372776",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9372881": [
+   "2026-12-29",
+   "19:55",
+   "Rusning efter färdig nyårsmat – catering fullbokad",
+   "9372881",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9372843": [
+   "2026-12-29",
+   "13:47",
+   "Hund fick 19 tänder utdragna – kvinna döms",
+   "9372843",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9373025": [
+   "2026-12-29",
+   "20:00",
+   "Angelina, 23, sa upp sig från jobbet och blev statist på heltid",
+   "9373025",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9372690": [
+   "2026-12-29",
+   "19:00",
+   "Psykologen: Så lyckas du hålla din vita januari",
+   "9372690",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9373123": [
+   "2026-12-29",
+   "17:28",
+   "SMHI om vädret vid tolvslaget: ”Nagelbitare”",
+   "9373123",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9372842": [
+   "2026-12-29",
+   "13:53",
+   "Åklagarens teori: Dubbelmordet i Tallkrogen var ett beställningsjobb",
+   "9372842",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9372759": [
+   "2026-12-29",
+   "20:56",
+   "Varningen: Brottsligt att ge dina barn fyrverkerier inför nyår",
+   "9372759",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9373211": [
+   "2026-12-29",
+   "20:48",
+   "Falska poliser ringer äldre i Mölndal – varnade för mördare",
+   "9373211",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9372857": [
+   "2026-12-29",
+   "18:57",
+   "Dyra delikatessen auktioneras ut – ger frukost till hemlösa",
+   "9372857",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9373012": [
+   "2026-12-29",
+   "18:55",
+   "Kvinna våldtog tonårspojke – aktiv på pedofilforum på darknet",
+   "9373012",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9373000": [
+   "2026-12-29",
+   "20:30",
+   "Mardrömstimmen närmar sig - så här kan du skydda din hund vid tolvslaget",
+   "9373000",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9372954": [
+   "2026-12-29",
+   "20:00",
+   "Forskaren: Så ska alla kunna ta del av information i krig",
+   "9372954",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9373135": [
+   "2026-12-29",
+   "17:44",
+   "Miljonjakt på Hanöbuktens försvunna utsläpp",
+   "9373135",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9372845": [
+   "2026-12-29",
+   "21:00",
+   "Svensk-kubanska föreningen i Växjö fördömer USA:s attack",
+   "9372845",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9372829": [
+   "2026-12-29",
+   "20:00",
+   "Mellandagsrean på väg att dö ut – så gör butiken",
+   "9372829",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9372941": [
+   "2026-12-29",
+   "16:21",
+   "Björn är tomten i nya säsongen av Tunna blå linjen",
+   "9372941",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9372953": [
+   "2026-12-29",
+   "20:01",
+   "Förlossningen jul- och nyårsöppen – första gången på sex år",
+   "9372953",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9373106": [
+   "2026-12-29",
+   "16:57",
+   "Bryna, 11, dog av självmord – nu hedrar morbrorn henne med låt",
+   "9373106",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9373008": [
+   "2026-12-29",
+   "16:51",
+   "Vinterjackor hett byte på krogen i Skellefteå",
+   "9373008",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9372801": [
+   "2026-12-29",
+   "14:07",
+   "Järnvägen rustas upp – ska stärka totalförsvaret",
+   "9372801",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9372963": [
+   "2026-12-29",
+   "21:00",
+   "Trots regn och tö – gott om skidspår på Hallstaberget",
+   "9372963",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9372884": [
+   "2026-12-29",
+   "20:00",
+   "Kocken tipsar: Det kan du göra med julskinkan som blev över",
+   "9372884",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9372127": [
+   "2026-12-29",
+   "19:58",
+   "Personal lagade mat i smutsiga kläder på värdshus",
+   "9372127",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9372859": [
+   "2026-12-29",
+   "21:00",
+   "Därför är du skyldig att minska skadorna efter översvämning",
+   "9372859",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9373201": [
+   "2026-12-29",
+   "20:12",
+   "Berusad man gripen i Uppsala – misstänks ha antastat flicka",
+   "9373201",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9372996": [
+   "2026-12-29",
+   "22:00",
+   "Mästerkockens förslag – det kan du ha istället för skaldjur",
+   "9372996",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9372931": [
+   "2026-12-29",
+   "21:00",
+   "Kommunens miljontabbe: Köpte konstverk – kan inte sätta ut det",
+   "9372931",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373214": [
+   "2026-12-29",
+   "20:44",
+   "Pulverattack mot privatpersoner – tre till sjukhus",
+   "9373214",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9372584": [
+   "2026-12-29",
+   "20:00",
+   "Jespers träningstips efter julmaten – korta pass gör nytta",
+   "9372584",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373115": [
+   "2026-12-29",
+   "17:45",
+   "Ovanliga åtalet kan vara det första – verkstadsägare misstänks",
+   "9373115",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373071": [
+   "2026-12-29",
+   "16:27",
+   "Verkstadsägare åtalas – efter dödsolycka med trimmad A-traktor",
+   "9373071",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373011": [
+   "2026-12-29",
+   "15:45",
+   "Kräftpriserna skjuter i höjden inför nyår – blåsten stoppar fisket",
+   "9373011",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9372923": [
+   "2026-12-29",
+   "14:32",
+   "GKN i Trollhättan kan få nya ägare",
+   "9372923",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373169": [
+   "2026-12-29",
+   "18:47",
+   "Nyårscupen växer med satsning på ungdomar",
+   "9373169",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9373014": [
+   "2026-12-29",
+   "16:10",
+   "Nya regler dödsstöten för Hillevis loppis: ”Inte värt det”",
+   "9373014",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9372934": [
+   "2026-12-29",
+   "14:49",
+   "Sista dagen i terrormålet – så vill parterna att straffet blir",
+   "9372934",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9373079": [
+   "2026-12-29",
+   "18:08",
+   "Efter återvinningsstöket – kommunen tar krafttag",
+   "9373079",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9372523": [
+   "2026-12-29",
+   "14:25",
+   "Ilska mot jakt i Degerfors – Peter vill ha kvar älgarna",
+   "9372523",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9372482": [
+   "2026-12-29",
+   "21:00",
+   "Hundpsykologens nyårstips: Skydda din skotträdda hund med hög musik",
+   "9372482",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9372666": [
+   "2026-12-29",
+   "19:59",
+   "Harry Potter-fantasten om nyversionen: ”Kul att komma tillbaka”",
+   "9372666",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9372968": [
+   "2026-12-29",
+   "15:08",
+   "Grönt ljus till kärnkraft – nu upp till Valdemarsviks kommun",
+   "9372968",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9372890": [
+   "2026-12-29",
+   "14:25",
+   "Så hanterar du petiga gäster på nyår – kocken tipsar",
+   "9372890",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9372672": [
+   "2026-12-29",
+   "20:58",
+   "Prischock i längdspåren – därför har det blivit dyrare",
+   "9372672",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9373015": [
+   "2026-12-29",
+   "19:56",
+   "Anjas morfars bortglömda död – ny bok om gruvolyckorna",
+   "9373015",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9373130": [
+   "2026-12-29",
+   "18:00",
+   "Förändringen i Vasaloppets första backe: ”Snabbare flöde”",
+   "9373130",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9373238": [
+   "2026-12-29",
+   "22:07",
+   "Jättetrejd i NBA – klubbikonen byts ut",
+   "9373238",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9373229": [
+   "2026-12-29",
+   "21:17",
+   "Sammansvetsat Sverige går för guld: ”Förhoppningsvis...”",
+   "9373229",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9372985": [
+   "2026-12-29",
+   "15:13",
+   "Garpenlöv om svagheten: ”Det har varit bedrövligt”",
+   "9372985",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9372921": [
+   "2026-12-29",
+   "14:25",
+   "Swenn Larsson: ”Det känns skit – jag åkte för dåligt”",
+   "9372921",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9373226": [
+   "2026-12-29",
+   "21:13",
+   "Dieselutsläpp på E4 – vägen avstängd",
+   "9373226",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373210": [
+   "2026-12-29",
+   "20:35",
+   "Rökutveckling från bil – E20 avstängd",
+   "9373210",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373183": [
+   "2026-12-29",
+   "19:15",
+   "Riksväg 27 avstängd efter krock",
+   "9373183",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373162": [
+   "2026-12-29",
+   "18:36",
+   "Personbil i mitträcke – E18 avstängd",
+   "9373162",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373095": [
+   "2026-12-29",
+   "16:48",
+   "Förseningar i tågtrafiken på Södra stambanan",
+   "9373095",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373094": [
+   "2026-12-29",
+   "16:47",
+   "Köer efter lastbilsolycka på E22 vid Jämjö",
+   "9373094",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373036": [
+   "2026-12-29",
+   "15:50",
+   "Riksväg 56 öppen efter tidigare olycka",
+   "9373036",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373022": [
+   "2026-12-29",
+   "15:41",
+   "Långvarigt tågstopp mellan Umeå och Luleå",
+   "9373022",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373004": [
+   "2026-12-29",
+   "15:36",
+   "Husbil brinner på E4 norr om Brahehus",
+   "9373004",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9372993": [
+   "2026-12-29",
+   "15:22",
+   "Nationalmuseet anlitade healer – för att driva ut spöken",
+   "9372993",
+   [
+    "Kulturnytt"
+   ]
+  ],
+  "9373030": [
+   "2026-12-29",
+   "16:06",
+   "The Pitt bryter trenden – fans behöver inte vänta",
+   "9373030",
+   [
+    "P3 Nyheter"
+   ]
   ]
  },
- "updated": "2026-12-29 13:45",
+ "updated": "2026-12-29 22:18",
  "missing": []
 }
