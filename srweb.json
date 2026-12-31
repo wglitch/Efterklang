@@ -13062,7 +13062,7 @@
   "9373276": [
    "2026-12-30",
    "06:54",
-   "Trelleborgsvägen avstängd till i kväll",
+   "Trelleborgsvägen öppen igen",
    "9373276",
    [
     "Trafikredaktionen"
@@ -13584,7 +13584,7 @@
   "9373875": [
    "2026-12-30",
    "20:00",
-   "Therese rasar mot fyrverkerier innan nyårsafton: ”Mikropenisaura”",
+   "Therese rasar mot fenomenet på nyår: ”Mikropenisaura”",
    "9373875",
    [
     "P4 Stockholm"
@@ -13764,7 +13764,7 @@
   "9373610": [
    "2026-12-30",
    "13:53",
-   "Snöskoter genom isen i Njurunda",
+   "Skoter gick genom isen – två räddades av förbipasserande",
    "9373610",
    [
     "P4 Västernorrland"
@@ -14052,7 +14052,7 @@
   "9373918": [
    "2026-12-30",
    "20:51",
-   "Våldsam brand – 16 personer evakuerade",
+   "16 äldre evakuerade – oklart när de får flytta tillbaka",
    "9373918",
    [
     "P4 Malmöhus"
@@ -14210,8 +14210,692 @@
    [
     "Trafikredaktionen"
    ]
+  ],
+  "9374012": [
+   "2026-12-31",
+   "09:42",
+   "En vårdas på sjukhus efter misstänkt mordbrand",
+   "9374012",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9351971": [
+   "2026-12-31",
+   "09:00",
+   "Veterinären: Kylan kan avslöja artros hos din fyrbenta vän",
+   "9351971",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9373784": [
+   "2026-12-31",
+   "07:59",
+   "Massa turister i fjällen i nyår: ”Vi har helt fullbokat”",
+   "9373784",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9373959": [
+   "2026-12-31",
+   "02:16",
+   "60-tal viltolyckor i norr senaste dygnet",
+   "9373959",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9374028": [
+   "2026-12-31",
+   "10:15",
+   "60 befaras omkomna i lavin i Kashmir",
+   "9374028",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374014": [
+   "2026-12-31",
+   "09:35",
+   "Gul varning för ishalka längs E4 – från Gävleborg till Härnösand",
+   "9374014",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373989": [
+   "2026-12-31",
+   "08:04",
+   "”Attackerna stegras inför och efter vapenvilan”",
+   "9373989",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373973": [
+   "2026-12-31",
+   "06:46",
+   "Buss störtade ut för stup – många döda i Turkiet",
+   "9373973",
+   [
+    "Ekot"
+   ]
+  ],
+  "9369119": [
+   "2026-12-31",
+   "06:23",
+   "Klimatet 2026: ”Superlativen börjar ta slut”",
+   "9369119",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371150": [
+   "2026-12-31",
+   "06:22",
+   "Stockholmsbörsen lockade flest bolag i Europa",
+   "9371150",
+   [
+    "Ekot"
+   ]
+  ],
+  "9368568": [
+   "2026-12-31",
+   "06:22",
+   "Indien trycker sedlar som aldrig förr – trots betalapparna",
+   "9368568",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373909": [
+   "2026-12-31",
+   "06:03",
+   "Hel generation britter förbjuds att köpa cigg",
+   "9373909",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373941": [
+   "2026-12-31",
+   "06:02",
+   "Kritiken: Fel tid att införa ”svenska MI6”",
+   "9373941",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373970": [
+   "2026-12-31",
+   "05:08",
+   "De lämnade oss 2026",
+   "9373970",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373937": [
+   "2026-12-31",
+   "03:53",
+   "Ett år efter skräckbranden – ännu ingen åtalad",
+   "9373937",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373962": [
+   "2026-12-31",
+   "03:00",
+   "Dödssiffran efter explosionen i Belgrad stiger",
+   "9373962",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373442": [
+   "2026-12-31",
+   "10:00",
+   "Iskallt nyårsdopp lockar: ”Fyrdubblat antalet anmälda”",
+   "9373442",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9369138": [
+   "2026-12-31",
+   "07:08",
+   "Experten: Så skyddar du dig mot AI",
+   "9369138",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9373998": [
+   "2026-12-31",
+   "09:00",
+   "Över 20 larm om fyrverkerier i natt: ”Fullständigt livsfarligt”",
+   "9373998",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9373911": [
+   "2026-12-31",
+   "08:01",
+   "Här gäller raketförbud – Lars: ”Husen är oersättliga”",
+   "9373911",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9373988": [
+   "2026-12-31",
+   "07:52",
+   "Stor polisinsats i Eskilstuna i natt – polisen lägger locket på",
+   "9373988",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9366643": [
+   "2026-12-31",
+   "06:59",
+   "Isabell gick ner 50 kilo: ”Det har hållit sig med medicinen”",
+   "9366643",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9365708": [
+   "2026-12-31",
+   "06:02",
+   "Ensamheten bryts när digitala samtalsgruppen samlas",
+   "9365708",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9373725": [
+   "2026-12-31",
+   "07:30",
+   "Fyrverkeriförbud i centrala Eksjö – olika regler i länet",
+   "9373725",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9369560": [
+   "2026-12-31",
+   "06:00",
+   "Billigare tandvård för äldre – besöken har fyrdubblats",
+   "9369560",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9373141": [
+   "2026-12-31",
+   "07:30",
+   "Överklagar skadestånd efter intrång hos flyktingfamilj i Klintehamn",
+   "9373141",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9372949": [
+   "2026-12-31",
+   "07:00",
+   "Slite toppar Anwars lunchresa genom Sverige: ”Slår allting”",
+   "9372949",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9346030": [
+   "2026-12-31",
+   "05:51",
+   "30 år av grävarbeten väntar i Visby innerstad",
+   "9346030",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9372942": [
+   "2026-12-31",
+   "08:54",
+   "Skomakarens tips inför nyår: ”En sockerbit skokräm”",
+   "9372942",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9356585": [
+   "2026-12-31",
+   "08:04",
+   "Sportgesten vi minns – gav historiska medaljen till pappa",
+   "9356585",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9373770": [
+   "2026-12-31",
+   "07:56",
+   "Stjärnkocken: Så får du till en lyxig nyårsdukning",
+   "9373770",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373654": [
+   "2026-12-31",
+   "07:24",
+   "Experten: Då får man skicka hem gästerna på nyår",
+   "9373654",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9370261": [
+   "2026-12-31",
+   "07:00",
+   "Två år av regnbrist – och nästa år väntas vattenbristen fortsätta",
+   "9370261",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9365533": [
+   "2026-12-31",
+   "05:50",
+   "Matskandaler och konkurs – Megic Mike: ”Jättebra år”",
+   "9365533",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373555": [
+   "2026-12-31",
+   "10:30",
+   "Läkaren: Nästan bara män som skadas av fyrverkerier",
+   "9373555",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9373552": [
+   "2026-12-31",
+   "09:11",
+   "Så lyckas du med köttbiten till nyår – krögarens krispiga tips",
+   "9373552",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9372742": [
+   "2026-12-31",
+   "06:55",
+   "Nyårsnatten blev en mardröm – Elins häst fick avlivas",
+   "9372742",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9364428": [
+   "2026-12-31",
+   "05:50",
+   "Allt fler känner sig ensamma – så hittade Caroline nya vänner",
+   "9364428",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9374019": [
+   "2026-12-31",
+   "09:46",
+   "Fyrverkerier kopplas till gängkriminalitet – tillstånd dras in",
+   "9374019",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9372652": [
+   "2026-12-31",
+   "08:57",
+   "Nikolaos har badat varje dag i sex år: ”Bra för kropp och själ”",
+   "9372652",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9369760": [
+   "2026-12-31",
+   "07:01",
+   "Nya billiga SL-kort från 1 januari – men inte för alla",
+   "9369760",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9369896": [
+   "2026-12-31",
+   "05:58",
+   "Felicia arrangerar läger mot nyårsångest",
+   "9369896",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9368955": [
+   "2026-12-31",
+   "06:00",
+   "Monitorer sätts upp på sjukhus – larmar före patienten ramlar",
+   "9368955",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9374024": [
+   "2026-12-31",
+   "10:16",
+   "Experten: Skippa nyårslöftet – satsa på ett mantra i stället",
+   "9374024",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9373663": [
+   "2026-12-31",
+   "09:00",
+   "Annelies hästar livrädda inför nyår – så lugnar hon dem",
+   "9373663",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9373391": [
+   "2026-12-31",
+   "08:00",
+   "DJ Foffes tips inför nyår: Hitta rätt energi i låtlistan",
+   "9373391",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9374007": [
+   "2026-12-31",
+   "09:00",
+   "Målvakten hånade Björklövens fans efter ”homofobiska gester”",
+   "9374007",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9373758": [
+   "2026-12-31",
+   "08:00",
+   "Allt fler unga går med i kyrkan - framtidsoro bakom tror Umeåprästen Joel",
+   "9373758",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9373407": [
+   "2026-12-31",
+   "09:59",
+   "Ett års jakt på idéer – nu skämtar revyerna om året som gått",
+   "9373407",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9372263": [
+   "2026-12-31",
+   "07:27",
+   "Nyårsfirare ringer 112 om taxi – försenar nödsamtalen",
+   "9372263",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9349141": [
+   "2026-12-31",
+   "05:54",
+   "Ovanligt få skogsbränder i somras – regnet minskade risken",
+   "9349141",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9373991": [
+   "2026-12-31",
+   "08:25",
+   "Västerås stad varnar för falska mejl – efter stort dataintrång",
+   "9373991",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9372336": [
+   "2026-12-31",
+   "07:57",
+   "Jan startar ny rörelse efter pensionsbesked: ”Nu får det fan vara nog”",
+   "9372336",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9370218": [
+   "2026-12-31",
+   "05:55",
+   "Krigsplacerade schäfern Kicki fortsätter jobba även om matte skadas",
+   "9370218",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9373855": [
+   "2026-12-31",
+   "07:00",
+   "Därför lockar sociala medier inbrottstjuvarna: ”Ett skyltfönster”",
+   "9373855",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9369358": [
+   "2026-12-31",
+   "06:00",
+   "Svårt att maxa ledigheten nästa år – Merit planerar ändå",
+   "9369358",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9373905": [
+   "2026-12-31",
+   "07:30",
+   "Polisens vädjan kring fyrverkerier – ”Vi vill inte ha fler skador”",
+   "9373905",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9364952": [
+   "2026-12-31",
+   "05:55",
+   "Nära 200 anmälningar om psykiskt våld – men ännu ingen dom",
+   "9364952",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373406": [
+   "2026-12-31",
+   "07:53",
+   "Sparade dammsugare i 40 år – nu kan den återvinnas ordentligt",
+   "9373406",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9370899": [
+   "2026-12-31",
+   "05:55",
+   "Undersökning: Många äldre missar risker när mediciner krockar",
+   "9370899",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9373838": [
+   "2026-12-31",
+   "07:55",
+   "Så kan du hjälpa din fyrverkerirädda hund under nyår",
+   "9373838",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9334383": [
+   "2026-12-31",
+   "05:56",
+   "Mamma och barn ska slippa skiljas åt vid förlossningsskador",
+   "9334383",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9374003": [
+   "2026-12-31",
+   "08:56",
+   "Sopbil körde av vägen – polisen varnar för halka",
+   "9374003",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9372235": [
+   "2026-12-31",
+   "08:00",
+   "Nytt återvinningskrav vid årsskiftet – två av tre kommuner hinner inte",
+   "9372235",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9360774": [
+   "2026-12-31",
+   "05:50",
+   "Ny mätning av avloppsvatten ska ge bättre koll på narkotikabruket",
+   "9360774",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9359889": [
+   "2026-12-31",
+   "07:00",
+   "Nu ska det gro i Gagnef – museets gräsmatta blir räddning",
+   "9359889",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9366216": [
+   "2026-12-31",
+   "05:55",
+   "UF-rekord i Dalarna – Alvin och Helmer bygger utanför boxen",
+   "9366216",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9373639": [
+   "2026-12-31",
+   "06:00",
+   "Westman går för seger i legendariska backen",
+   "9373639",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9373712": [
+   "2026-12-31",
+   "05:01",
+   "Svensk nyckelmatch i JVM mot USA: ”Otroligt viktig”",
+   "9373712",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9373925": [
+   "2026-12-31",
+   "05:00",
+   "Hävelids svar på kritiken: ”Svårt att tvinga fram det”",
+   "9373925",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9368990": [
+   "2026-12-31",
+   "05:00",
+   "Sporten som färgade musikåret – oväntade sporthiten",
+   "9368990",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9374022": [
+   "2026-12-31",
+   "09:53",
+   "Gul varning för ishalka under nyårsafton",
+   "9374022",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373411": [
+   "2026-12-31",
+   "07:00",
+   "Mer läsning och teater bland nyårslöftena inför 2027",
+   "9373411",
+   [
+    "Kulturnytt"
+   ]
+  ],
+  "9373426": [
+   "2026-12-31",
+   "06:00",
+   "Bibliotekarien i Kortedala om populära böckerna: ”Här är vi drömmare”",
+   "9373426",
+   [
+    "Kulturnytt"
+   ]
+  ],
+  "9373966": [
+   "2026-12-31",
+   "04:19",
+   "Wallace och Gromit-skaparen adlad",
+   "9373966",
+   [
+    "Kulturnytt"
+   ]
+  ],
+  "9372846": [
+   "2026-12-31",
+   "06:00",
+   "Ebba Busch mest poppis för nyårsfesten",
+   "9372846",
+   [
+    "P3 Nyheter"
+   ]
   ]
  },
- "updated": "2026-12-31 02:07",
+ "updated": "2026-12-31 10:34",
  "missing": []
 }
