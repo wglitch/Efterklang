@@ -5674,7 +5674,7 @@
    [
     "2027-01-01",
     "15:07",
-    "Snökaos i Västerås – alla bussar står stilla",
+    "Snökaos i Västerås – alla bussar stod stilla",
     "https://omni.se/alla-bussar-i-vasteras-star-stilla-pa-grund-av-vadret/a/Oy3G7w",
     false
    ],
@@ -5740,9 +5740,170 @@
     "USA: Kina hjälper Kuba med drönare – kan utgöra hot",
     "https://omni.se/usa-kina-hjalper-kuba-med-dronare-kan-utgora-hot/a/dJmxKX",
     false
+   ],
+   [
+    "2027-01-01",
+    "17:49",
+    "Brasiliansk fotbollsspelare död efter skada på träning",
+    "https://omni.se/brasiliansk-fotbollsspelare-dod-efter-skada-pa-traning/a/GPQoVV",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:07",
+    "Tiotal bilar fast på oplogad väg i Örebro – kartan visade fel",
+    "https://omni.se/tiotal-nyarsresenarer-fast-i-orebro-kartan-visade-fel/a/qOR25z",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:13",
+    "Analyser: ”Ryssland inte berett på fred – 2027 handlar om överlevnad”",
+    "https://omni.se/analyser-ryssland-inte-berett-pa-fred-2027-handlar-om-overlevnad/a/xJ4GqQ",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:27",
+    "Jeffries: Utvecklingen av AI måste sättas på paus",
+    "https://omni.se/jeffries-utvecklingen-av-ai-maste-sattas-pa-paus/a/mM1Xkp",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:44",
+    "Larssons dunderhit blev årets låt på Svensktoppen",
+    "https://omni.se/larssons-dunderhit-blev-arets-lat-pa-svensktoppen/a/Oy3G4b",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:44",
+    "Pokémonliga i Skåne fast – misstänks för grova stölder",
+    "https://omni.se/pokemonliga-i-skane-fast-misstanks-for-grova-stolder/a/8PBrnw",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:12",
+    "Frederiksen i sitt nyårstal: Ryssland kommer angripa Europa igen",
+    "https://omni.se/frederiksen-i-sitt-nyarstal-ryssland-kommer-angripa-europa-igen/a/j3z6oz",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:07",
+    "Fortsatta varningar under kvällen: ”Vägar kan frysa på”",
+    "https://omni.se/fortsatta-varningar-under-kvallen-vagar-kan-frysa-pa/a/AR368E",
+    true
+   ],
+   [
+    "2027-01-01",
+    "20:19",
+    "Dödssiffran stiger efter lavinen – minst tio saknas",
+    "https://omni.se/dodssiffran-stiger-efter-lavinen-minst-tio-saknas/a/qOR2KE",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:46",
+    "Många halkolyckor i trafiken: ”Väldigt, väldigt halt”",
+    "https://omni.se/manga-halkolyckor-i-trafiken-en-fruktansvard-halka/a/6Pkpwe",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:04",
+    "23-åriga Olga misstänks ligga bakom frysattackerna",
+    "https://omni.se/23-ariga-olga-misstanks-ligga-bakom-frysattackerna/a/4Ez5n9",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:04",
+    "Samuelsson sjuk under jul: ”Det har inte varit bra”",
+    "https://omni.se/samuelsson-sjuk-under-jul-det-har-inte-varit-bra/a/Wmq9Lg",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:18",
+    "Uppgifter: Barn i grannhuset slog larm innan mordet",
+    "https://omni.se/uppgifter-barn-i-grannhuset-slog-larm-innan-mordet/a/bkz3Ke",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:54",
+    "Svenska rovdjursföreningen: Dumt att döda vargarna",
+    "https://omni.se/svenska-rovdjursforeningen-dumt-att-doda-vargarna/a/yz7L3r",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:25",
+    "Lukten av hoppkräftor kan bidra i kampen mot algerna",
+    "https://omni.se/lukten-av-hoppkraftor-kan-bli-raddningen-mot-alger/a/R1yP9A",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:27",
+    "CIA: Inga konkreta bevis på att Kuba planerade drönarattack",
+    "https://omni.se/cia-inga-konkreta-bevis-pa-att-kuba-planerade-dronarattack/a/wd8Men",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:02",
+    "Källor: Donald Trump i nytt säkerhetsmöte om Iran",
+    "https://omni.se/kallor-donald-trump-i-nytt-sakerhetsmote-om-iran/a/qORzWm",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:18",
+    "Vapenvilan förbi – minuter senare tjuter flyglarmen",
+    "https://omni.se/vapenvilan-forbi-minuter-senare-tjuter-flyglarmen/a/pMpJWW",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:30",
+    "USA och Israel genomför nya storskaliga anfall mot Iran – explosioner i flera städer",
+    "https://omni.se/flera-explosioner-i-iran/a/53nABW",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:14",
+    "Källor: Israel har försökt döda högste ledaren",
+    "https://omni.se/kallor-har-forsokt-doda-hogste-ledaren/a/0v4ep2",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:19",
+    "Trump bekräftar nya luftanfall mot Iran: ”Sällan skådat i modern krigshistoria”",
+    "https://omni.se/trump-bekraftar-anfall-mot-iran/a/wd8M3A",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:21",
+    "Iran skickar robotar mot Israel – flyglarm i Tel Aviv",
+    "https://omni.se/iran-forbereder-motattacker-flyglarm-hors-i-israel/a/8PB3pA",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:45",
+    "Demokrattopp: Nästa vecka ska vi stoppa kriget",
+    "https://omni.se/demokrattopp-nasta-vecka-ska-vi-stoppa-kriget/a/Xo6xo7",
+    false
    ]
   ],
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-02 00:49",
   "ok": true
  },
  "SVT": {
@@ -7419,9 +7580,23 @@
     "E4:an avstängd utanför Linköping – trafikolycka med flera fordon",
     "https://www.svt.se/nyheter/lokalt/ost/e4an-avstangd-utanfor-linkoping-trafikolycka-med-flera-fordon",
     false
+   ],
+   [
+    "2027-01-01",
+    "18:12",
+    "Här plockar Rickie Fowler upp en orm – och blir biten",
+    "https://www.svt.se/sport/golf/har-plockar-rickie-fowler-upp-en-orm-och-blir-biten",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:49",
+    "Fullt utvecklad brand i lada söder om Linköping",
+    "https://www.svt.se/nyheter/lokalt/ost/fullt-utvecklad-brand-i-lada-soder-om-linkoping",
+    false
    ]
   ],
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-02 00:49",
   "ok": true
  },
  "DN": {
@@ -10449,9 +10624,86 @@
     "”Vi blev varnade för att komma till Polen”",
     "https://www.dn.se/varlden/vi-blev-varnade-for-att-komma-till-polen/",
     false
+   ],
+   [
+    "2027-01-01",
+    "17:51",
+    "Asmaa våldtogs när hon flydde attacker i krigets Sudan",
+    "https://www.dn.se/varlden/asmaa-valdtogs-nar-hon-flydde-attacker-i-krigets-sudan/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:11",
+    "Svenskarnas nya aptitdämpare kan slå mot krogarna",
+    "https://www.dn.se/ekonomi/svenskarnas-nya-aptitdampare-kan-sla-mot-krogarna/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:18",
+    "Annika Ström Melin: Om EU fattar fel beslut kan Ukraina bli ett farligt slukhål mitt i Europa",
+    "https://www.dn.se/ledare/annika-strom-melin-om-eu-fattar-fel-beslut-kan-ukraina-bli-ett-farligt-slukhal-mitt-i-europa/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:24",
+    "Trumps kärlek till New York kan gynna Demokraternas ”Brooklyngäng”",
+    "https://www.dn.se/varlden/trumps-karlek-till-new-york-kan-gynna-demokraternas-brooklyn-gang/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:00",
+    "DN Debatt. ”Använd EU:s pengar för att radiostyra vargen söderut”",
+    "https://www.dn.se/debatt/anvand-eus-pengar-for-att-radiostyra-vargen-soderut/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:03",
+    "Badsugna trotsar kylan på årets första dag",
+    "https://www.dn.se/varlden/arets-forsta-dopp-i-bilder/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:05",
+    "Isobel Hadley-Kamptz: Svarta väljare låg bakom Trumps fiasko i november – vi kan alla lära av dem",
+    "https://www.dn.se/ledare/isobel-hadley-kamptz-svarta-valjare-lag-bakom-trumps-fiasko-i-november-vi-kan-alla-lara-av-dem/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:57",
+    "1 januari: Här är dagens nyheter",
+    "https://www.dn.se/varlden/1-januari-har-ar-dagens-nyheter/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:31",
+    "Krigsläkaren i Ukraina: ”Många måste vi amputera helt i onödan”",
+    "https://www.dn.se/varlden/krigslakaren-i-ukraina-manga-maste-vi-amputera-helt-i-onodan/",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:00",
+    "Namn och Nytt: Bastuboom och skrattskrivning",
+    "https://www.dn.se/kultur/namn-och-nytt-bastuboom-och-skrattskrivning/",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:39",
+    "USA och Israel har attackerat mål i Iran",
+    "https://www.dn.se/varlden/usa-och-israel-attackerar-mal-i-iran/",
+    false
    ]
   ],
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-02 00:49",
   "ok": true
  },
  "SvD": {
@@ -13192,9 +13444,100 @@
     "E4 avstängd efter olycka",
     "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81780&utm_medium=rss",
     false
+   ],
+   [
+    "2027-01-01",
+    "19:16",
+    "Pokémonliga gripen – misstänks ha stulit för miljonbelopp",
+    "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81783&utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:48",
+    "Flera trafikolyckor – rapporter om halka",
+    "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81789&utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:00",
+    "K-beauty boom: ”Tar du inte hand om dig?”",
+    "https://www.svd.se/a/Xo64lx/k-beauty-boom-sarskilt-varuhus-for-man?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:09",
+    "Attraktivt läge har fått en utmanare",
+    "https://www.svd.se/a/4EzB8G/onskelistan-det-vill-bostadskopare-ha-2027?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:12",
+    "Katies hämnd – låter inte maken vila i frid",
+    "https://www.svd.se/a/R1yJBO/hon-hamnas-pa-sin-doda-man-gor-saker-han-hatade?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:15",
+    "Borde slutet i Nalle Puh barnförbjudas?",
+    "https://www.svd.se/a/0v42zJ/borde-slutet-i-nalle-puh-barnforbjudas?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:15",
+    "Dödssiffran stiger efter lavin i Kashmir",
+    "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81790&utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:01",
+    "Matthandlaren i Kabul: ”Saknar svenskarna”",
+    "https://www.svd.se/a/0v4pPB/afghanistans-mattkung-det-ar-helvetet-pa-jorden-saknar-sina-svenska-vanner?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:15",
+    "Förlust för Juniorkronorna: ”Blev oödmjuka”",
+    "https://www.svd.se/a/lMz7Eo/forlust-for-juniorkronorna-blev-oodmjuka?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:27",
+    "Flyglarm i Kiev – vapenvilan över",
+    "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81804&utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:40",
+    "Källor: USA överväger ny attack mot Kuba",
+    "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81805&utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:22",
+    "USA och Israel riktar nya attacker mot Iran",
+    "https://www.svd.se/a/2v3RBv/explosioner-i-iran?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:33",
+    "Explosioner i Iran - uppgifter om attacker från USA",
+    "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81807&utm_medium=rss",
+    false
    ]
   ],
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-02 00:49",
   "ok": true
  },
  "Aftonbladet": {
@@ -16015,6 +16358,13 @@
    ],
    [
     "2027-01-01",
+    "06:44",
+    "Sju positiva miljönyheter du kan ha missat",
+    "https://www.aftonbladet.se/nyheter/klimat/a/2v3LVq/sju-positiva-miljonyheter-du-kan-ha-missat?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
     "06:52",
     "Brand och fyrverkerier under nyårsnatten",
     "https://www.aftonbladet.se/nyheter/a/AR36rr/brand-och-fyrverkerier-under-nyarsnatten?utm_medium=rss",
@@ -16159,9 +16509,107 @@
     "FN-styrka börjar dra sig tillbaka från Libanon",
     "https://www.aftonbladet.se/nyheter/a/xJ4GoR/fn-styrka-borjar-dra-sig-tillbaka-fran-libanon?utm_medium=rss",
     false
+   ],
+   [
+    "2027-01-01",
+    "17:48",
+    "Vapenvilan bruten – sex personer dödade i Ukraina",
+    "https://www.aftonbladet.se/nyheter/a/3B6WdX/vapenvilan-mellan-ukraina-och-ryssland-bruten-sex-dodade?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:46",
+    "Frederiksen: Ryssland kommer angripa Europa igen",
+    "https://www.aftonbladet.se/nyheter/a/vkO4ap/frederiksen-ryssland-kommer-angripa-europa-igen?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:03",
+    "Pokémonliga fast – misstänks för miljonstölder",
+    "https://www.aftonbladet.se/nyheter/a/GPQo46/pokemonliga-fast-misstanks-for-miljonstolder?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:24",
+    "Misstänkt skottlossning mot villa i Svedala",
+    "https://www.aftonbladet.se/nyheter/a/4Ez55R/misstankt-skottlossning-mot-villa-i-svedala?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:33",
+    "Här lär sig barnen hantera drönare",
+    "https://www.aftonbladet.se/nyheter/a/vkOV8w/europas-forsta-nationella-dronarutbildning-for-barn-och-unga?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:33",
+    "Här är lagarna som börjar gälla i dag",
+    "https://www.aftonbladet.se/nyheter/a/JnEVwX/nya-lagarna-som-galler-fran-2027?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:37",
+    "Dödstalet stiger efter lavin i Kashmir",
+    "https://www.aftonbladet.se/nyheter/a/lMzp7M/dodstalet-stiger-efter-lavin-i-kashmir?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:45",
+    "Brittisk ambassadpersonal lämnar Iran",
+    "https://www.aftonbladet.se/nyheter/a/z0rWL5/brittisk-ambassadpersonal-lamnar-iran?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:15",
+    "30-tal dödade i attack mot drognätverk i Colombia",
+    "https://www.aftonbladet.se/nyheter/a/0v4enE/30-tal-dodade-i-attack-mot-drognatverk-i-colombia?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:16",
+    "Elina, 39, beskjuten med fyrverkerier: ”Helt livsfarligt”",
+    "https://www.aftonbladet.se/nyheter/a/Xo6vLE/elina-blev-traffad-av-fyrverkerier?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:21",
+    "72 döda i lavin – ingen märkte något på fyra dagar",
+    "https://www.aftonbladet.se/nyheter/a/JnEVP8/72-doda-i-lavin-ingen-markte-nagot-pa-fyra-dagar?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:21",
+    "Vapenvilan över – flyglarm i Kiev",
+    "https://www.aftonbladet.se/nyheter/a/qORzRL/vapenvilan-over-flyglarm-i-kiev?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:04",
+    "Källor: USA förbereder för ny attack mot Kuba",
+    "https://www.aftonbladet.se/nyheter/a/1v7gOJ/kallor-usa-forbereder-for-ny-attack-mot-kuba?utm_medium=rss",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:22",
+    "USA och Israel riktar nya attacker mot Iran",
+    "https://www.aftonbladet.se/nyheter/a/oM6dnK/explosioner-i-iran?utm_medium=rss",
+    false
    ]
   ],
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-02 00:49",
   "ok": true
  },
  "Expressen": {
@@ -18909,9 +19357,128 @@
     "E4 avstängd efter olycka",
     "https://www.expressen.se/nyheter/vader/direktrapport-folj-laget-i-nyarstrafiken/?post=21031be7-16a0-4da7-97f7-e282fabe886f",
     false
+   ],
+   [
+    "2027-01-01",
+    "18:00",
+    "Misstanken: Trimmade A-traktor – åtalas efter 16-årings död",
+    "https://www.expressen.se/nyheter/sverige/misstanken-trimmade-a-traktor-atalas-efter-16-arings-dod/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:03",
+    "Stormkaos i Europa – snö, regn och vind",
+    "https://www.expressen.se/nyheter/vader/stormkaos-i-europa-sno-regn-och-vind/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:18",
+    "Tio bilar fast på liten väg",
+    "https://www.expressen.se/nyheter/vader/direktrapport-folj-laget-i-nyarstrafiken/?post=7903d7dd-ed40-474c-a307-8ddc7f9148d4",
+    false
+   ],
+   [
+    "2027-01-01",
+    "18:40",
+    "Simon \"målade\" med rutiga Kalle Anka-färgen",
+    "https://www.expressen.se/tv/nyheter/sverige/simon-malade-med-rutiga-kalle-anka-fargen",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:51",
+    "Här är männen som våldtog 14-åriga flickan – dömda till fängelse",
+    "https://www.expressen.se/nyheter/sverige/har-ar-mannen-som-valdtog-14-ariga--flickan-domda-till-fangelse/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "19:56",
+    "E6 avstängd efter olycka",
+    "https://www.expressen.se/nyheter/vader/direktrapport-folj-laget-i-nyarstrafiken/?post=61b62f2e-9715-4596-b388-e1f03a6d49e6",
+    false
+   ],
+   [
+    "2027-01-01",
+    "20:18",
+    "Frederiksen: Ryssland kommer angripa Europa igen",
+    "https://www.expressen.se/nyheter/expressen-direkt/?post=2d59e3cc-4119-4d71-b186-55f841435b44",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:39",
+    "Kökrock på E20",
+    "https://www.expressen.se/nyheter/sverige/kokrock-pa-e20/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:42",
+    "Kvinna svårt skadad i brand",
+    "https://www.expressen.se/nyheter/expressen-direkt/?post=3d3c4618-f444-4835-8ace-b5a1b2ecaf62",
+    false
+   ],
+   [
+    "2027-01-01",
+    "21:53",
+    "Mysteriet: Vem är kvinnan på bilden?",
+    "https://www.expressen.se/nyheter/varlden/mysteriet-vem-ar-kvinnan-pa-bilden/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:40",
+    "Mary Bells brott chockade hela landet – hon är nu död",
+    "https://www.expressen.se/nyheter/varlden/mary-bells-brott-chockade-hela-landet-hon-ar-nu-dod/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:43",
+    "Bisarra händelsen: Huset dyker upp vid landningsbanan",
+    "https://www.expressen.se/tv/nyheter/varlden/bisarra-bilderna-husbat-pa-landningsbanan",
+    false
+   ],
+   [
+    "2027-01-01",
+    "22:55",
+    "Trump rasar efter ”porr”-anklagelsen",
+    "https://www.expressen.se/nyheter/varlden/trump-rasar-efter-porr-anklagelsen/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:43",
+    "”Making a Murderer”-mannen Brendan Dasseys straff minskas",
+    "https://www.expressen.se/noje/making-a-murderer-mannen-brendan-dasseys-straff-minskas/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:46",
+    "Malta chockhöjer turistskatten – upp till 567 procent",
+    "https://www.expressen.se/nyheter/varlden/malta-chockhojer-turistskatten-upp-till-567-procent/",
+    false
+   ],
+   [
+    "2027-01-01",
+    "23:52",
+    "USA och Israel har attackerat Iran",
+    "https://www.expressen.se/nyheter/varlden/explosioner-i-iran/",
+    false
+   ],
+   [
+    "2027-01-02",
+    "00:06",
+    "Flera skadade efter explosion i New York",
+    "https://www.expressen.se/tv/nyheter/varlden/flera-skadade-efter-explosion-i-new-york-",
+    false
    ]
   ],
-  "updated": "2027-01-01 17:47",
+  "updated": "2027-01-02 00:49",
   "ok": true
  }
 }
