@@ -13781,7 +13781,7 @@
   ],
   "9373636": [
    "2026-12-30",
-   "16:04",
+   "05:51",
    "SMHI: Moln kan störa nyårsraketerna",
    "9373636",
    [
@@ -14376,7 +14376,7 @@
   "9373998": [
    "2026-12-31",
    "09:00",
-   "Över 20 larm om fyrverkerier i natt: ”Fullständigt livsfarligt”",
+   "Över 20 larm om fyrverkerier natten till nyårsafton: ”Fullständigt livsfarligt”",
    "9373998",
    [
     "P4 Sörmland"
@@ -14709,7 +14709,7 @@
   "9369358": [
    "2026-12-31",
    "06:00",
-   "Svårt att maxa ledigheten nästa år – Merit planerar ändå",
+   "Svårt att maxa ledigheten 2027 – Merit planerar ändå",
    "9369358",
    [
     "P4 Uppland"
@@ -15560,8 +15560,512 @@
    [
     "Trafikredaktionen"
    ]
+  ],
+  "9373616": [
+   "2027-01-01",
+   "08:00",
+   "Efter bilkraschen: Bernt hemma i lägenheten igen",
+   "9373616",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9374204": [
+   "2027-01-01",
+   "05:32",
+   "Villa totalförstörd vid nyårsbrand i Järpen",
+   "9374204",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9365214": [
+   "2027-01-01",
+   "07:23",
+   "Nu kan du få bättre insyn i friskolorna",
+   "9365214",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374216": [
+   "2027-01-01",
+   "07:14",
+   "Stökig nyårsnatt – fyrverkerier riktades mot polisen",
+   "9374216",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371543": [
+   "2027-01-01",
+   "06:40",
+   "Äldre står för 64 procent av dödsfallen i bränder 2026",
+   "9371543",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374209": [
+   "2027-01-01",
+   "06:08",
+   "20 skadade i Frankrike efter explosion vid nyårsbrasa",
+   "9374209",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374199": [
+   "2027-01-01",
+   "02:55",
+   "Fronten i Ukraina i princip oförändrad under 2026",
+   "9374199",
+   [
+    "Ekot"
+   ]
+  ],
+  "9372167": [
+   "2027-01-01",
+   "07:58",
+   "Tränarens breda intresse: ”1300-talsmusik och death metal”",
+   "9372167",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9364497": [
+   "2027-01-01",
+   "05:55",
+   "Ny lag skärper ansvaret – när datan i våra varor kraschar",
+   "9364497",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9374221": [
+   "2027-01-01",
+   "07:43",
+   "Villabrand utanför Nyköping – en till sjukhus",
+   "9374221",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9372793": [
+   "2027-01-01",
+   "07:00",
+   "Slut på halva priset med Mälartåg – nu försvinner rabatten",
+   "9372793",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9360405": [
+   "2027-01-01",
+   "05:50",
+   "Farliga och tunga uppgifter i industrin kan tas över av AI",
+   "9360405",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9374134": [
+   "2027-01-01",
+   "08:02",
+   "Landshövdingen om länets näringsliv: Förvånad att det gått så bra",
+   "9374134",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9373536": [
+   "2027-01-01",
+   "07:31",
+   "Inget dataintrång i länet – ändå stärker kommunen säkerheten",
+   "9373536",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9374227": [
+   "2027-01-01",
+   "07:43",
+   "Misstänkt våldtäkt utomhus under nyårsnatten",
+   "9374227",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9369298": [
+   "2027-01-01",
+   "07:00",
+   "Så ska ALS-drabbades barn få bättre stöd",
+   "9369298",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9355503": [
+   "2027-01-01",
+   "05:55",
+   "Knarket som ökat 2026: ”Starkt beroendeframkallande”",
+   "9355503",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9373003": [
+   "2027-01-01",
+   "06:59",
+   "Flicka fick livshotande hjärnblödning vid olycka – nu åtalas föraren",
+   "9373003",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9346572": [
+   "2027-01-01",
+   "05:57",
+   "Arkeologen hoppas på fynd när Visby innerstad grävs upp",
+   "9346572",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9353957": [
+   "2027-01-01",
+   "05:57",
+   "Socialtjänsten får fler tvångsåtgärder: ”Nya möjligheter”",
+   "9353957",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9374235": [
+   "2027-01-01",
+   "07:55",
+   "Polisen om nyårsnatten: Stökigt – men inte värre än vanligt",
+   "9374235",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9370969": [
+   "2027-01-01",
+   "07:00",
+   "Nyårslöfte: Träna bort julskinkan – med Hasse, 84",
+   "9370969",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9366352": [
+   "2027-01-01",
+   "05:58",
+   "Skåningar ska kunna mäta blodtrycket själva på vårdcentralen",
+   "9366352",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9374195": [
+   "2027-01-01",
+   "01:58",
+   "Man i Malmö sköt raketer mot polis – greps",
+   "9374195",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9373781": [
+   "2027-01-01",
+   "05:59",
+   "Nya lagen: Nu ska barns röster väga tyngre",
+   "9373781",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9335414": [
+   "2027-01-01",
+   "05:57",
+   "Klimatförändringar slår mot skidbackar i norra Sverige",
+   "9335414",
+   [
+    "P4 Norrbotten"
+   ]
+  ],
+  "9370385": [
+   "2027-01-01",
+   "07:00",
+   "Ungdomsmottagningen vill nå fler killar – inte bara för tjejer",
+   "9370385",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9364970": [
+   "2027-01-01",
+   "05:56",
+   "Ny lag om beredskap – men regionerna preppar olika för kris",
+   "9364970",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9374231": [
+   "2027-01-01",
+   "07:52",
+   "Polisen om nyårsnatten: Stökigt - men inte värre än vanligt",
+   "9374231",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9373638": [
+   "2027-01-01",
+   "06:55",
+   "Glöm brutna nyårslöften – Lilian, 78, vet hur man håller i",
+   "9373638",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9359188": [
+   "2027-01-01",
+   "07:04",
+   "Jessica fick adhd-diagnos i klimakteriet – företaget nära konkurs",
+   "9359188",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9364829": [
+   "2027-01-01",
+   "05:55",
+   "Styrkelyftaren: Undvik dessa misstag på gymmet",
+   "9364829",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9357074": [
+   "2027-01-01",
+   "05:57",
+   "GU och Chalmers vill bli världsledande på ljusforskning",
+   "9357074",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9372126": [
+   "2027-01-01",
+   "07:00",
+   "Gymmet åkte på ”elsmocka” – fick faktura på 90 000 kronor",
+   "9372126",
+   [
+    "P4 Blekinge"
+   ]
+  ],
+  "9370861": [
+   "2027-01-01",
+   "07:00",
+   "Massor av sopkärl – får inte plats i miljöhusen",
+   "9370861",
+   [
+    "P4 Kronoberg"
+   ]
+  ],
+  "9373619": [
+   "2027-01-01",
+   "06:50",
+   "Ingen kavel och lång jäsning – så gör du perfekt pizza",
+   "9373619",
+   [
+    "P4 Västerbotten"
+   ]
+  ],
+  "9374225": [
+   "2027-01-01",
+   "07:42",
+   "Stökig nyårsnatt med fylleri och bråk – ända in på småtimmarna",
+   "9374225",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9373637": [
+   "2027-01-01",
+   "06:58",
+   "Nu ska 2 000 skyddsrum kontrolleras",
+   "9373637",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9362167": [
+   "2027-01-01",
+   "05:55",
+   "Avgiften höjs – nu blir det dyrare att parkera fel i Västerås",
+   "9362167",
+   [
+    "P4 Västmanland"
+   ]
+  ],
+  "9374116": [
+   "2027-01-01",
+   "08:00",
+   "Det nya året börjar med pizza – här är hela Sveriges favorit",
+   "9374116",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9372812": [
+   "2027-01-01",
+   "07:00",
+   "Moderna braskaminer kan vara brandfarliga – om det eldas för mycket",
+   "9372812",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9367331": [
+   "2027-01-01",
+   "06:00",
+   "Då ska du kunna ha videosamtal – när du ringer 1177",
+   "9367331",
+   [
+    "P4 Uppland"
+   ]
+  ],
+  "9361541": [
+   "2027-01-01",
+   "05:55",
+   "P4 Väst fyller 50 – har bytt namn flera gånger",
+   "9361541",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9374201": [
+   "2027-01-01",
+   "03:56",
+   "Brand i radhuslänga i Lextorp – åtta bostäder berörda",
+   "9374201",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9373714": [
+   "2027-01-01",
+   "07:30",
+   "Bergenheim (M) slutar – fick varbergare att se mindre rött",
+   "9373714",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9370716": [
+   "2027-01-01",
+   "06:00",
+   "Här är nyårsskräpet som gör mest skada: ”Den är förbjuden”",
+   "9370716",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9373440": [
+   "2027-01-01",
+   "07:33",
+   "Så var larmsamtalen under nyårsnatten",
+   "9373440",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9373475": [
+   "2027-01-01",
+   "07:19",
+   "Mycket att göra för polisen under nyårsnatten",
+   "9373475",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9352025": [
+   "2027-01-01",
+   "05:55",
+   "Nu granskas Folktandvårdens ekonomi efter miljonunderskotten",
+   "9352025",
+   [
+    "P4 Örebro"
+   ]
+  ],
+  "9367121": [
+   "2027-01-01",
+   "08:00",
+   "Pernilla står naken för konsten – vill utmana synen på kroppen",
+   "9367121",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9374196": [
+   "2027-01-01",
+   "02:07",
+   "Polisen utreder mordförsök i Norrköping efter bråk",
+   "9374196",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9358193": [
+   "2027-01-01",
+   "07:00",
+   "Här tog nästan alla studenten – Irma hyllar lärarna",
+   "9358193",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9358840": [
+   "2027-01-01",
+   "05:50",
+   "Daniels besvikelse: Förstörd skog ersätts inte fullt ut",
+   "9358840",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9374206": [
+   "2027-01-01",
+   "05:53",
+   "Sverige krossat av USA efter mardrömsperiod",
+   "9374206",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9374214": [
+   "2027-01-01",
+   "06:39",
+   "Bil i mitträcket – trångt på väg 50 mot Borlänge",
+   "9374214",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9373697": [
+   "2027-01-01",
+   "06:00",
+   "Tre kulturpersonligheter om 2027: ”Hoppas på ett kulturkrig”",
+   "9373697",
+   [
+    "Kulturnytt"
+   ]
   ]
  },
- "updated": "2027-01-01 00:43",
+ "updated": "2027-01-01 08:12",
  "missing": []
 }
