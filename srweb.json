@@ -13854,7 +13854,7 @@
   "9373861": [
    "2026-12-30",
    "17:25",
-   "Kvinna omkom i trafikolyckan på E22",
+   "Kvinna död efter trafikolycka på E22",
    "9373861",
    [
     "P4 Östergötland"
@@ -15132,7 +15132,7 @@
   "9374084": [
    "2026-12-31",
    "12:55",
-   "Misstänkt mord i Övertorneå – man gripen",
+   "Misstänks för mord på granne –  finns vittnen",
    "9374084",
    [
     "P4 Norrbotten"
@@ -15510,7 +15510,7 @@
   "9374187": [
    "2026-12-31",
    "22:39",
-   "Man i 20-årsåldern skadad med vasst föremål",
+   "Nattens händelser: Man jagade nyårsfirare med kniv på gatan",
    "9374187",
    [
     "P4 Kronoberg"
@@ -15816,7 +15816,7 @@
   "9374231": [
    "2027-01-01",
    "07:52",
-   "Polisen om nyårsnatten: Stökigt - men inte värre än vanligt",
+   "Sköt raketer mot personer – från A-traktor",
    "9374231",
    [
     "P4 Kristianstad"
@@ -15951,7 +15951,7 @@
   "9374201": [
    "2027-01-01",
    "03:56",
-   "Brand i radhuslänga i Lextorp – åtta bostäder berörda",
+   "Brand i radhuslänga i Lextorp – utreds som mordbrand",
    "9374201",
    [
     "P4 Väst"
@@ -15978,7 +15978,7 @@
   "9373440": [
    "2027-01-01",
    "07:33",
-   "Så var larmsamtalen under nyårsnatten",
+   "Så var larmsamtalen under nyårsnatten: ”Lift med ambulansen”",
    "9373440",
    [
     "P4 Örebro"
@@ -16064,8 +16064,548 @@
    [
     "Kulturnytt"
    ]
+  ],
+  "9374283": [
+   "2027-01-01",
+   "12:02",
+   "Andreas iglooprojekt blev viralt: ”De gillar när man sågar”",
+   "9374283",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9374270": [
+   "2027-01-01",
+   "10:06",
+   "Personbil kraschade in i träd i Ragunda",
+   "9374270",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9372712": [
+   "2027-01-01",
+   "09:00",
+   "Ont om pengar – universitetet jagar donationer",
+   "9372712",
+   [
+    "P4 Jämtland"
+   ]
+  ],
+  "9374364": [
+   "2027-01-01",
+   "17:09",
+   "Rekordmånga viltolyckor i norra Sverige före och under nyår",
+   "9374364",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374363": [
+   "2027-01-01",
+   "16:44",
+   "Närmare 300 personer fast på färja utanför Danmark",
+   "9374363",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374359": [
+   "2027-01-01",
+   "16:09",
+   "SMHI varnar för kraftigt snöfall – uppmanar till försiktighet",
+   "9374359",
+   [
+    "Ekot"
+   ]
+  ],
+  "9371544": [
+   "2027-01-01",
+   "15:59",
+   "Tidigare brandman stärker brandskyddet för äldre",
+   "9371544",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374037": [
+   "2027-01-01",
+   "15:14",
+   "Pizzakrögaren om nyårsdagen: ”Brukar bli fest”",
+   "9374037",
+   [
+    "Ekot"
+   ]
+  ],
+  "9373108": [
+   "2027-01-01",
+   "12:37",
+   "De fängslades av Lukasjenko – nu döda i exil",
+   "9373108",
+   [
+    "Ekot"
+   ]
+  ],
+  "9357226": [
+   "2027-01-01",
+   "12:34",
+   "Tiotusentals danska cyklar överges – ska få ny chans",
+   "9357226",
+   [
+    "Ekot"
+   ]
+  ],
+  "9374306": [
+   "2027-01-01",
+   "12:20",
+   "Fyrverkerier sköts mot polisen: ”Det händer år efter år”",
+   "9374306",
+   [
+    "Ekot"
+   ]
+  ],
+  "9367854": [
+   "2027-01-01",
+   "10:01",
+   "Så gör du när det klumpiga dödsbudet dyker upp på natten",
+   "9367854",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9374255": [
+   "2027-01-01",
+   "09:13",
+   "Stökig nyårsnatt – Fyrverkeripjäs for in genom fönster",
+   "9374255",
+   [
+    "P4 Kalmar"
+   ]
+  ],
+  "9374330": [
+   "2027-01-01",
+   "14:49",
+   "Pizzarusning när ingen vill stå vid spisen",
+   "9374330",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9374295": [
+   "2027-01-01",
+   "11:54",
+   "Högt tryck på BB och förlossningen på Mälarsjukhuset",
+   "9374295",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9374288": [
+   "2027-01-01",
+   "11:25",
+   "Polisen efter snöfallet: ”Fundera på om du måste ut och köra”",
+   "9374288",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9374258": [
+   "2027-01-01",
+   "09:17",
+   "Anastasia årets första bebis på Mälarsjukhuset",
+   "9374258",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9374241": [
+   "2027-01-01",
+   "08:16",
+   "Nyårsraketer stort problem under nyår: ”Ovanligt många larm”",
+   "9374241",
+   [
+    "P4 Sörmland"
+   ]
+  ],
+  "9374335": [
+   "2027-01-01",
+   "15:42",
+   "Amir städar stranden efter nyår – mindre skräp i år",
+   "9374335",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9374281": [
+   "2027-01-01",
+   "10:58",
+   "Ovanligt stökig nyårsnatt – ung man träffad av raket",
+   "9374281",
+   [
+    "P4 Jönköping"
+   ]
+  ],
+  "9373156": [
+   "2027-01-01",
+   "09:30",
+   "Mild vinter får matsvampen att ploppa upp i Värmland",
+   "9373156",
+   [
+    "P4 Värmland"
+   ]
+  ],
+  "9374256": [
+   "2027-01-01",
+   "10:03",
+   "Årets första gotlänning är född",
+   "9374256",
+   [
+    "P4 Gotland"
+   ]
+  ],
+  "9369097": [
+   "2027-01-01",
+   "11:49",
+   "Shirley Clamp startar eget: ”Ska tjöta hål i huvudet på folk”",
+   "9369097",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9361185": [
+   "2027-01-01",
+   "09:53",
+   "Förverkligade drömmen – efter dramatiska branden: ”Jävla häftigt”",
+   "9361185",
+   [
+    "P4 Sjuhärad"
+   ]
+  ],
+  "9374366": [
+   "2027-01-01",
+   "16:54",
+   "Misstänkt skottlossning mot villa i Svedala",
+   "9374366",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9374302": [
+   "2027-01-01",
+   "12:07",
+   "Efter branden – återflytten för de evakuerade äldre dröjer",
+   "9374302",
+   [
+    "P4 Malmöhus"
+   ]
+  ],
+  "9374336": [
+   "2027-01-01",
+   "14:09",
+   "Knepet när du bryter nyårslöftet – Rickard hittar suget på träning",
+   "9374336",
+   [
+    "P4 Skaraborg"
+   ]
+  ],
+  "9373532": [
+   "2027-01-01",
+   "12:01",
+   "Fängelseprästen Marie ger stöd när julens saknad är som störst",
+   "9373532",
+   [
+    "P4 Norrbotten"
+   ]
+  ],
+  "9374337": [
+   "2027-01-01",
+   "14:17",
+   "Man begärs häktad för politikerattack i Bollnäs",
+   "9374337",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9374315": [
+   "2027-01-01",
+   "12:59",
+   "Årets första bebis i Gävleborg är här",
+   "9374315",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9374262": [
+   "2027-01-01",
+   "09:22",
+   "Gul varning för snöfall i delar av Gästrikland",
+   "9374262",
+   [
+    "P4 Gävleborg"
+   ]
+  ],
+  "9374272": [
+   "2027-01-01",
+   "11:16",
+   "Larmet: Insekter i maten på Migrationsverkets förvar",
+   "9374272",
+   [
+    "P4 Kristianstad"
+   ]
+  ],
+  "9374042": [
+   "2027-01-01",
+   "12:00",
+   "Rasmus uppdrag: Bestiga alla kommuners högsta toppar",
+   "9374042",
+   [
+    "P4 Stockholm"
+   ]
+  ],
+  "9374313": [
+   "2027-01-01",
+   "13:26",
+   "Pizzabagaren avslöjar – populäraste pizzan på nyårsdagen",
+   "9374313",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9370253": [
+   "2027-01-01",
+   "12:00",
+   "Här serveras pasta till skollunch – varje dag",
+   "9370253",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9374240": [
+   "2027-01-01",
+   "08:20",
+   "Så var nyårsnatten i Göteborg – polis beskjutna med raketer",
+   "9374240",
+   [
+    "P4 Göteborg"
+   ]
+  ],
+  "9374247": [
+   "2027-01-01",
+   "08:37",
+   "Nyår i länet – fylla, bränder och olyckor",
+   "9374247",
+   [
+    "P4 Västernorrland"
+   ]
+  ],
+  "9374353": [
+   "2027-01-01",
+   "15:43",
+   "Död person hittad i bostad – misstänkt mord",
+   "9374353",
+   [
+    "P4 Väst"
+   ]
+  ],
+  "9374273": [
+   "2027-01-01",
+   "10:13",
+   "Så stökig blev nyårsnatten i Halland",
+   "9374273",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9373029": [
+   "2027-01-01",
+   "09:16",
+   "Trots mycket blod – därför råder blodbrist i Kungsbacka",
+   "9373029",
+   [
+    "P4 Halland"
+   ]
+  ],
+  "9373170": [
+   "2027-01-01",
+   "16:00",
+   "Bowlingklubben tvingas byta kommun efter Grosvad-beskedet",
+   "9373170",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9373660": [
+   "2027-01-01",
+   "12:00",
+   "Tips för att få fart på träningen: ”Allting räknas”",
+   "9373660",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9374265": [
+   "2027-01-01",
+   "09:48",
+   "Mordförsöket på nyårsafton: Svårare skadad än man trodde",
+   "9374265",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9374244": [
+   "2027-01-01",
+   "08:22",
+   "Man i 20-årsåldern skadad med tillhygge – ingen gripen",
+   "9374244",
+   [
+    "P4 Östergötland"
+   ]
+  ],
+  "9374296": [
+   "2027-01-01",
+   "11:54",
+   "Maja Dahlqvist vann efter tuff slutstrid",
+   "9374296",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9374253": [
+   "2027-01-01",
+   "08:59",
+   "Brand på förskola i Falun – kan ha varit anlagd",
+   "9374253",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9374248": [
+   "2027-01-01",
+   "08:47",
+   "Två allvarligt skadade i skoterolycka",
+   "9374248",
+   [
+    "P4 Dalarna"
+   ]
+  ],
+  "9374341": [
+   "2027-01-01",
+   "14:40",
+   "PL-spelare försvunnen: ”Aldrig sett något liknande”",
+   "9374341",
+   [
+    "Radiosporten"
+   ]
+  ],
+  "9374369": [
+   "2027-01-01",
+   "17:09",
+   "Riksväg 97 öppen igen efter viltolycka",
+   "9374369",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374368": [
+   "2027-01-01",
+   "17:06",
+   "Trafikstopp utanför Linköping",
+   "9374368",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374361": [
+   "2027-01-01",
+   "16:36",
+   "Olycka på riksväg 66 – inväntar bärgning",
+   "9374361",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374350": [
+   "2027-01-01",
+   "15:26",
+   "Restköer på E4 efter krock utanför Skellefteå",
+   "9374350",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374345": [
+   "2027-01-01",
+   "15:12",
+   "Riksväg 26 avstängd i båda riktningarna efter krock vid Tyfors",
+   "9374345",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374328": [
+   "2027-01-01",
+   "14:59",
+   "Alla bussar i Västerås står stilla",
+   "9374328",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374329": [
+   "2027-01-01",
+   "13:37",
+   "Riksväg 70 avstängd",
+   "9374329",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374320": [
+   "2027-01-01",
+   "13:10",
+   "Lastbil och personbil kolliderade – E18 avstängd mot Örebro",
+   "9374320",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374311": [
+   "2027-01-01",
+   "12:35",
+   "E18 avstängd mot Örebro",
+   "9374311",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374301": [
+   "2027-01-01",
+   "12:06",
+   "Elfel stoppar tågtrafiken på två sträckor",
+   "9374301",
+   [
+    "Trafikredaktionen"
+   ]
+  ],
+  "9374349": [
+   "2027-01-01",
+   "15:18",
+   "Louie Pérez har dött – blev världskänd med ”La Bamba”",
+   "9374349",
+   [
+    "Kulturnytt"
+   ]
+  ],
+  "9374348": [
+   "2027-01-01",
+   "15:17",
+   "Caroline Thompson död – slog igenom med Edward Scissorhands",
+   "9374348",
+   [
+    "Kulturnytt"
+   ]
   ]
  },
- "updated": "2027-01-01 08:12",
+ "updated": "2027-01-01 17:48",
  "missing": []
 }
